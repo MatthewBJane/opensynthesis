@@ -1,16 +1,14 @@
 extends partial/layout
 
 block site_title
-    !=  __('Archives') + " · " + config.title
-
-block description
-    - var desc = __('Archives') + __('Page') + ' - ' + config.title;
-    meta(name="description", content=desc)
+  != 'Archives · ' + config.title
 
 block content
-    .autopagerize_page_element: .content
-        .archive.animated.fadeInDown
-            ul.list-with-title
-                include mixins
-                +postList()
-                +make_pager(__('prev'), __('next'))
+  .text
+    h1 Archives
+    - var year = null
+    each item in page.posts.toArray().sort((a, b) => b.date - a.date || a.title.localeCompare(b.title))
+      if date(item.date, 'YYYY') !== year
+        - year = date(item.date, 'YYYY')
+        h2= year
+      p: a(href=url_for(item.path))= item.title

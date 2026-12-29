@@ -3,25 +3,29 @@ extends partial/layout
 include mixins
 
 block site_title
-    != page.title + " · " + config.title
+  != page.title + ' · ' + config.title
 
 block description
-    - var desc = page.desc || strip_html(page.content).replace(/^\s*/, '').replace(/\s*$/, '').substring(0, 150);
-    meta(name="description", content=desc)
+  meta(name="description", content=strip_html(page.subtitle || ''))
 
 block content
-  .autopagerize_page_element: .content: .post-page
-    include mixins
-    +make_post(page, true)
-    - var prev = page.prev ? page.prev.path : false;
-    - var next = page.next ? page.next.path : false;
-    .pagination
-      ul.clearfix
-        if prev
-          li.pre.pagbuttons
-            a.btn(role="navigation",href=url_for(prev), title=page.prev.title)!= __('prev_post')
-        if next
-          li.next.pagbuttons
-            a.btn(role="navigation",href=url_for(next), title=page.next.title)!= __('next_post')
-    if page.comments
-        include partial/comments
+  article.detail
+    h1= page.title
+    p.paper!= page.subtitle
+    if page.authors
+      p.meta= [].concat(page.authors).join('; ')
+    if page.journal
+      p.meta= page.journal
+    +facts(page)
+    .links
+      +links(page)
+    h2 Abstract
+    .abstract!= page.content.replace(/<strong>ABSTRACT:<\/strong>\s*/, '')
+    if page.tags && page.tags.length
+      p.meta
+        | Tags: 
+        each t, i in page.tags.toArray()
+          if i
+            | , 
+          a(href=url_for(t.path))= t.name
+    p: a(href=url_for('/')) All datasets

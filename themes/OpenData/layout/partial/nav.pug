@@ -1,24 +1,4 @@
-.page-top.animated.fadeInDown
-  .nav
-    each cur, lst in theme.menu
-      li
-        if is_current(cur)
-          a.current(href= cur)= __(lst)
-        else
-          a(href=cur)= __(lst)
-
-
-  .information
-    .nav_right_btn
-      if theme.rightbtn.back
-        li
-          if is_post()
-            a.fa.fa-chevron-left(onclick="window.history.go(-1)")
-          else
-            a.fa.fa-chevron-left(onclick="window.history.go(-1)" style="display:none;")
-      if theme.rightbtn.search
-        li
-          a.fa.fa-search(onclick="openWindow();")
-    .avatar
-      if theme.rightbtn.avatar
-        img(src= url_for(theme.avatar), alt="favicon")
+nav(aria-label="Main")
+  each path, name in theme.menu
+    - var here = path === '/' ? is_home() : page.path && ('/' + page.path).startsWith(path)
+    a(href=url_for(path), aria-current=here ? 'page' : false)= name

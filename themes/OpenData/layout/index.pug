@@ -1,9 +1,20 @@
 extends partial/layout
+
+include mixins
+
 block content
-    .autopagerize_page_element: .content
-        - page.posts.each(function (item) {
-            include mixins
-            +make_post(item, false)
-        - })
-        include mixins
-        +make_pager(__('prev'), __('next'))
+  - var types = [...new Set(site.posts.map(p => p.effect_size).filter(Boolean))].sort()
+  h1.hidden Datasets
+  form#filter(hidden)
+    input#q(type="search", aria-label="Search datasets", placeholder="Search by title, author or keyword")
+    select#type(aria-label="Effect size type")
+      option(value="") All effect size types
+      each t in types
+        option= t
+  p#count(role="status")= site.posts.length + ' datasets'
+  #entries
+    +entries(page.posts)
+  button#more(type="button", hidden) Show more
+
+block scripts
+  script(src=url_for('js/filter.js'))
