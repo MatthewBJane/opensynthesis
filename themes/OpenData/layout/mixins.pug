@@ -24,7 +24,11 @@ mixin links(item)
 //- One dataset in a list. data-search holds what the search box matches besides the visible text.
 mixin entry(item)
   article.entry(data-type=item.effect_size, data-search=[].concat(item.authors || []).join(' '))
-    h2: a(href=url_for(item.path))= item.title
+    h2
+      a(href=url_for(item.path))= item.title
+      if item.journal
+        = ' '
+        span.journal= item.journal
     p.paper!= item.subtitle
     +facts(item)
     +keywords(item)

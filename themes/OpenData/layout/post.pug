@@ -10,12 +10,14 @@ block description
 
 block content
   article.detail
-    h1= page.title
+    h1
+      = page.title
+      if page.journal
+        = ' '
+        span.journal= page.journal
     p.paper!= page.subtitle
     if page.authors
       p.meta= [].concat(page.authors).join('; ')
-    if page.journal
-      p.meta= page.journal
     +facts(page)
     +keywords(page)
     .links
