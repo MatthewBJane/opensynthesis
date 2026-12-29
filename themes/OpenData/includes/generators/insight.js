@@ -18,7 +18,7 @@ module.exports = function (hexo) {
         function postMapper(post) {
             return {
                 title: post.title,
-                text: minify(post.content),
+                text: minify([post.topic, post.effect_size, post.content].flat().filter(Boolean).join(' ')),
                 link: url_for(post.path)
             }
         }

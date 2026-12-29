@@ -13,6 +13,15 @@ mixin make_post(item, is_detail)
 				a(href= url_for(item.paper_url))= "[Paper] "
 			if item.data_url
 				a(href= url_for(item.data_url))= " [Data]"
+		if item.n_studies
+			ul.post-facts
+				li= "Number of " + (item.n_studies_unit || "studies") + " (k): " + item.n_studies
+				if item.effect_size
+					li= "Effect size: " + [].concat(item.effect_size).join(", ")
+				if item.topic
+					li= "Topic: " + item.topic
+				if item.data_license
+					li= "Data license: " + item.data_license
 		if is_detail
 			.post-content
 				p!= item.content
