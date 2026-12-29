@@ -20,8 +20,5 @@ The scope of this project is to catalogue any and all open meta-analytic databas
 <h2>Who maintains OpenSynthesis?</h2>
 This project is maintained by <a href="https://matthewbjane.github.io" target="_blank">Matthew B. Jané</a> with help from undergraduate lead, Deborah Kyerematen, and others in <a href="https://sharp.uconn.edu/" target="_blank">SHARP lab's</a> quantitative team.
 
-<h2>How can I add a dataset?</h2>
-Please see the <a href="../contribute">contributing</a> page.
-
 <h2>How can I report an issue?</h2>
 Please open an issue on our <a href="https://www.github.com/matthewbjane/opensynthesis/issues/new" target="_blank">Github</a> or directly <a href="mailto:matthew.jane@uconn.edu">contact</a> the maintainer.
