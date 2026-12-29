@@ -13,8 +13,6 @@ data_url: https://osf.io/w2cm8/
 effect_size: Standardized mean difference
 count: 31
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Auditory Perception
 - Music

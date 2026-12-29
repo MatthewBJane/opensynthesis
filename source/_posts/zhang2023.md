@@ -13,8 +13,6 @@ data_url: https://osf.io/pvgmn/?view_only=1cdf74558edb4ccc8ae39b4dbf9b712e
 effect_size: Standardized mean change
 count: 71
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Emotional Cognition
 - Cognitive Control

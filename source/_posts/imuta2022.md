@@ -15,8 +15,6 @@ data_url: https://osf.io/pgwjz/?view_only=8a95450ed2b549288925f8719e0a26e1
 effect_size: Correlation
 count: 128
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Bullying
 - Emotional Intelligence

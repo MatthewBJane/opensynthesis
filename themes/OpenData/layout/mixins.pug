@@ -1,13 +1,19 @@
 mixin facts(item)
-  - var subjects = [].concat(item.subjects || [])
-  if subjects.length || item.effect_size || item.count
+  if item.effect_size || item.count
     p.facts
-      each s in subjects
-        a(href=url_for('/') + '?subject=' + encodeURIComponent(s))= s
       if item.effect_size
         span= item.effect_size
       if item.count
         span= item.count + ' ' + item.count_type
+
+mixin keywords(item)
+  if item.tags && item.tags.length
+    p.keywords
+      span Keywords: 
+      each t, i in item.tags.toArray()
+        if i
+          | , 
+        a(href=url_for(t.path))= t.name
 
 mixin links(item)
   if item.data_url
@@ -17,17 +23,16 @@ mixin links(item)
 
 //- One dataset in a list. data-search holds what the search box matches besides the visible text.
 mixin entry(item)
-  - var names = [].concat(item.authors || []).join(' ')
-  - var tags = item.tags ? item.tags.map(t => t.name).join(' ') : ''
-  article.entry(data-type=item.effect_size, data-subjects=[].concat(item.subjects || []).join('|'), data-search=names + ' ' + tags)
+  article.entry(data-type=item.effect_size, data-search=[].concat(item.authors || []).join(' '))
     h2: a(href=url_for(item.path))= item.title
     p.paper!= item.subtitle
     +facts(item)
+    +keywords(item)
     .links
       +links(item)
       details
-        summary Abstract
-        .abstract!= item.content.replace(/<strong>ABSTRACT:<\/strong>\s*/, '')
+        summary= /<strong>SUMMARY:/.test(item.content) ? 'Summary' : 'Abstract'
+        .abstract!= item.content.replace(/<strong>(ABSTRACT|SUMMARY):<\/strong>\s*/, '')
 
 mixin entries(posts)
   //- Newest first, then by author, so the order doesn't depend on file names

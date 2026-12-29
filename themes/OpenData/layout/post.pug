@@ -17,15 +17,9 @@ block content
     if page.journal
       p.meta= page.journal
     +facts(page)
+    +keywords(page)
     .links
       +links(page)
-    h2 Abstract
-    .abstract!= page.content.replace(/<strong>ABSTRACT:<\/strong>\s*/, '')
-    if page.tags && page.tags.length
-      p.meta
-        | Tags: 
-        each t, i in page.tags.toArray()
-          if i
-            | , 
-          a(href=url_for(t.path))= t.name
+    h2= /<strong>SUMMARY:/.test(page.content) ? 'Summary' : 'Abstract'
+    .abstract!= page.content.replace(/<strong>(ABSTRACT|SUMMARY):<\/strong>\s*/, '')
     p: a(href=url_for('/')) All datasets

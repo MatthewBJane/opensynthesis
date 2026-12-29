@@ -12,9 +12,6 @@ data_url: https://osf.io/r8a24/
 effect_size: IQ points per year of education
 count: 142
 count_type: effect sizes
-subjects:
-- Psychology
-- Education
 tags:
 - Intelligence
 - Education

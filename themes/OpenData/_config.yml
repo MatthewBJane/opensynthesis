@@ -12,6 +12,7 @@ logo: /images/logo.svg
 # Menu
 menu:
   Datasets: /
+  Keywords: /tags/
   About: /about/
   Contribute: /contribute/
 

@@ -7,8 +7,6 @@ data_url: {{ data url }}
 effect_size: {{ effect size type }}
 count: {{ number }}
 count_type: "{{ studies or effect sizes }}"
-subjects:
-- {{ subject from the list in _config.yml }}
 tags:
 - {{ example tag }}
 ---

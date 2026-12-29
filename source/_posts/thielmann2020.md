@@ -12,8 +12,6 @@ data_url: https://osf.io/bh6qx/
 effect_size: Correlation
 count: 770
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Personality
 - Prosocial Behavior

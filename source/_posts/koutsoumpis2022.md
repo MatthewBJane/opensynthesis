@@ -15,8 +15,6 @@ data_url: https://osf.io/7vszn/
 effect_size: Correlation
 count: 26
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Personality
 - Text Analysis

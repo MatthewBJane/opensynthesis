@@ -15,8 +15,6 @@ data_url: https://osf.io/72zp3/
 effect_size: Correlation
 count: 272
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Personality
 - Intelligence

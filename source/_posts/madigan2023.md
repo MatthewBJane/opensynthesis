@@ -20,8 +20,6 @@ data_url: https://osf.io/fr4e5/
 effect_size: Proportion
 count: 285
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Child-Parent Relationships
 - Attachment Styles

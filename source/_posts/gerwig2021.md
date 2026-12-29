@@ -15,8 +15,6 @@ data_url: https://osf.io/s4hx5/
 effect_size: Correlation
 count: 112
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Intelligence
 - Creativity/Divergent Thinking

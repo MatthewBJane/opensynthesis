@@ -13,9 +13,6 @@ data_url: https://osf.io/au28p/
 effect_size: Correlation
 count: 40
 count_type: studies
-subjects:
-- Psychology
-- Medicine and health
 tags:
 - Mindfulness
 - PTSD

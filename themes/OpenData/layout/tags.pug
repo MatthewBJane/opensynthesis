@@ -1,11 +1,11 @@
 extends partial/layout
 
 block site_title
-  != 'Tags · ' + config.title
+  != 'Keywords · ' + config.title
 
 block content
   .text
-    h1 Tags
+    h1 Keywords
     ul.tags
       each t in site.tags.toArray().filter(t => t.length).sort((a, b) => a.name.localeCompare(b.name))
         li

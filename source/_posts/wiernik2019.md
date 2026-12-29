@@ -11,8 +11,6 @@ data_url: https://osf.io/27dqf/
 effect_size: Correlation
 count: 110
 count_type: studies
-subjects:
-- Psychology
 tags:
 - Industrial/Organizational
 - Observational
