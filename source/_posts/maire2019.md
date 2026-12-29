@@ -1,0 +1,26 @@
+---
+title: 'Maire et al. (2019)'
+subtitle: 'Poleward shift in large-river fish communities detected with a novel meta-analysis framework'
+date: 2019/01/01
+authors:
+- 'Maire, A'
+- 'Thierry, E'
+- 'Viechtbauer, W'
+- 'Daufresne, M'
+journal: 'Freshwater Biology'
+paper_url: 'https://doi.org/10.1111/fwb.13291'
+data_url: https://wviechtb.github.io/metadat/reference/dat.maire2019.html
+effect_size: 'Mann-Kendall trend statistic'
+count: 35
+count_type: effect sizes
+tags:
+- Ecology
+- Climate Change
+- Longitudinal
+---
+
+**SUMMARY:** Trends in the abundance of fish species at 35 sampling stations on French rivers, with distances between stations.
+
+**NOTE:** Each effect is one sampling station, not a separate published study.
+
+**DATA:** `dat.maire2019` in the R package [metadat](https://wviechtb.github.io/metadat/).

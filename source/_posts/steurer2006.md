@@ -1,0 +1,28 @@
+---
+title: 'Steurer et al. (2006)'
+subtitle: 'Purine antagonists for chronic lymphocytic leukaemia'
+date: 2006/01/01
+authors:
+- 'Steurer, M'
+- 'Pall, G'
+- 'Richards, S'
+- 'Schwarzer, G'
+- 'Bohlius, J'
+- 'Greil, R'
+journal: 'Cochrane Database of Systematic Reviews'
+paper_url: 'https://doi.org/10.1002/14651858.cd004270.pub2'
+data_url: https://wviechtb.github.io/metadat/reference/dat.steurer2006.html
+effect_size: 'Hazard ratio'
+count: 4
+count_type: studies
+tags:
+- Medicine
+- Oncology
+- Intervention
+---
+
+**SUMMARY:** Overall survival in trials of purine analogues for chronic lymphocytic leukaemia.
+
+**NOTE:** The review covers five trials. Four of them report overall survival.
+
+**DATA:** `dat.steurer2006` in the R package [metadat](https://wviechtb.github.io/metadat/).
