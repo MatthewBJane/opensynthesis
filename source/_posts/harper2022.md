@@ -10,12 +10,9 @@ authors:
 journal: Journal of Psychiatric Research
 paper_url: https://doi.org/10.1016/j.jpsychires.2022.05.027
 data_url: https://osf.io/au28p/
-data_license: Not stated
-topic: Mental health
-n_studies: 35
-n_studies_unit: samples
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 40
+count_type: studies
 tags:
 - Mindfulness
 - PTSD

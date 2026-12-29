@@ -8,12 +8,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000369
 data_url: https://osf.io/vn5pe/
-data_license: CC-BY-4.0
-topic: Development
-n_studies: 47
-n_studies_unit: studies
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 47
+count_type: studies
 tags:
 - Executive Functions
 - Math

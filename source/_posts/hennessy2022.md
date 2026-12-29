@@ -10,12 +10,9 @@ authors:
 journal: Hearing Research
 paper_url: https://doi.org/10.1016/j.heares.2022.108442
 data_url: https://osf.io/w2cm8/
-data_license: Not stated
-topic: Cognition
-n_studies: 31
-n_studies_unit: studies
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean difference
+count: 31
+count_type: studies
 tags:
 - Auditory Perception
 - Music

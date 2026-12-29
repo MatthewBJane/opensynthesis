@@ -12,12 +12,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000364
 data_url: https://osf.io/pgwjz/?view_only=8a95450ed2b549288925f8719e0a26e1
-data_license: Not stated
-topic: Development
-n_studies: 128
-n_studies_unit: studies
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 128
+count_type: studies
 tags:
 - Bullying
 - Emotional Intelligence

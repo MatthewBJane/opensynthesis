@@ -7,12 +7,9 @@ authors:
 journal: Personality and Individual Differences
 paper_url: https://doi.org/10.1016/j.paid.2020.110178
 data_url: https://osf.io/5y4km/
-data_license: Not stated
-topic: Intelligence
-n_studies: 47
-n_studies_unit: samples
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 133
+count_type: effect sizes
 tags:
 - Intelligence/Cognitive Ability
 - Performance Adaptation

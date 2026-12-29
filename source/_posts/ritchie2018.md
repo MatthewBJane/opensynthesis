@@ -9,12 +9,9 @@ authors:
 journal: Psychological Science
 paper_url: https://doi.org/10.1177/0956797618774253
 data_url: https://osf.io/r8a24/
-data_license: CC-BY-4.0
-topic: Intelligence
-n_studies: 42
-n_studies_unit: data sets
-effect_size:
-- Standardized mean difference
+effect_size: IQ points per year of education
+count: 142
+count_type: effect sizes
 tags:
 - Intelligence
 - Education

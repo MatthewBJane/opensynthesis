@@ -11,12 +11,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000226
 data_url: https://osf.io/42rsy/
-data_license: Not stated
-topic: Personality
-n_studies: 462
-n_studies_unit: samples
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 462
+count_type: studies
 tags:
 - Well-Being
 - Personality

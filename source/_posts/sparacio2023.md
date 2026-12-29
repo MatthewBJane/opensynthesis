@@ -12,12 +12,9 @@ authors:
 journal: PsyArXiv (preprint)
 paper_url: https://doi.org/10.31234/osf.io/zpw28
 data_url: https://osf.io/vx3mk/
-data_license: CC-BY-4.0
-topic: Mental health
-n_studies: 46
-n_studies_unit: articles
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean difference
+count: 66
+count_type: effect sizes
 tags:
 - Mindfulness
 - Self-Administration

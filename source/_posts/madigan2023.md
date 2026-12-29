@@ -17,12 +17,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000388
 data_url: https://osf.io/fr4e5/
-data_license: Not stated
-topic: Development
-n_studies: 285
-n_studies_unit: studies
-effect_size:
-- Proportion
+effect_size: Proportion
+count: 285
+count_type: studies
 tags:
 - Child-Parent Relationships
 - Attachment Styles

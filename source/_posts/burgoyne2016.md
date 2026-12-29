@@ -12,12 +12,9 @@ authors:
 journal: Intelligence
 paper_url: https://doi.org/10.1016/j.intell.2016.08.002
 data_url: https://osf.io/4zesc/
-data_license: Not stated
-topic: Intelligence
-n_studies: 19
-n_studies_unit: studies
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 19
+count_type: studies
 tags:
 - Intelligence
 - Chess

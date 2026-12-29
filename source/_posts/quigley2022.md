@@ -9,12 +9,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000372
 data_url: https://osf.io/abej9/
-data_license: Not stated
-topic: Mental health
-n_studies: 77
-n_studies_unit: studies
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean difference
+count: 77
+count_type: studies
 tags:
 - Cognitive Control
 - Cognitive Bias

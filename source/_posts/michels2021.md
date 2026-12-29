@@ -8,12 +8,9 @@ authors:
 journal: Personality and Individual Differences
 paper_url: https://doi.org/10.1016/j.paid.2021.110961
 data_url: https://osf.io/w3szh/
-data_license: Not stated
-topic: Personality
-n_studies: 71
-n_studies_unit: studies
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 71
+count_type: studies
 tags:
 - Emotional Intelligence
 - Dark Triad

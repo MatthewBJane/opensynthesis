@@ -10,12 +10,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000354
 data_url: https://osf.io/3qhar/
-data_license: Not stated
-topic: Education
-n_studies: 125
-n_studies_unit: meta-analyses
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean difference
+count: 487
+count_type: effect sizes
 tags:
 - Education
 - Motivation

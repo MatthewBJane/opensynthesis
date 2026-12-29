@@ -12,12 +12,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000373
 data_url: https://osf.io/72zp3/
-data_license: Not stated
-topic: Personality
-n_studies: 272
-n_studies_unit: samples
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 272
+count_type: studies
 tags:
 - Personality
 - Intelligence

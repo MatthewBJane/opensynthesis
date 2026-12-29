@@ -9,12 +9,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000217
 data_url: https://osf.io/bh6qx/
-data_license: CC-BY-4.0
-topic: Personality
-n_studies: 770
-n_studies_unit: studies
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 770
+count_type: studies
 tags:
 - Personality
 - Prosocial Behavior

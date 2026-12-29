@@ -12,12 +12,9 @@ authors:
 journal: Journal of Intelligence
 paper_url: https://doi.org/10.3390/jintelligence9020023
 data_url: https://osf.io/s4hx5/
-data_license: Not stated
-topic: Intelligence
-n_studies: 112
-n_studies_unit: studies
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 112
+count_type: studies
 tags:
 - Intelligence
 - Creativity/Divergent Thinking

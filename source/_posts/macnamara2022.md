@@ -8,12 +8,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000352
 data_url: https://osf.io/ajhxv/
-data_license: Not stated
-topic: Education
-n_studies: 63
-n_studies_unit: studies
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean difference
+count: 63
+count_type: studies
 tags:
 - Growth Mindset
 - Intervention

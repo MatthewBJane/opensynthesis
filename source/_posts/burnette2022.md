@@ -13,13 +13,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000368
 data_url: https://osf.io/2fgey/
-data_license: Not stated
-topic: Education
-n_studies: 53
-n_studies_unit: samples
-effect_size:
-- Standardized mean difference
-- Correlation
+effect_size: Standardized mean difference
+count: 55
+count_type: studies
 tags:
 - Growth Mindset
 - Education

@@ -16,12 +16,9 @@ authors:
 journal: Neuroscience & Biobehavioral Reviews
 paper_url: https://doi.org/10.1016/j.neubiorev.2023.105042
 data_url: https://github.com/LeonDLotter/MAsync
-data_license: CC-BY-NC-SA-4.0
-topic: Cognition
-n_studies: 91
-n_studies_unit: experiments
-effect_size:
-- Brain coordinates (MNI)
+effect_size: Brain coordinates
+count: 79
+count_type: studies
 tags:
 - Interpersonal Synchrony
 - Activation Likelihood Estimation

@@ -9,12 +9,9 @@ authors:
 journal: NAME OF JOURNAL
 paper_url: DOI LINK TO PAPER
 data_url: LINK TO DATA REPOSITORY (OSF, ZENODO, ETC.)
-data_license: LICENSE SHOWN ON THE DATA REPOSITORY (E.G., CC-BY-4.0), OR "Not stated"
-topic: ONE OF Cognition, Development, Education, Intelligence, Mental health, Personality, Work
-n_studies: NUMBER ONLY (E.G., 42)
-n_studies_unit: WHAT THE NUMBER COUNTS (E.G., studies, samples)
-effect_size:
-- Correlation, Standardized mean difference, Proportion, ETC. (ONE PER LINE)
+effect_size: TYPE OF EFFECT SIZE (E.G., Correlation, Standardized mean difference)
+count: NUMBER ONLY (E.G., 42)
+count_type: "WHAT THE NUMBER COUNTS: studies OR effect sizes"
 tags:
 - TAG1
 - TAG2

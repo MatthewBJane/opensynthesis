@@ -10,12 +10,9 @@ authors:
 journal: Frontiers in Sleep
 paper_url: https://doi.org/10.3389/frsle.2023.1082253
 data_url: https://osf.io/8b49k/
-data_license: CC-BY-4.0
-topic: Cognition
-n_studies: 14
-n_studies_unit: studies
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean difference
+count: 12
+count_type: studies
 tags:
 - Memory
 - Sleep

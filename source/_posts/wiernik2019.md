@@ -8,12 +8,9 @@ authors:
 journal: Journal of Counseling Psychology
 paper_url: https://doi.org/10.1037/cou0000324
 data_url: https://osf.io/27dqf/
-data_license: CC-BY-4.0
-topic: Work
-n_studies: 135
-n_studies_unit: samples
-effect_size:
-- Correlation
+effect_size: Correlation
+count: 110
+count_type: studies
 tags:
 - Industrial/Organizational
 - Observational

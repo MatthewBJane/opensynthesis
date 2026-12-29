@@ -8,12 +8,9 @@ authors:
 journal: Annual Conference of the Cognitive Science Society
 paper_url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6476320/
 data_url: https://osf.io/nvc8m/
-data_license: CC-BY-4.0
-topic: Development
-n_studies: 32
-n_studies_unit: papers
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean difference
+count: 32
+count_type: studies
 tags:
 - Cognitive Development
 - Infants

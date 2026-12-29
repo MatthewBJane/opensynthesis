@@ -10,12 +10,9 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000389
 data_url: https://osf.io/pvgmn/?view_only=1cdf74558edb4ccc8ae39b4dbf9b712e
-data_license: Not stated
-topic: Cognition
-n_studies: 71
-n_studies_unit: studies
-effect_size:
-- Standardized mean difference
+effect_size: Standardized mean change
+count: 71
+count_type: studies
 tags:
 - Emotional Cognition
 - Cognitive Control
