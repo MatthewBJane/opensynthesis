@@ -1,0 +1,26 @@
+---
+title: 'Woods, Hawkins, and Scott (2010)'
+subtitle: 'Network meta-analysis on the log-hazard scale, combining count and hazard ratio statistics accounting for multi-arm trials: A tutorial'
+date: 2010/01/01
+authors:
+- 'Woods, B S'
+- 'Hawkins, N'
+- 'Scott, D A'
+journal: 'BMC Medical Research Methodology'
+paper_url: 'https://doi.org/10.1186/1471-2288-10-54'
+data_url: https://wviechtb.github.io/metadat/reference/dat.woods2010.html
+effect_size: 'Hazard ratio'
+count: 3
+count_type: studies
+tags:
+- Medicine
+- Pulmonology
+- Network Meta-Analysis
+- Intervention
+---
+
+**SUMMARY:** Deaths in trials of treatments for chronic obstructive pulmonary disease.
+
+**NOTE:** The paper is a tutorial on network meta-analysis that uses these data as an example.
+
+**DATA:** `dat.woods2010` in the R package [metadat](https://wviechtb.github.io/metadat/).
