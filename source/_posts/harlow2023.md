@@ -13,6 +13,9 @@ data_url: https://osf.io/8b49k/
 effect_size: Standardized mean difference
 count: 12
 count_type: studies
+subjects:
+- Neuroscience
+- Psychology
 tags:
 - Memory
 - Sleep

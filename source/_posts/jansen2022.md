@@ -13,6 +13,9 @@ data_url: https://osf.io/3qhar/
 effect_size: Standardized mean difference
 count: 487
 count_type: effect sizes
+subjects:
+- Education
+- Psychology
 tags:
 - Education
 - Motivation

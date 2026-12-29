@@ -11,6 +11,8 @@ data_url: https://osf.io/w3szh/
 effect_size: Correlation
 count: 71
 count_type: studies
+subjects:
+- Psychology
 tags:
 - Emotional Intelligence
 - Dark Triad

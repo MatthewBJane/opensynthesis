@@ -12,6 +12,9 @@ data_url: https://osf.io/abej9/
 effect_size: Standardized mean difference
 count: 77
 count_type: studies
+subjects:
+- Psychology
+- Medicine and health
 tags:
 - Cognitive Control
 - Cognitive Bias

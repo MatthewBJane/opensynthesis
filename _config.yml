@@ -56,6 +56,17 @@ prismjs:
   line_number: true
   tab_replace: ''
 
+# Subjects
+# Every dataset has one or two of these in its `subjects` field, main one first.
+subjects:
+  - Psychology
+  - Neuroscience
+  - Medicine and health
+  - Education
+  - Social sciences # sociology, criminology, politics, economics, business and management
+  - Biology and environment # ecology, evolution, genetics, agriculture and climate
+  - Physical sciences and engineering
+
 # Home page setting
 # path: Root path for your blogs index page. (default = '')
 # per_page: Posts displayed per page. (0 = disable pagination)

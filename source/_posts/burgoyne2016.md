@@ -15,6 +15,8 @@ data_url: https://osf.io/4zesc/
 effect_size: Correlation
 count: 19
 count_type: studies
+subjects:
+- Psychology
 tags:
 - Intelligence
 - Chess

@@ -11,6 +11,8 @@ data_url: https://osf.io/nvc8m/
 effect_size: Standardized mean difference
 count: 32
 count_type: studies
+subjects:
+- Psychology
 tags:
 - Cognitive Development
 - Infants

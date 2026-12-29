@@ -14,6 +14,8 @@ data_url: https://osf.io/42rsy/
 effect_size: Correlation
 count: 462
 count_type: studies
+subjects:
+- Psychology
 tags:
 - Well-Being
 - Personality

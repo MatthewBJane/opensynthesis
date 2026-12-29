@@ -15,6 +15,9 @@ data_url: https://osf.io/vx3mk/
 effect_size: Standardized mean difference
 count: 66
 count_type: effect sizes
+subjects:
+- Psychology
+- Medicine and health
 tags:
 - Mindfulness
 - Self-Administration

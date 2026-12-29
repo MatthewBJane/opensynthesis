@@ -10,6 +10,8 @@ data_url: https://osf.io/5y4km/
 effect_size: Correlation
 count: 133
 count_type: effect sizes
+subjects:
+- Psychology
 tags:
 - Intelligence/Cognitive Ability
 - Performance Adaptation

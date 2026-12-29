@@ -11,6 +11,9 @@ data_url: https://osf.io/ajhxv/
 effect_size: Standardized mean difference
 count: 63
 count_type: studies
+subjects:
+- Education
+- Psychology
 tags:
 - Growth Mindset
 - Intervention

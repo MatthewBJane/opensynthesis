@@ -19,6 +19,8 @@ data_url: https://github.com/LeonDLotter/MAsync
 effect_size: Brain coordinates
 count: 79
 count_type: studies
+subjects:
+- Neuroscience
 tags:
 - Interpersonal Synchrony
 - Activation Likelihood Estimation

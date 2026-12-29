@@ -16,6 +16,9 @@ data_url: https://osf.io/2fgey/
 effect_size: Standardized mean difference
 count: 55
 count_type: studies
+subjects:
+- Psychology
+- Education
 tags:
 - Growth Mindset
 - Education
