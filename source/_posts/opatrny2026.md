@@ -10,7 +10,7 @@ authors:
 journal: 'Journal of Labor Economics'
 paper_url: 'https://doi.org/10.1086/737989'
 data_url: 'https://meta-analysis.cz/class/'
-effect_size: 'Standardized change per student'
+effect_size: Regression coefficient
 count: 2819
 count_type: effect sizes
 tags:

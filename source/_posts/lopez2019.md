@@ -20,7 +20,7 @@ authors:
 journal: 'Psychological Medicine'
 paper_url: 'https://doi.org/10.1017/S003329171900120X'
 data_url: https://wviechtb.github.io/metadat/reference/dat.lopez2019.html
-effect_size: 'Standardized mean change'
+effect_size: Standardized mean difference
 count: 76
 count_type: studies
 tags:

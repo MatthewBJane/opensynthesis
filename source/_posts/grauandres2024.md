@@ -9,7 +9,7 @@ authors:
 journal: 'Global Ecology and Biogeography'
 paper_url: 'https://doi.org/10.1111/geb.13858'
 data_url: 'https://datadryad.org/dataset/doi:10.5061/dryad.0vt4b8h6j'
-effect_size: 'Hedges'' d'
+effect_size: Standardized mean difference
 count: 2363
 count_type: effect sizes
 tags:

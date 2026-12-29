@@ -11,7 +11,7 @@ authors:
 journal: 'Ecology Letters'
 paper_url: 'https://doi.org/10.1111/ele.14477'
 data_url: 'https://datadryad.org/dataset/doi:10.5061/dryad.73n5tb357'
-effect_size: 'Hedges'' g'
+effect_size: Standardized mean difference
 count: 747
 count_type: effect sizes
 tags:

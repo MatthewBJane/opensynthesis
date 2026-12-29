@@ -10,7 +10,7 @@ authors:
 journal: 'Proceedings of the National Academy of Sciences'
 paper_url: 'https://doi.org/10.1073/pnas.2107346118'
 data_url: 'https://osf.io/fywae/'
-effect_size: 'Cohen''s d'
+effect_size: Standardized mean difference
 count: 455
 count_type: effect sizes
 tags:

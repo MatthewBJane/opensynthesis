@@ -20,7 +20,7 @@ authors:
 journal: 'Biological Reviews'
 paper_url: 'https://doi.org/10.1002/brv.70190'
 data_url: 'https://datadryad.org/dataset/doi:10.5061/dryad.c2fqz61qr'
-effect_size: 'Hedges'' g'
+effect_size: Standardized mean difference
 count: 240
 count_type: studies
 tags:
