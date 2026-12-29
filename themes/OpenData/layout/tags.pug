@@ -9,5 +9,10 @@ block content
     ul.tags
       each t in site.tags.toArray().filter(t => t.length).sort((a, b) => a.name.localeCompare(b.name))
         li
-          a(href=url_for(t.path))= t.name
+          a(href=url_for(t.path))
+            each part, i in t.name.split('/')
+              if i
+                | /
+                wbr
+              = part
           = ' ' + t.length
