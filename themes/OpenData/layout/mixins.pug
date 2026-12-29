@@ -13,6 +13,12 @@ mixin make_post(item, is_detail)
 				a(href= url_for(item.paper_url))= "[Paper] "
 			if item.data_url
 				a(href= url_for(item.data_url))= " [Data]"
+		if item.effect_size || item.count
+			ul.post-facts
+				if item.effect_size
+					li= "Effect size: " + item.effect_size
+				if item.count
+					li= "Number of " + item.count_type + ": " + item.count
 		if is_detail
 			.post-content
 				p!= item.content

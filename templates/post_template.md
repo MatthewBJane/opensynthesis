@@ -9,8 +9,12 @@ authors:
 journal: NAME OF JOURNAL
 paper_url: DOI LINK TO PAPER
 data_url: LINK TO DATA REPOSITORY (OSF, ZENODO, ETC.)
+effect_size: TYPE OF EFFECT SIZE (E.G., Correlation, Standardized mean difference)
+count: NUMBER ONLY (E.G., 42)
+count_type: "WHAT THE NUMBER COUNTS: studies OR effect sizes"
 tags:
 - TAG1
 - TAG2
 ---
-| Number of studies (k): NUMBER OF STUDIES IN META-ANALYSIS | Effect size: TYPE OF EFFECT SIZE (E.G., "Correlation") | **ABSTRACT:** PASTE ABSTRACT HERE
+
+**ABSTRACT:** PASTE ABSTRACT HERE
