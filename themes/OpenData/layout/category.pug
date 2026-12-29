@@ -1,16 +1,11 @@
 extends partial/layout
 
-block site_title
-    != page.category + " · " + config.title
+include mixins
 
-block description
-    - var desc = __("Categories") + ' · ' + page.category + ' - ' + config.title;
-    meta(name="description", content=desc)
+block site_title
+  != page.category + ' · ' + config.title
 
 block content
-  .autopagerize_page_element: .content
-    .archive.animated.fadeInDown
-      ul.list-with-title
-        include mixins
-        +postList()
-        +make_pager(__('prev'), __('next'))
+  h1= page.category
+  p#count= page.posts.length + (page.posts.length === 1 ? ' dataset' : ' datasets')
+  +entries(page.posts)

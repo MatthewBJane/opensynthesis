@@ -1,94 +1,44 @@
-mixin make_post(item, is_detail)
-	.post.animated.fadeInDown
-		.post-title
-			h3
-				if is_detail
-					a= item.title
-				else
-					a(href= url_for(item.path))= item.title
-		.post-subtitle
-			h4!= item.subtitle
-		.post-links
-			if item.paper_url
-				a(href= url_for(item.paper_url))= "[Paper] "
-			if item.data_url
-				a(href= url_for(item.data_url))= " [Data]"
-		if item.effect_size || item.count
-			ul.post-facts
-				if item.effect_size
-					li= "Effect size: " + item.effect_size
-				if item.count
-					li= "Number of " + item.count_type + ": " + item.count
-		if is_detail
-			.post-content
-				p!= item.content
-				if theme.copyright.show
-					.tip!= (item.copyright || theme.copyright.default) + "<br>" + __("author") + ": " + (item.author || theme.author)
-		else
-			.post-content
-				if theme.useSummary
-					- var summary = item.excerpt || item.content
-					p!= truncate(strip_html(summary), {length: theme.summaryLength, separator: ' '})
-				else
-					.card
-						if item.excerpt
-							p!= item.excerpt
-						else
-							p!= item.summary || item.content
-		.post-footer: .meta
-			.info
-				if is_current('about')
-					span
-				else if is_current('guestbook')
-					span
-				else
-					if item.categories
-						- item.categories.sort('posts').each(function(item) {
-							a.tag(href=config.root + item.path, title= item.name)= item.name + " "
-						- });
-					if item.tags
-						i.fa.fa-tag
-						- item.tags.sort('posts').each(function(item) {
-							a.tag(href=config.root + item.path, title= item.name)= item.name + " "
-						- });
+mixin facts(item)
+  if item.effect_size || item.count
+    p.facts
+      if item.effect_size
+        span= item.effect_size
+      if item.count
+        span= item.count + ' ' + item.count_type
 
+mixin keywords(item)
+  if item.tags && item.tags.length
+    p.keywords
+      span Keywords: 
+      each t, i in item.tags.toArray()
+        if i
+          | , 
+        a(href=url_for(t.path))= t.name
 
+mixin links(item)
+  if item.data_url
+    a.primary(href=item.data_url) Data
+  if item.paper_url
+    a(href=item.paper_url) Paper
 
-mixin make_pager()
-	- var prev = page.prev_link
-	- var next = page.next_link
-	.pagination
-		ul.clearfix
-			if page.prev
-				li.pre.pagbuttons
-					a.btn(role="navigation",href=url_for(prev))= __('prev')
-			if page.next
-				li.next.pagbuttons
-					a.btn(role="navigation",href=url_for(next))= __('next')
+//- One dataset in a list. data-search holds what the search box matches besides the visible text.
+mixin entry(item)
+  article.entry(data-type=item.effect_size, data-search=[].concat(item.authors || []).join(' '))
+    h2
+      a(href=url_for(item.path))= item.title
+      if item.journal
+        = ' '
+        span.journal= item.journal
+    p.paper!= item.subtitle
+    +facts(item)
+    +keywords(item)
+    .links
+      +links(item)
+      details
+        summary= /<strong>SUMMARY:/.test(item.content) ? 'Summary' : 'Abstract'
+        .abstract!= item.content.replace(/<strong>(ABSTRACT|SUMMARY):<\/strong>\s*/, '')
 
-mixin postList()
-	.archive
-		- var year = 0;
-		- var change = false;
-		- var firstYear = true;
-		- page.posts.each(function (item) {
-			- var itemYear = date(item.date, 'YYYY') - 0;
-			- change = year !== itemYear;
-			- year = change ? itemYear : year;
-			if change
-				if firstYear
-					| <div class="listing-title">
-					!= year
-					| </div><ul class="listing">
-					- firstYear = false;
-				else
-					| </ul><div class="listing-title">
-					!= year
-					| </div><ul class="listing">
-
-			.listing-item
-				.listing-post
-					a(href= url_for(item.path), title= item.title)= item.title
-					div.post-time
-						span.date= date(item.date, 'MM-DD')
-		- })
+mixin entries(posts)
+  //- Newest first, then by author, so the order doesn't depend on file names
+  each item in posts.toArray().sort((a, b) => b.date - a.date || a.title.localeCompare(b.title))
+    +entry(item)
