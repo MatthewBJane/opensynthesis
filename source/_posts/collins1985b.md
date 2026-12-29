@@ -6,7 +6,7 @@ authors:
 - 'Collins, R'
 - 'Yusuf, S'
 - 'Peto, R'
-journal: 'British Medical Journal'
+journal: 'BMJ'
 paper_url: 'https://doi.org/10.1136/bmj.290.6461.17'
 data_url: https://wviechtb.github.io/metadat/reference/dat.collins1985b.html
 effect_size: 'Odds ratio'

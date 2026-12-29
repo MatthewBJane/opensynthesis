@@ -7,7 +7,7 @@ authors:
 - 'Bernardy, K'
 - 'Üçeyler, N'
 - 'Sommer, C'
-journal: 'Journal of the American Medical Association'
+journal: 'JAMA'
 paper_url: 'https://doi.org/10.1001/jama.2008.944'
 data_url: https://wviechtb.github.io/metadat/reference/dat.haeuser2009.html
 effect_size: 'Standardized mean difference'

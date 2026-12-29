@@ -7,7 +7,7 @@ authors:
 - 'Bourhis, J'
 - 'Domenge, C'
 - 'Designe, L'
-journal: 'Lancet'
+journal: 'The Lancet'
 paper_url: 'https://doi.org/10.1016/S0140-6736(00)90011-4'
 data_url: https://wviechtb.github.io/metadat/reference/dat.pignon2000.html
 effect_size: 'Hazard ratio'

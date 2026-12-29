@@ -9,7 +9,7 @@ authors:
 - 'Egger, M'
 - 'Stuck, A E'
 - 'Clough-Gorr, K M'
-journal: 'British Medical Journal'
+journal: 'BMJ'
 paper_url: 'https://doi.org/10.1136/bmj.c1718'
 data_url: https://wviechtb.github.io/metadat/reference/dat.bachmann2010.html
 effect_size: 'Odds ratio'

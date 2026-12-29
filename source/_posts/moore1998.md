@@ -8,7 +8,7 @@ authors:
 - 'Carroll, D'
 - 'Wiffen, P J'
 - 'McQuay, H J'
-journal: 'British Medical Journal'
+journal: 'BMJ'
 paper_url: 'https://doi.org/10.1136/bmj.316.7128.333'
 data_url: https://wviechtb.github.io/metadat/reference/dat.moore1998.html
 effect_size: 'Risk ratio'

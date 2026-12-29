@@ -5,7 +5,7 @@ date: 1999/01/01
 authors:
 - 'Anand, S S'
 - 'Yusuf, S'
-journal: 'Journal of the American Medical Association'
+journal: 'JAMA'
 paper_url: 'https://doi.org/10.1001/jama.282.21.2058'
 data_url: https://wviechtb.github.io/metadat/reference/dat.anand1999.html
 effect_size: 'Odds ratio'

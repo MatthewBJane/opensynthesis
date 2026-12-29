@@ -6,7 +6,7 @@ authors:
 - 'Baker, W L'
 - 'Baker, E L'
 - 'Coleman, C I'
-journal: 'Pharmacotherapy: The Journal of Human Pharmacology and Drug Therapy'
+journal: 'Pharmacotherapy'
 paper_url: 'https://doi.org/10.1592/phco.29.8.891'
 data_url: https://wviechtb.github.io/metadat/reference/dat.baker2009.html
 effect_size: 'Odds ratio'

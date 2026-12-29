@@ -10,7 +10,7 @@ authors:
 - 'Burdick, E'
 - 'Fineberg, H V'
 - 'Mosteller, F'
-journal: 'Journal of the American Medical Association'
+journal: 'JAMA'
 paper_url: 'https://doi.org/10.1001/jama.1994.03510330076038'
 data_url: https://wviechtb.github.io/metadat/reference/dat.colditz1994.html
 effect_size: 'Risk ratio'

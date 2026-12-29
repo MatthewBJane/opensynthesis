@@ -6,7 +6,7 @@ authors:
 - 'Hackshaw, A K'
 - 'Law, M R'
 - 'Wald, N J'
-journal: 'British Medical Journal'
+journal: 'BMJ'
 paper_url: 'https://doi.org/10.1136/bmj.315.7114.980'
 data_url: https://wviechtb.github.io/metadat/reference/dat.hackshaw1998.html
 effect_size: 'Risk ratio'

@@ -6,7 +6,7 @@ authors:
 - 'Hasselblad, V'
 - 'Eddy, D M'
 - 'Kotchmar, D J'
-journal: 'Journal of the Air and Waste Management Association'
+journal: 'Journal of the Air & Waste Management Association'
 paper_url: 'https://doi.org/10.1080/10473289.1992.10467018'
 data_url: https://wviechtb.github.io/metadat/reference/dat.dumouchel1994.html
 effect_size: 'Odds ratio'
