@@ -9,7 +9,7 @@ authors:
 journal: NAME OF JOURNAL
 paper_url: DOI LINK TO PAPER
 data_url: LINK TO DATA REPOSITORY (OSF, ZENODO, ETC.)
-effect_size: TYPE OF EFFECT SIZE (E.G., Correlation, Standardized mean difference)
+effect_size: STANDARD NAME ALREADY USED ON THE SITE (E.G., Standardized mean difference FOR COHEN'S d, HEDGES' g OR GLASS'S Δ)
 count: NUMBER ONLY (E.G., 42)
 count_type: "WHAT THE NUMBER COUNTS: studies OR effect sizes"
 tags:

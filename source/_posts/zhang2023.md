@@ -10,7 +10,7 @@ authors:
 journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000389
 data_url: https://osf.io/pvgmn/?view_only=1cdf74558edb4ccc8ae39b4dbf9b712e
-effect_size: Standardized mean change
+effect_size: Standardized mean difference
 count: 71
 count_type: studies
 tags:

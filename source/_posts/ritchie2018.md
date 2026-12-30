@@ -9,7 +9,7 @@ authors:
 journal: Psychological Science
 paper_url: https://doi.org/10.1177/0956797618774253
 data_url: https://osf.io/r8a24/
-effect_size: IQ points per year of education
+effect_size: Regression coefficient
 count: 142
 count_type: effect sizes
 tags:

@@ -11,7 +11,7 @@ authors:
 journal: 'Rheumatology'
 paper_url: 'https://doi.org/10.1093/rheumatology/keq169'
 data_url: https://wviechtb.github.io/metadat/reference/dat.lloyd2010.html
-effect_size: 'Mean change'
+effect_size: Mean difference
 count: 16
 count_type: studies
 tags:

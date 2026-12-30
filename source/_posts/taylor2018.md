@@ -14,7 +14,7 @@ authors:
 journal: 'AERA Open'
 paper_url: 'https://doi.org/10.1177/2332858418791991'
 data_url: 'https://www.openicpsr.org/openicpsr/project/109061/version/V1/view'
-effect_size: 'Hedges'' g'
+effect_size: Standardized mean difference
 count: 96
 count_type: studies
 tags:
