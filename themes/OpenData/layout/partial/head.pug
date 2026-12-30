@@ -6,7 +6,21 @@ title
     = config.title
 block description
   meta(name="description", content=theme.description)
-link(rel="icon", href=url_for(theme.favicon))
+- var share_title = page.title || config.title
+- var share_text = page.subtitle ? strip_html(page.subtitle) : theme.description
+meta(property="og:type", content="website")
+meta(property="og:site_name", content=config.title)
+meta(property="og:title", content=share_title)
+meta(property="og:description", content=share_text)
+meta(property="og:url", content=full_url_for(page.path || '/').replace(/index\.html$/, ''))
+meta(property="og:image", content=full_url_for(theme.social_banner))
+meta(property="og:image:width", content="1200")
+meta(property="og:image:height", content="630")
+meta(property="og:image:alt", content="OpenSynthesis: publicly available meta-analytic datasets")
+meta(name="twitter:card", content="summary_large_image")
+link(rel="icon", href=url_for(theme.favicon_fallback), sizes="32x32")
+link(rel="icon", href=url_for(theme.favicon), type="image/svg+xml")
+link(rel="apple-touch-icon", href=url_for(theme.touch_icon))
 link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
 link(rel="stylesheet", href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap")
 link(rel="stylesheet", href=url_for('css/site.css'))
