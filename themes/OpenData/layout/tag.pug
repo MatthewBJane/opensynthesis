@@ -6,6 +6,11 @@ block site_title
   != page.tag + ' · ' + config.title
 
 block content
+  - var category = keyword_categories().find(c => c.keywords.some(t => t.name === page.tag))
+  p.crumb
+    a(href=url_for('/') + '?category=' + encodeURIComponent(category.name))= category.name
   h1= page.tag
-  p#count= page.posts.length + (page.posts.length === 1 ? ' dataset' : ' datasets')
+  p#count
+    = page.posts.length + (page.posts.length === 1 ? ' dataset' : ' datasets') + ' · '
+    a(href=url_for('map/') + '#' + encodeURIComponent(page.tag)) See on the map
   +entries(page.posts)

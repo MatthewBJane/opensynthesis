@@ -1,0 +1,168 @@
+# The large category that each keyword sits under. A dataset belongs to every
+# category that one of its keywords is in. A keyword missing from this list shows
+# under "Other", and the build prints a warning.
+# color is used on the Map page; these six stay apart for color-blind readers.
+
+- name: Medicine & Health
+  color: '#1f86c9'
+  keywords:
+  - Medicine
+  - Alternative Medicine
+  - Cardiology
+  - COVID-19
+  - Dentistry
+  - Dermatology
+  - Diabetes
+  - Environmental Health
+  - Epidemiology
+  - Gastroenterology
+  - HIV
+  - Infectious Disease
+  - Intensive Care
+  - Neurology
+  - Obstetrics
+  - Oncology
+  - Pain
+  - Performance Adaptation
+  - Primary Care
+  - Pulmonology
+  - Rheumatology
+  - Sleep
+  - Smoking
+  - Sport
+  - Surgery
+  - Urology
+  - Vaccines
+
+- name: Mental Health
+  color: '#e88bf1'
+  keywords:
+  - Mental Health
+  - Biofeedback
+  - Cognitive Behavioral Therapy
+  - Depression
+  - Mindfulness
+  - Psychiatry
+  - PTSD
+  - Schizophrenia
+  - Well-Being
+
+- name: Psychology
+  color: '#5732bb'
+  keywords:
+  - Psychology
+  - Attachment Styles
+  - Attraction
+  - Auditory Perception
+  - Behavior
+  - Behavioral Science
+  - Chess
+  - Child-Parent Relationships
+  - Cognitive
+  - Cognitive Bias
+  - Cognitive Control
+  - Cognitive Development
+  - Creativity/Divergent Thinking
+  - Dark Triad
+  - Decision Making
+  - Emotional Cognition
+  - Emotional Intelligence
+  - Executive Functions
+  - Growth Mindset
+  - Human Factors
+  - Intelligence
+  - Intelligence/Cognitive Ability
+  - Interpersonal Synchrony
+  - Laterality
+  - Memory
+  - Metacognition
+  - Misinformation
+  - Mispronunciation
+  - Motivation
+  - Music
+  - Personality
+  - Persuasion
+  - Prejudice
+  - Priming
+  - Prosocial Behavior
+  - Socio-emotional Cognition
+
+- name: Biology & Environment
+  color: '#57be9a'
+  keywords:
+  - Biology
+  - Agriculture
+  - Animal Behavior
+  - Animals
+  - Biodiversity
+  - Climate Change
+  - Ecology
+  - Environment
+  - Evolution
+  - Fire
+  - Genetics
+  - Invasive Species
+  - Plants
+
+- name: Economics & Work
+  color: '#e3613e'
+  keywords:
+  - Economics
+  - Behavioral Economics
+  - Consumer Spending
+  - Economic Growth
+  - Energy
+  - Engineering
+  - Finance
+  - Foreign Investment
+  - Housing
+  - Industrial/Organizational
+  - International Trade
+  - Job Control
+  - Job Demands
+  - Labor
+  - Monetary Policy
+  - Protean/Boundaryless Orientations
+
+- name: Education & Society
+  color: '#b72280'
+  keywords:
+  - Education
+  - Bullying
+  - Communication
+  - Criminology
+  - Math
+  - Migration
+  - Political Science
+  - Research Funding
+  - Science Education
+  - Social Policy
+  - Social Work
+  - Sociology
+  - Teaching
+  - Testing
+  - Writing
+
+# How a synthesis was done or whom it studied, not its subject, so these
+# can be searched on the Map page but aren't drawn there.
+- name: Study Type & Population
+  keywords:
+  - Activation Likelihood Estimation
+  - Children
+  - Cumulative Meta-Analysis
+  - Diagnostic Accuracy
+  - Dose-Response
+  - EEG
+  - Experimental
+  - fMRI
+  - Geriatrics
+  - Individual Participant Data
+  - Infants
+  - Intervention
+  - Longitudinal
+  - Network Meta-Analysis
+  - Observational
+  - Phylogenetic
+  - Reliability Generalization
+  - Self-Administration
+  - Text Analysis

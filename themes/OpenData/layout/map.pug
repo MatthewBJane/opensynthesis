@@ -1,0 +1,34 @@
+extends partial/layout
+
+block site_title
+  != 'Map · ' + config.title
+
+block description
+  meta(name="description", content="An interactive map of every dataset in OpenSynthesis, linked by keyword.")
+
+block content
+  h1.hidden Map of the datasets
+  #map(data-src=url_for('map/data.json'), data-root=url_for('/'))
+    .controls
+      input#find(type="search", aria-label="Search the map", placeholder="Search keywords and datasets", autocomplete="off")
+      .switch(role="group", aria-label="Arrange by")
+        button#by-keyword(type="button", aria-pressed="true") Keywords
+        button#by-year(type="button", aria-pressed="false") Years
+      button#random(type="button") Random dataset
+    #legend(role="group", aria-label="Categories")
+    .stage
+      canvas(role="img", aria-label="Every dataset as a dot, gathered around its keywords and colored by category. The Keywords page has the same information as a list.")
+      p#loading(role="status") Loading the map…
+      #tip(hidden)
+      .zoom
+        button#in(type="button", aria-label="Zoom in") +
+        button#out(type="button", aria-label="Zoom out") −
+        button#fit(type="button") Reset
+    section#panel(aria-live="polite", hidden)
+    noscript
+      p The map needs JavaScript. The 
+        a(href=url_for('tags/')) Keywords
+        |  page lists the same information.
+
+block scripts
+  script(src=url_for('js/map.js'))
