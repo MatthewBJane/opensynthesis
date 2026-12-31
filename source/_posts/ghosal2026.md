@@ -1,0 +1,24 @@
+---
+title: 'Ghosal and Ghosal (2026)'
+subtitle: 'Risk–benefit trade-offs of GLP-1RAs and SGLT-2is in type 2 diabetes mellitus (T2D): systematic review, meta-analysis, and net benefit modeling'
+date: 2026/01/01
+authors:
+- 'Ghosal, S'
+- 'Ghosal, A'
+journal: 'Diabetes Therapy'
+paper_url: 'https://doi.org/10.1007/s13300-025-01817-5'
+data_url: 'https://doi.org/10.6084/m9.figshare.30162679'
+effect_size: 'Hazard ratio'
+count: 17
+count_type: studies
+tags:
+- 'Medicine'
+- 'Diabetes'
+- 'Cardiology'
+---
+
+**SUMMARY:** Cardiovascular outcome trials of GLP-1 receptor agonists and SGLT-2 inhibitors in type 2 diabetes, measuring cardiovascular, heart failure, kidney and safety outcomes.
+
+**NOTE:** Hazard ratios are in Efficacy_sheet.xlsx; risk ratios were used for safety outcomes.
+
+**DATA:** Data on Figshare (CC BY 4.0).

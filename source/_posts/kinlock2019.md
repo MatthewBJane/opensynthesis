@@ -1,0 +1,22 @@
+---
+title: 'Kinlock (2019)'
+subtitle: 'A meta-analysis of plant interaction networks reveals competitive hierarchies as well as facilitation and intransitivity'
+date: 2019/01/01
+authors:
+- 'Kinlock, N L'
+journal: 'The American Naturalist'
+paper_url: 'https://doi.org/10.1086/705293'
+data_url: 'https://doi.org/10.5061/dryad.1sm06sp'
+effect_size: 'Relative interaction index'
+count: 31
+count_type: effect sizes
+tags:
+- 'Ecology'
+- 'Plants'
+---
+
+**SUMMARY:** Published experiments that grew plant species in pairs and alone, recast as networks of competitive and facilitative interactions for each community.
+
+**NOTE:** The count is the number of plant interaction networks; the number of source studies is not stated in the abstract or data description.
+
+**DATA:** Data on Dryad (CC0).

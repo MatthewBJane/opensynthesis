@@ -1,0 +1,40 @@
+---
+title: 'Santos et al. (2026)'
+subtitle: 'Mate choice copying in non-human animals: an update of two meta-analyses'
+date: 2026/01/01
+authors:
+- 'Santos, E S A'
+- 'Milenović, A'
+- 'Arct, A'
+- 'Lenz, A'
+- 'Mizuno, A'
+- 'Schneider, C'
+- 'Sosiak, C'
+- 'Lundgren, E'
+- 'Qin, H'
+- 'Gross, I'
+- 'Celeste, J'
+- 'Morrison, K'
+- 'Zakir, M'
+- 'Purgar, M'
+- 'Ortega, S'
+- 'Hernandez, S'
+- 'Nakagawa, S'
+- 'Lagisz, M'
+journal: 'Biology Open'
+paper_url: 'https://doi.org/10.1242/bio.062878'
+data_url: 'https://doi.org/10.5281/zenodo.21829677'
+effect_size: 'Standardized mean difference'
+count: 87
+count_type: studies
+tags:
+- 'Biology'
+- 'Animal Behavior'
+- 'Evolution'
+---
+
+**SUMMARY:** Experiments on 33 animal species testing whether seeing others' mating decisions changes an individual's mate choice.
+
+**NOTE:** A second dataset uses odds ratios (172 effect sizes from 69 studies).
+
+**DATA:** Data on Zenodo (CC BY 4.0).

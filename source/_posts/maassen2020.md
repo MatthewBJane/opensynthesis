@@ -1,0 +1,25 @@
+---
+title: 'Maassen et al. (2020)'
+subtitle: 'Reproducibility of individual effect sizes in meta-analyses in psychology'
+date: 2020/01/01
+authors:
+- 'Maassen, E'
+- 'van Assen, M A L M'
+- 'Nuijten, M B'
+- 'Olsson-Collentine, A'
+- 'Wicherts, J M'
+journal: 'PLOS ONE'
+paper_url: 'https://doi.org/10.1371/journal.pone.0233107'
+data_url: 'https://osf.io/7nsmd/'
+effect_size: 'Correlation'
+count: 500
+count_type: effect sizes
+tags:
+- 'Psychology'
+---
+
+**SUMMARY:** Primary study effects sampled from 33 published psychology meta-analyses and recalculated to check whether the reported values could be reproduced.
+
+**NOTE:** 253 of the 500 effects are correlations and 247 are standardized mean differences.
+
+**DATA:** Data on OSF (CC0).
