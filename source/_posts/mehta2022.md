@@ -1,0 +1,29 @@
+---
+title: 'Mehta et al. (2022)'
+subtitle: 'Outcomes of over 40,000 eyes treated for diabetic macula edema in routine clinical practice: a systematic review and meta-analysis'
+date: 2022/01/01
+authors:
+- 'Mehta, H'
+- 'Nguyen, V'
+- 'Barthelmes, D'
+- 'Pershing, S'
+- 'Chi, G C'
+- 'Dopart, P'
+- 'Gillies, M C'
+journal: 'Advances in Therapy'
+paper_url: 'https://doi.org/10.1007/s12325-022-02326-8'
+data_url: 'https://rdrr.io/cran/jarbes/man/macula_rwe.html'
+effect_size: 'Mean change'
+count: 83
+count_type: studies
+tags:
+- 'Medicine'
+- 'Diabetes'
+- 'Observational'
+---
+
+**SUMMARY:** Observational studies of routine treatment for diabetic macular edema, measuring mean change in visual acuity 12 months after starting treatment.
+
+**NOTE:** Effects are changes from baseline within a group. The package calls its 83 rows studies, but some may share a study.
+
+**DATA:** `macula_rwe` in the R package [jarbes](https://rdrr.io/cran/jarbes/man/macula_rwe.html) (GPL).
