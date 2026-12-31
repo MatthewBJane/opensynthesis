@@ -34,6 +34,7 @@ input::placeholder{color:var(--mute);opacity:1}
 input:placeholder-shown{text-overflow:ellipsis}
 input:focus,select:focus{border-color:var(--blue);outline:3px solid #cfe6f6;outline-offset:0}
 #count{color:var(--mute);font-size:14px;margin:0}
+.results{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
 
 /* Datasets */
 .entry{padding-block:26px;border-bottom:1px solid var(--line)}
@@ -48,8 +49,8 @@ input:focus,select:focus{border-color:var(--blue);outline:3px solid #cfe6f6;outl
 .links{display:flow-root;margin-bottom:-10px}
 .links>a{float:left;margin:0 10px 10px 0}
 .links summary{margin-bottom:10px}
-.links>a,summary,#more{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--deep);display:inline-flex;align-items:center;cursor:pointer;background:#fff;color:var(--deep);text-decoration:none}
-.links>a:hover,#more:hover{background:var(--pale)}
+.links>a,summary,#more,#csv{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--deep);display:inline-flex;align-items:center;cursor:pointer;background:#fff;color:var(--deep);text-decoration:none}
+.links>a:hover,#more:hover,#csv:hover{background:var(--pale)}
 .links>a.primary{background:var(--deep);color:#fff}
 .links>a.primary:hover{background:#0f4f7e}
 summary{border-color:transparent;padding-inline:8px;list-style:none}
