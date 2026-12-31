@@ -18,6 +18,10 @@ tags:
 - 'Ecology'
 - 'Energy'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Coeffs_in_Analysis.csv`.'
 ---
 
 **SUMMARY:** Studies relating distance to energy infrastructure to grouse habitat selection, survival and attendance at breeding display sites.

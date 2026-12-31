@@ -1,6 +1,7 @@
 ---
-title: 'Higgins, White, and Wood (2008)'
+title: 'Higgins et al. (2008)'
 subtitle: 'Imputation methods for missing outcome data in meta-analysis of clinical trials'
+permalink: higgins-white-and-wood-2008/
 date: 2008/01/01
 authors:
 - 'Higgins, J P T'
@@ -17,6 +18,16 @@ tags:
 - Psychiatry
 - Schizophrenia
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.higgins2008", package = "metadat")
+    View(dat.higgins2008)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.higgins2008, "dat.higgins2008.csv")`.'
 ---
 
 **SUMMARY:** Trials of haloperidol versus placebo for schizophrenia, including how many outcomes were missing in each group.

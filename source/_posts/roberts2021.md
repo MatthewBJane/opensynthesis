@@ -1,6 +1,6 @@
 ---
 title: 'Roberts et al. (2021)'
-subtitle: 'Treatment for bleeding oesophageal varices in people with decompensated liver cirrhosis: a network meta-analysis'
+subtitle: 'Treatment for bleeding oesophageal varices in people with decompensated liver cirrhosis: A network meta-analysis'
 date: 2021/01/01
 authors:
 - 'Roberts, D'
@@ -29,9 +29,12 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Appendix 2 Raw data.xlsx`.'
 ---
 
-**SUMMARY:** Randomized trials comparing treatments for bleeding oesophageal varices in adults with decompensated cirrhosis, measuring mortality and other outcomes up to six weeks.
+**SUMMARY:** Randomized trials comparing treatments for bleeding esophageal varices in adults with decompensated cirrhosis, measuring mortality and other outcomes up to six weeks.
 
 **NOTE:** Data are laid out for OpenBUGS, by outcome. Rate ratios are used for some outcomes.
 

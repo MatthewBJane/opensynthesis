@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies published from 2015 to 2019 in Ghana, measuring the prevalence of hepatitis B infection in different population groups.

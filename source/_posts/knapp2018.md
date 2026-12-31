@@ -14,6 +14,9 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Environment'
+download:
+  steps:
+  - 'Click Download on `MetaAnalysis_DataForSubmission.xlsx`.'
 ---
 
 **SUMMARY:** Field studies comparing organic with conventional farming, or no-tillage with conventional tillage, on crop yield and its variability across years.

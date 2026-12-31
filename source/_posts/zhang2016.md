@@ -1,6 +1,6 @@
 ---
 title: 'Zhang et al. (2016)'
-subtitle: 'Efficacy and safety of bevacizumab plus erlotinib versus bevacizumab or erlotinib alone in the treatment of non-small-cell lung cancer: a systematic review and meta-analysis'
+subtitle: 'Efficacy and safety of bevacizumab plus erlotinib versus bevacizumab or erlotinib alone in the treatment of non-small-cell lung cancer: A systematic review and meta-analysis'
 date: 2016/01/01
 authors:
 - 'Zhang, S'
@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `data extraction-bmjopen-2016-011714.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials in non-small-cell lung cancer comparing bevacizumab plus erlotinib with either drug alone on survival, tumor response and adverse events.

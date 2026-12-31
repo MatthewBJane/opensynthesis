@@ -21,6 +21,10 @@ tags:
 - 'Attachment Styles'
 - 'Depression'
 - 'Child-Parent Relationships'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of mothers and children aged 2 to 7, comparing maternal depression symptoms between child attachment groups.

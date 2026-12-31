@@ -28,10 +28,20 @@ tags:
 - 'Medicine'
 - 'Infants'
 - 'Obstetrics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Data'
+    about: 'Data for the prevalence analysis'
+  - name: 'S2 Data'
+    about: 'Data on the associated factors'
 ---
 
 **SUMMARY:** Studies of lactating women in Ethiopia measuring how many use effective breastfeeding techniques and which factors are associated with doing so.
 
-**NOTE:** Associated factors are pooled as odds ratios; those data are in a separate file, S2 Data.
+**NOTE:** Associated factors are pooled as odds ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

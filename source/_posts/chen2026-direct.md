@@ -1,6 +1,6 @@
 ---
 title: 'Chen et al. (2026)'
-subtitle: 'Direct oral anticoagulants versus vitamin K antagonists after pulmonary endarterectomy: a systematic review and meta-analysis'
+subtitle: 'Direct oral anticoagulants versus vitamin K antagonists after pulmonary endarterectomy: A systematic review and meta-analysis'
 permalink: chen2026-direct/
 date: 2026/01/01
 authors:
@@ -22,6 +22,10 @@ tags:
 - 'Pulmonology'
 - 'Cardiology'
 - 'Surgery'
+download:
+  steps:
+  - 'Under Files, click `Data.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing direct oral anticoagulants with vitamin K antagonists after pulmonary endarterectomy, measuring clot recurrence, bleeding and death.

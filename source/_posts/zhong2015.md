@@ -18,6 +18,10 @@ tags:
 - 'Neurology'
 - 'Geriatrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Prospective cohort and nested case-control studies relating benzodiazepine use to the risk of dementia.

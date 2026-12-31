@@ -25,6 +25,10 @@ tags:
 - 'Mental Health'
 - 'Well-Being'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of resilience training programs in adults, measuring resilience, quality of life, self-efficacy, depression, stress and anxiety.

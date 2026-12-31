@@ -1,6 +1,7 @@
 ---
-title: 'Bornmann, Mutz, and Daniel (2007)'
+title: 'Bornmann et al. (2007)'
 subtitle: 'Gender differences in grant peer review: A meta-analysis'
+permalink: bornmann-mutz-and-daniel-2007/
 date: 2007/01/01
 authors:
 - 'Bornmann, L'
@@ -16,6 +17,16 @@ tags:
 - Sociology
 - Research Funding
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.bornmann2007", package = "metadat")
+    View(dat.bornmann2007)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bornmann2007, "dat.bornmann2007.csv")`.'
 ---
 
 **SUMMARY:** Differences between women and men in the chance of being awarded research grants and fellowships.

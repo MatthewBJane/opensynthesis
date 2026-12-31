@@ -1,6 +1,6 @@
 ---
 title: 'Russo et al. (2026)'
-subtitle: 'Molecular Tumor Boards clinical impact on patient care and structural features: a systematic review and meta-analysis'
+subtitle: 'Molecular Tumor Boards clinical impact on patient care and structural features: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Russo, L'
@@ -19,6 +19,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `dataset_v2.xlsx`.'
 ---
 
 **SUMMARY:** Studies of cancer patients given therapy recommended by molecular tumor boards, measuring overall survival, progression-free survival and tumor response.

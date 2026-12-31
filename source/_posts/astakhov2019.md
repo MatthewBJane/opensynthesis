@@ -1,6 +1,7 @@
 ---
-title: 'Astakhov, Havranek, and Novak (2019)'
-subtitle: 'Firm Size and Stock Returns: A Quantitative Survey'
+title: 'Astakhov et al. (2019)'
+subtitle: 'Firm size and stock returns: A quantitative survey'
+permalink: astakhov-havranek-and-novak-2019/
 date: 2019/01/01
 authors:
 - 'Astakhov, A'
@@ -16,6 +17,10 @@ tags:
 - Economics
 - Finance
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `size.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("size.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how much more small companies' stocks return than large companies', collected from 102 studies.

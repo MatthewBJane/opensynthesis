@@ -22,6 +22,10 @@ tags:
 - 'Vaccines'
 - 'COVID-19'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Under Files, click `Extracted data from included studies.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of influenza and COVID-19 vaccination in hemodialysis patients and controls, measuring antibody response (seroconversion and seroprotection).

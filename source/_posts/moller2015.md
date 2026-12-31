@@ -16,10 +16,12 @@ tags:
 - 'Environmental Health'
 - 'Genetics'
 - 'Evolution'
+download:
+  steps:
+  - 'Scroll to Electronic supplementary material and find `Supplementary Table 2`.'
+  - 'Click the XLS download there and open it in Excel.'
 ---
 
 **SUMMARY:** Published studies relating radiation from the Chernobyl accident to mutation rates in 30 species of plants and animals, including humans.
-
-**NOTE:** The data are in Supplementary Table 2 (xls).
 
 **DATA:** Data at the linked page (CC BY-NC-ND 4.0).

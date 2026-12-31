@@ -1,6 +1,6 @@
 ---
 title: 'Dreisoerner et al. (2026)'
-subtitle: 'Prevalence and severity of mental health problems in early-career researchers: a systematic review and meta-analysis'
+subtitle: 'Prevalence and severity of mental health problems in early-career researchers: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Dreisoerner, A'
@@ -19,10 +19,21 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Education'
+download:
+  steps:
+  - 'Under Files, click the file you need.'
+  - 'Click Download.'
+  files:
+  - name: '2026-02-19_long format file.xlsx'
+    about: 'Study data arranged in long format'
+  - name: '2026-02-19_wide format file.xlsx'
+    about: 'Study data arranged in wide format'
+  - name: 'Codebook.docx'
+    about: 'Codebook explaining the data columns'
 ---
 
 **SUMMARY:** Studies of early-career researchers reporting how common and how severe depression, anxiety, and other mental health problems are.
 
-**NOTE:** The data also include four primary databases; symptom severity scores were pooled as a second metric.
+**NOTE:** The data also include four original datasets; symptom severity scores were pooled as a second metric.
 
 **DATA:** Data on OSF.

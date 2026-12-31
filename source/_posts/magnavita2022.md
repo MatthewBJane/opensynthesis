@@ -1,6 +1,6 @@
 ---
 title: 'Magnavita et al. (2022)'
-subtitle: 'Occupational Lyme disease: a systematic review and meta-analysis'
+subtitle: 'Occupational Lyme disease: A systematic review and meta-analysis'
 date: 2022/01/01
 authors:
 - 'Magnavita, N'
@@ -17,6 +17,14 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `2 Meta-Essentials 1.xlsx`.'
+  files:
+  - name: '2 Meta-Essentials 1.xlsx'
+    about: 'Study counts, with first subgroup coding'
+  - name: '2 Meta-Essentials 2.xlsx'
+    about: 'Same counts with different subgroup coding'
 ---
 
 **SUMMARY:** Studies measuring antibodies to Lyme disease bacteria in outdoor workers and comparison groups.

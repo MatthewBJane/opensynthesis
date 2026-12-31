@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.carless", package = "altmeta")
+    View(dat.carless)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.carless, "dat.carless.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of platelet-rich plasmapheresis in surgery patients, measuring how many received a donor red blood cell transfusion.

@@ -15,6 +15,16 @@ count_type: studies
 tags:
 - 'Economics'
 - 'Labor'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("RoBMA")
+    data("Havrankova2025", package = "RoBMA")
+    View(Havrankova2025)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Havrankova2025, "Havrankova2025.csv")`.'
 ---
 
 **SUMMARY:** Studies estimating how perceived beauty relates to earnings or productivity at work.

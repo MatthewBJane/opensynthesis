@@ -18,6 +18,19 @@ tags:
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
 - 'Intensive Care'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    url <- "https://cran.r-project.org/src/contrib/Archive/CAMAN/CAMAN_0.78.tar.gz"
+    download.file(url, "CAMAN.tar.gz", mode = "wb")
+    untar("CAMAN.tar.gz")
+    load("CAMAN/data/PCT.RData")
+    View(PCT)
+  after:
+  - 'CRAN no longer offers `CAMAN`, so this takes the data from its archive.'
+  - 'To save it as a spreadsheet, run `write.csv(PCT, "PCT.csv")`.'
 ---
 
 **SUMMARY:** Studies of procalcitonin blood levels for telling sepsis from non-infectious systemic inflammation in critically ill patients.

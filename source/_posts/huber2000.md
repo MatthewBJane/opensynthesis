@@ -22,6 +22,16 @@ tags:
 - Urology
 - Individual Participant Data
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.huber2000", package = "metadat")
+    View(dat.huber2000)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.huber2000, "dat.huber2000.csv")`.'
 ---
 
 **SUMMARY:** Individual data on the number of repeat infections for 601 patients in trials of the bacterial extract OM-89.

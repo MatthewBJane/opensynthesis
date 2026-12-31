@@ -15,6 +15,16 @@ tags:
 - 'Psychology'
 - 'Education'
 - 'Memory'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaselection")
+    data("interleaved_learning", package = "metaselection")
+    View(interleaved_learning)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(interleaved_learning, "interleaved_learning.csv")`.'
 ---
 
 **SUMMARY:** Experiments comparing interleaved with blocked presentation of learning material, measuring inductive learning.

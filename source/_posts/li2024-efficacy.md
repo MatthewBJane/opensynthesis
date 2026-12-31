@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of berberine added to 5-aminosalicylic acid for ulcerative colitis, measuring clinical response, disease activity, inflammatory markers, and adverse events.

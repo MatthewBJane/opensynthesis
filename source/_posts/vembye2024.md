@@ -15,6 +15,20 @@ count_type: studies
 tags:
 - 'Education'
 - 'Teaching'
+download:
+  steps:
+  - 'Under Components, open "Background material".'
+  - 'Under Files, open the `Data` folder, click `coteach_effect_sizes_rehydrated.RData` and download it.'
+  - 'Open it in R with `load("coteach_effect_sizes_rehydrated.RData")`.'
+  files:
+  - name: 'coteach_effect_sizes_rehydrated.RData'
+    about: 'Effect size data for the meta-analysis'
+  - name: 'Coding scheme (data) quality checked 4 [rehydrated].xlsx'
+    about: 'Coding sheet with the extracted data'
+  - name: 'Sensitivity analysis datasets'
+    about: 'Folder of data for sensitivity checks'
+  - name: 'subgroup_dat.rds'
+    about: 'Data for the subgroup analyses'
 ---
 
 **SUMMARY:** Treatment and control group studies of co-teaching and related collaborative instruction in primary and secondary schools, measuring academic achievement.

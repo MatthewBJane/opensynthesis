@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from three African regions reporting how many women used preconception care, and factors associated with its use.

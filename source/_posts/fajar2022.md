@@ -1,6 +1,6 @@
 ---
 title: 'Fajar et al. (2022)'
-subtitle: 'Global prevalence and potential influencing factors of COVID-19 vaccination hesitancy: a meta-analysis'
+subtitle: 'Global prevalence and potential influencing factors of COVID-19 vaccination hesitancy: A meta-analysis'
 date: 2022/01/01
 authors:
 - 'Fajar, J K'
@@ -56,6 +56,16 @@ tags:
 - 'Epidemiology'
 - 'COVID-19'
 - 'Vaccines'
+download:
+  steps:
+  - 'Click Download on `Prevalence data.xlsx`.'
+  files:
+  - name: 'Prevalence data.xlsx'
+    about: 'Hesitant and total numbers per study'
+  - name: 'Files named after factors, like `GENDER.xlsx`'
+    about: 'One file per factor linked to hesitancy'
+  - name: 'BASELINE CHARACTERISTICS AND QUALITY ASSESSMENT.xlsx'
+    about: 'Study characteristics and quality ratings'
 ---
 
 **SUMMARY:** Surveys of COVID-19 vaccine hesitancy, recording the share of people hesitant and demographic, health, and behavioral factors linked to it.

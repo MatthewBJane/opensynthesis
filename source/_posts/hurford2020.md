@@ -15,10 +15,13 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'Scroll to the supplementary material and click `mmc1.xlsx`.'
 ---
 
 **SUMMARY:** Studies comparing sugammadex with neostigmine or placebo in adults under general anesthesia, measuring reversal time, recovery stay and side effects.
 
-**NOTE:** Data are in the supplementary file mmc1.xlsx. Bradycardia and nausea or vomiting are pooled as odds ratios.
+**NOTE:** Bradycardia and nausea or vomiting are pooled as odds ratios.
 
 **DATA:** Data on PubMed Central (CC BY).

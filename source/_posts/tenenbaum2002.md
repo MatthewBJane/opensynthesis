@@ -15,6 +15,16 @@ tags:
 - 'Psychology'
 - 'Children'
 - 'Child-Parent Relationships'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Tenenbaum02", package = "metaSEM")
+    View(Tenenbaum02)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Tenenbaum02, "Tenenbaum02.csv")`.'
 ---
 
 **SUMMARY:** Studies correlating parents' gender schemas with their children's gender-related self-concepts, attitudes, interests, and occupational attitudes.

@@ -1,6 +1,6 @@
 ---
 title: 'Thomas et al. (2020)'
-subtitle: 'Therapeutic potential of extracellular vesicles in preclinical stroke models: a systematic review and meta-analysis'
+subtitle: 'Therapeutic potential of extracellular vesicles in preclinical stroke models: A systematic review and meta-analysis'
 date: 2020/01/01
 authors:
 - 'Thomas, J M'
@@ -17,6 +17,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Neurology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `2019.08.22 R Raw Data For Submission.xlsx`.'
 ---
 
 **SUMMARY:** Animal studies of extracellular vesicle treatment after experimental stroke, measuring lesion volume and neurological score.

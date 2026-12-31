@@ -17,6 +17,15 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Education'
+download:
+  steps:
+  - 'Click `multiline.csv`.'
+  - 'For the codebook, look under Items Connected to this Dataset.'
+  files:
+  - name: 'multiline.csv'
+    about: 'One row for each effect size'
+  - name: 'Codebook: reading anxiety meta-analysis - codebook'
+    about: 'Explains how each variable was coded'
 ---
 
 **SUMMARY:** Studies from 14 countries reporting correlations between reading anxiety and reading achievement.

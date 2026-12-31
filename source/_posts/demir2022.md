@@ -18,6 +18,16 @@ tags:
 - Reliability Generalization
 - Infants
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.demir2022", package = "metadat")
+    View(dat.demir2022)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.demir2022, "dat.demir2022.csv")`.'
 ---
 
 **SUMMARY:** Reliability of the Mother-to-Infant Bonding Scale, with 33 coefficients from 26 studies.

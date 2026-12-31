@@ -1,6 +1,7 @@
 ---
-title: 'Hackshaw, Law, and Wald (1997)'
+title: 'Hackshaw et al. (1997)'
 subtitle: 'The accumulated evidence on lung cancer and environmental tobacco smoke'
+permalink: hackshaw-law-and-wald-1997/
 date: 1997/01/01
 authors:
 - 'Hackshaw, A K'
@@ -17,6 +18,16 @@ tags:
 - Epidemiology
 - Oncology
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.hackshaw1998", package = "metadat")
+    View(dat.hackshaw1998)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.hackshaw1998, "dat.hackshaw1998.csv")`.'
 ---
 
 **SUMMARY:** Lung cancer in women who never smoked and whose husbands did or did not smoke.

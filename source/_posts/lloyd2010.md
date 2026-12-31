@@ -18,6 +18,16 @@ tags:
 - Medicine
 - Rheumatology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.lloyd2010", package = "metadat")
+    View(dat.lloyd2010)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.lloyd2010, "dat.lloyd2010.csv")`.'
 ---
 
 **SUMMARY:** Improvement in disease activity and disability among people with rheumatoid arthritis who switch to another anti-TNF drug.

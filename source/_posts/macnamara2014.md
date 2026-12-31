@@ -16,6 +16,16 @@ tags:
 - 'Psychology'
 - 'Music'
 - 'Education'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("esci")
+    data("data_macnamara_r_ma", package = "esci")
+    View(data_macnamara_r_ma)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(data_macnamara_r_ma, "data_macnamara_r_ma.csv")`.'
 ---
 
 **SUMMARY:** Correlations between amount of deliberate practice and level of musical performance.

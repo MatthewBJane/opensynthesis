@@ -15,6 +15,16 @@ count_type: effect sizes
 tags:
 - 'Psychology'
 - 'Industrial/Organizational'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Jaramillo05", package = "metaSEM")
+    View(Jaramillo05)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Jaramillo05, "Jaramillo05.csv")`.'
 ---
 
 **SUMMARY:** Studies of sales and nonsales employees correlating organizational commitment with job performance.

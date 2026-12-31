@@ -17,6 +17,16 @@ tags:
 - 'Psychology'
 - 'Neurology'
 - 'Executive Functions'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("schroeder2020", package = "psymetadata")
+    View(schroeder2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(schroeder2020, "schroeder2020.csv")`.'
 ---
 
 **SUMMARY:** Studies testing transcranial direct current stimulation in healthy and clinical samples, measuring inhibitory control with go/no-go or stop-signal tasks.

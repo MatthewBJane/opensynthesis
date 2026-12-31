@@ -1,6 +1,6 @@
 ---
 title: 'Chenna et al. (2022)'
-subtitle: 'Prevalence of musculoskeletal disorders among dental healthcare providers: a systematic review and meta-analysis'
+subtitle: 'Prevalence of musculoskeletal disorders among dental healthcare providers: A systematic review and meta-analysis'
 date: 2022/01/01
 authors:
 - 'Chenna, D'
@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Data MSD mendeley.xlsx`.'
 ---
 
 **SUMMARY:** Studies reporting how many dentists, dental students, hygienists, and dental auxiliaries had musculoskeletal disorders.

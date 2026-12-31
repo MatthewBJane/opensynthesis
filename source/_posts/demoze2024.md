@@ -24,6 +24,10 @@ tags:
 - 'Infectious Disease'
 - 'Children'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of school-age children in Ethiopia measuring the share with scabies and factors associated with it.

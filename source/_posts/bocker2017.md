@@ -15,6 +15,10 @@ tags:
 - 'Economics'
 - 'Agriculture'
 - 'Environment'
+download:
+  steps:
+  - 'Under Downloads, click `Dataset on elasticity of demand for pesticides`.'
+  - 'Open the text file in Excel or a text editor.'
 ---
 
 **SUMMARY:** Studies from Europe and North America estimating how demand for pesticides changes when pesticide prices change.

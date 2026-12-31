@@ -13,10 +13,15 @@ count: 19
 count_type: studies
 tags:
 - 'Psychology'
+download:
+  steps:
+  - 'Scroll to Supplementary material.'
+  - 'Under Supplementary File 3, click the link to access the data.'
+  - 'Open it and find Table S1.'
 ---
 
 **SUMMARY:** Experiments recording physiological activity before randomly chosen stimuli, comparing responses that precede different stimulus types.
 
-**NOTE:** Study-level effect sizes are in Table S1 of Supplementary File 3. These figures are for version 2; version 1 had 18 studies and 34 effect sizes.
+**NOTE:** The figures shown here are for version 2; version 1 had 18 studies and 34 effect sizes.
 
 **DATA:** Data at the linked page (CC0).

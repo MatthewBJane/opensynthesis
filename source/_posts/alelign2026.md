@@ -20,6 +20,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Observational studies of women who gave birth in East African health facilities, measuring person-centered maternity care scores and factors associated with them.

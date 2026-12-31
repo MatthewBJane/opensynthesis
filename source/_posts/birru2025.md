@@ -18,10 +18,14 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Cohort studies and one trial of penicillin G injections for rheumatic heart disease, measuring the incidence of severe adverse reactions.
 
-**NOTE:** Incidence was pooled per 10,000 cases and per 10,000 injections. The data are in a Word document.
+**NOTE:** Incidence was pooled per 10,000 cases and per 10,000 injections.
 
 **DATA:** Data in the journal's supporting files (CC BY).

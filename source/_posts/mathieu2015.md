@@ -17,10 +17,20 @@ tags:
 - 'Psychology'
 - 'Industrial/Organizational'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Mathieu15", package = "metaSEM")
+    str(Mathieu15)
+  after:
+  - '`Mathieu15` is a list with several parts. Type `Mathieu15$` and pick one to open it.'
 ---
 
 **SUMMARY:** Panel studies of work and student teams, measuring correlations between team cohesion and team performance at two time points.
 
-**NOTE:** The data are correlation matrices from the paper's Table 1; the paper's own student team samples are a separate primary study.
+**NOTE:** The data are correlation matrices from the paper's Table 1; the paper also reports a separate primary study of student teams.
 
 **DATA:** `Mathieu15` in the R package [metaSEM](https://rdrr.io/cran/metaSEM/man/Mathieu15.html) (GPL).

@@ -1,6 +1,6 @@
 ---
 title: 'Cipriani et al. (2018)'
-subtitle: 'Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis'
+subtitle: 'Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: A systematic review and network meta-analysis'
 date: 2018/01/01
 authors:
 - 'Cipriani, A'
@@ -33,6 +33,10 @@ tags:
 - Psychiatry
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Cipriani et al_GRISELDA_Lancet 2018_Open data.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials comparing 21 antidepressants with placebo or each other, with response and dropout rates.

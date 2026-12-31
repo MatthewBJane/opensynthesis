@@ -1,6 +1,6 @@
 ---
 title: 'Bajzik et al. (2020)'
-subtitle: 'Estimating the Armington Elasticity: The Importance of Study Design and Publication Bias'
+subtitle: 'Estimating the Armington elasticity: The importance of study design and publication bias'
 date: 2020/01/01
 authors:
 - 'Bajzik, J'
@@ -17,6 +17,9 @@ tags:
 - Economics
 - International Trade
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `armington.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of how easily buyers switch between domestic and foreign goods, with 32 variables describing how each was obtained.

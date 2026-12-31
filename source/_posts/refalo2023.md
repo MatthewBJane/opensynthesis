@@ -17,6 +17,23 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, open the `Data and Code` folder.'
+  - 'Click the file you need, then click Download.'
+  files:
+  - name: 'Data Extraction.xlsx'
+    about: 'Data extracted from the included studies'
+  - name: 'failVSnonfail_data.xlsx'
+    about: 'Set failure versus non-failure comparisons'
+  - name: 'nonfail_data.xlsx'
+    about: 'Data for the non-failure training analysis'
+  - name: 'highVSmodVL_data.xlsx'
+    about: 'High versus moderate velocity loss data'
+  - name: 'LowModHighVL_data.xlsx'
+    about: 'Low, moderate and high velocity loss'
+  - name: 'SetFail.VLcond_data.xlsx'
+    about: 'Set failure and velocity loss conditions'
 ---
 
 **SUMMARY:** Studies comparing resistance training to set failure with non-failure training, or different velocity loss thresholds, measuring muscle hypertrophy in healthy adults.

@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Clinical trials of treatments for visceral leishmaniasis published from 1980 to 2019, recording the share of enrolled patients who were male.

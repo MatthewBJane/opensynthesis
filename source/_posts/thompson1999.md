@@ -15,6 +15,16 @@ tags:
 - Medicine
 - Cardiology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.thompson1999", package = "metadat")
+    View(dat.thompson1999)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.thompson1999, "dat.thompson1999.csv")`.'
 ---
 
 **SUMMARY:** Trials of cholesterol lowering, with heart disease events and the size of the cholesterol reduction.

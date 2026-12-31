@@ -16,6 +16,9 @@ tags:
 - 'Psychology'
 - 'Children'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Longitudinal studies relating young people's aggressive video game play to their later aggressive behavior.

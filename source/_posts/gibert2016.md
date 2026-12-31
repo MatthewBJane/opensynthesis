@@ -1,6 +1,6 @@
 ---
 title: 'Gibert et al. (2016)'
-subtitle: 'On the link between functional traits and growth rate: meta-analysis shows effects change with plant size, as predicted'
+subtitle: 'On the link between functional traits and growth rate: Meta-analysis shows effects change with plant size, as predicted'
 date: 2016/01/01
 authors:
 - 'Gibert, A'
@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `CompileData.csv`.'
 ---
 
 **SUMMARY:** Studies that correlated plant growth rate with functional traits such as specific leaf area, wood density, and seed mass.

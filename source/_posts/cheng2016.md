@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Studies of patients with cervical carcinoma relating survivin expression in tumors to lymph node metastasis, stage, grade, size, and survival.

@@ -1,6 +1,6 @@
 ---
 title: 'Opatrny et al. (2026)'
-subtitle: 'Publication Bias and Model Uncertainty in Measuring the Effect of Class Size on Achievement'
+subtitle: 'Publication bias and model uncertainty in measuring the effect of class size on achievement'
 date: 2026/01/01
 authors:
 - 'Opatrny, M'
@@ -17,10 +17,13 @@ tags:
 - Economics
 - Education
 - Children
+download:
+  steps:
+  - 'On the page, click "Data" to download `class.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of how adding one student to a class changes test scores, collected from 66 studies and coded for 42 study features.
 
-**NOTE:** The converted data file has 2,906 rows, more than the 2,819 estimates the paper reports.
+**NOTE:** The data file has 2,906 rows, more than the 2,819 estimates the paper reports.
 
 **DATA:** Data, codebook and paper on [meta-analysis.cz](https://meta-analysis.cz/datasets/) (CC BY 4.0).

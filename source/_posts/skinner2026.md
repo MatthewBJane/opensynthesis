@@ -20,6 +20,16 @@ tags:
 - 'Ecology'
 - 'Invasive Species'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `wrangled_data_for_meta_analytic_models.csv`.'
+  files:
+  - name: 'wrangled_data_for_meta_analytic_models.csv'
+    about: 'Cleaned data used in the models'
+  - name: 'all_extracted_and_wrangled_data_with_calculated_effect_sizes.csv'
+    about: 'All extracted data with effect sizes'
+  - name: 'extracted_data_for_wrangling_and_analysis.csv'
+    about: 'Extracted data before cleaning'
 ---
 
 **SUMMARY:** Field studies comparing the abundance and species richness of terrestrial insects in places with and without invasive alien plants or animals.

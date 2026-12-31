@@ -22,6 +22,16 @@ tags:
 - 'Medicine'
 - 'Primary Care'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.kaner", package = "altmeta")
+    View(dat.kaner)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.kaner, "dat.kaner.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of brief alcohol interventions versus control in primary care patients, with event counts per group.

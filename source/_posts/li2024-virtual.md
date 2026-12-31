@@ -15,6 +15,9 @@ tags:
 - 'Education'
 - 'Engineering'
 - 'Science Education'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Controlled and pre-post studies of virtual laboratories in engineering courses, measuring student learning outcomes, motivation, and engagement.

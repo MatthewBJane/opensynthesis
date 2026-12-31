@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials in adults with limited hamstring flexibility comparing neurodynamic techniques with control or static stretching, measuring hamstring flexibility.

@@ -1,6 +1,6 @@
 ---
 title: 'Saberi et al. (2025)'
-subtitle: 'Convergent functional effects of antidepressants in major depressive disorder: a neuroimaging meta-analysis'
+subtitle: 'Convergent functional effects of antidepressants in major depressive disorder: A neuroimaging meta-analysis'
 date: 2025/01/01
 authors:
 - 'Saberi, A'
@@ -28,6 +28,10 @@ tags:
 - 'Depression'
 - 'fMRI'
 - 'Activation Likelihood Estimation'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `input/All/coordinates.xlsx`.'
 ---
 
 **SUMMARY:** Functional brain imaging studies of antidepressant treatment in major depressive disorder, giving peak coordinates of changes in brain activity.

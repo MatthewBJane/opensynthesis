@@ -1,6 +1,6 @@
 ---
 title: 'Bjellvi et al. (2019)'
-subtitle: 'Epilepsy duration and seizure outcome in epilepsy surgery: a systematic review and meta-analysis'
+subtitle: 'Epilepsy duration and seizure outcome in epilepsy surgery: A systematic review and meta-analysis'
 date: 2019/01/01
 authors:
 - 'Bjellvi, J'
@@ -17,10 +17,15 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Surgery'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Bjellvi_Epilepsy_duration_Appendix_2_Extracted_study_data_2019.docx`.'
+  - 'The data are in tables in this document.'
 ---
 
 **SUMMARY:** Studies of patients who had epilepsy surgery, comparing seizure freedom between those with shorter and longer epilepsy duration.
 
-**NOTE:** Risk ratios are reported alongside risk differences. The data are tables in a Word/PDF file.
+**NOTE:** Risk ratios are reported alongside risk differences.
 
 **DATA:** Data on Dryad (CC0).

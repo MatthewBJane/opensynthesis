@@ -16,6 +16,16 @@ tags:
 - 'Children'
 - 'Teaching'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaforest")
+    data("fukkink_lont", package = "metaforest")
+    View(fukkink_lont)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(fukkink_lont, "fukkink_lont.csv")`.'
 ---
 
 **SUMMARY:** Experimental studies of specialized training for childcare caregivers, measuring caregivers' knowledge, skills, and attitudes.

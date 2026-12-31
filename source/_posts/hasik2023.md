@@ -1,6 +1,6 @@
 ---
 title: 'Hasik et al. (2023)'
-subtitle: 'Resetting our expectations for parasites and their effects on species interactions: a meta-analysis'
+subtitle: 'Resetting our expectations for parasites and their effects on species interactions: A meta-analysis'
 date: 2023/01/01
 authors:
 - 'Hasik, A Z'
@@ -19,6 +19,17 @@ tags:
 - 'Ecology'
 - 'Infectious Disease'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `es_db.csv`.'
+  files:
+  - name: 'es_db.csv'
+    about: 'Effect sizes and moderators for studies'
+  - name: 'Files starting with `host_`'
+    about: 'Host species lists and evolutionary tree'
+  - name: 'Files starting with `parasite_`'
+    about: 'Parasite species lists and evolutionary tree'
 ---
 
 **SUMMARY:** Studies comparing parasitized and non-parasitized hosts in the outcomes of species interactions such as competition, mutualism and predation.

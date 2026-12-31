@@ -1,6 +1,6 @@
 ---
 title: 'Gupta and Paquet (2013)'
-subtitle: 'Network meta-analysis of the outcome ''participant complete clearance'' in nonimmunosuppressed participants of eight interventions for actinic keratosis: a follow-up on a Cochrane review'
+subtitle: 'Network meta-analysis of the outcome ''participant complete clearance'' in nonimmunosuppressed participants of eight interventions for actinic keratosis: A follow-up on a Cochrane review'
 date: 2013/01/01
 authors:
 - 'Gupta, A K'
@@ -14,6 +14,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("NMAoutlier")
+    data("Gupta2013", package = "NMAoutlier")
+    View(Gupta2013)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Gupta2013, "Gupta2013.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing treatments for actinic keratosis by the number of participants with complete clearance.

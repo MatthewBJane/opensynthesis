@@ -15,6 +15,16 @@ tags:
 - 'Psychology'
 - 'Network Meta-Analysis'
 - 'Cognitive Behavioral Therapy'
+download:
+  steps:
+  - 'Scroll to the Download section and click the newest version.'
+  - 'On Zenodo, click Download next to the `.zip` file.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Study information and effect size data'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Randomized trials comparing cognitive behavioral or acceptance- and mindfulness-based treatments with control conditions in adults with bodily distress, measuring somatic symptoms.

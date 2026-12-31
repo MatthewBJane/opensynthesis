@@ -18,6 +18,16 @@ tags:
 - Medicine
 - Dentistry
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.berkey1998", package = "metadat")
+    View(dat.berkey1998)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.berkey1998, "dat.berkey1998.csv")`.'
 ---
 
 **SUMMARY:** Trials of surgical versus non-surgical treatment for periodontal disease, with two correlated outcomes per trial.

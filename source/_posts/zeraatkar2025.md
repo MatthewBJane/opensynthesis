@@ -1,6 +1,6 @@
 ---
 title: 'Zeraatkar et al. (2025)'
-subtitle: 'Comparative effectiveness of interventions to facilitate deprescription of benzodiazepines and other sedative hypnotics: systematic review and meta-analysis'
+subtitle: 'Comparative effectiveness of interventions to facilitate deprescription of benzodiazepines and other sedative hypnotics: Systematic review and meta-analysis'
 date: 2025/01/01
 authors:
 - 'Zeraatkar, D'
@@ -31,6 +31,10 @@ tags:
 - 'Primary Care'
 - 'Intervention'
 - 'Sleep'
+download:
+  steps:
+  - 'Under Files, click `BMJ RR BE SAFE Data extraction (master).xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of strategies to help adults stop benzodiazepines and related sedatives, measuring discontinuation, dropout, and patient outcomes.

@@ -17,6 +17,18 @@ tags:
 - Medicine
 - Rheumatology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("remotes")
+    remotes::install_github("wviechtb/metadat")
+    data("dat.haeuser2009", package = "metadat")
+    View(dat.haeuser2009)
+  after:
+  - 'This dataset is only in the newest version of `metadat`, which these lines install.'
+  - 'To save it as a spreadsheet, run `write.csv(dat.haeuser2009, "dat.haeuser2009.csv")`.'
 ---
 
 **SUMMARY:** Trials of antidepressants for fibromyalgia, covering pain, fatigue, sleep, mood and quality of life.

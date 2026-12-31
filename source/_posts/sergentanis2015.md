@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Cohort and case-control studies relating overweight and obesity to the risk of brain and central nervous system tumors.

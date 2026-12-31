@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Data_AO.csv`.'
 ---
 
 **SUMMARY:** Studies of 23 terrestrial mammal species comparing home range size between animals with and without supplementary food.

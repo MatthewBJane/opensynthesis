@@ -21,6 +21,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Neurology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Dataset meta-analysis.xlsx`.'
 ---
 
 **SUMMARY:** Rodent studies of mesenchymal stromal cell treatment for traumatic brain injury, measuring sensorimotor function, cognitive function, and anatomical damage.

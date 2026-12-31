@@ -1,6 +1,6 @@
 ---
 title: 'Feter et al. (2026)'
-subtitle: 'Domain-specific physical activity levels and risk of dementia: a systematic review and meta-analysis'
+subtitle: 'Domain-specific physical activity levels and risk of dementia: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Feter, N'
@@ -33,6 +33,10 @@ tags:
 - 'Epidemiology'
 - 'Neurology'
 - 'Geriatrics'
+download:
+  steps:
+  - 'Under Files, click `Data_extraction_2026.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Cohort and case-control studies relating leisure, work, household, and commuting physical activity to later dementia.

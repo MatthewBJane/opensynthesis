@@ -22,6 +22,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.plourde", package = "altmeta")
+    View(dat.plourde)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.plourde, "dat.plourde.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing radial and femoral artery access for percutaneous coronary intervention, measuring fluoroscopy time.

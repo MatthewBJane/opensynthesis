@@ -18,6 +18,19 @@ tags:
 - 'Animal Behavior'
 - 'Sport'
 - 'Medicine'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `zenodo_23025149_v1.zip`.'
+  - 'Unzip it and open `data/effect_sizes_R2.csv`.'
+  files:
+  - name: 'data/effect_sizes_R2.csv'
+    about: 'Hedges'' g for each caffeine comparison'
+  - name: 'data/extracted_summary_statistics_2026-06.xlsx'
+    about: 'Group results and earlier effect sizes'
+  - name: 'data/study_characteristics_R1_2026-08.xlsx'
+    about: 'Study details and extraction, in Portuguese'
+  - name: 'data/scope2_vo2_power_extraction_2026-06.xlsx'
+    about: 'VO2max and power extraction, in Portuguese'
 ---
 
 **SUMMARY:** Rodent experiments giving caffeine before exercise and measuring aerobic endurance performance against controls.

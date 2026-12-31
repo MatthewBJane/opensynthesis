@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `met_fixed.csv`.'
 ---
 
 **SUMMARY:** Studies of territorial animals comparing aggression toward known neighbors with aggression toward strangers.

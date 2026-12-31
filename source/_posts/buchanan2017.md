@@ -1,6 +1,6 @@
 ---
 title: 'Buchanan et al. (2017)'
-subtitle: 'A meta-analysis of non-consumptive predator effects in arthropods: the influence of organismal and environmental characteristics'
+subtitle: 'A meta-analysis of non-consumptive predator effects in arthropods: The influence of organismal and environmental characteristics'
 date: 2017/01/01
 authors:
 - 'Buchanan, A L'
@@ -16,6 +16,11 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Buchanan et al_Oikos_Metaanalysis data.xlsx`.'
+  - 'Open the `Collapsed data and effect sizes` sheet.'
 ---
 
 **SUMMARY:** Experiments that measured how arthropod prey change their behavior or physiology in response to predator threat.

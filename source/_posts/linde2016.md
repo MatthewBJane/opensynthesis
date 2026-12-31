@@ -19,6 +19,16 @@ tags:
 - Depression
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.linde2016", package = "metadat")
+    View(dat.linde2016)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.linde2016, "dat.linde2016.csv")`.'
 ---
 
 **SUMMARY:** Trials of 22 drug and psychological treatments for depression in primary care, with treatment response.

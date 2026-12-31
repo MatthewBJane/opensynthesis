@@ -14,10 +14,12 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Economics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'The data are in a table in this PDF.'
 ---
 
 **SUMMARY:** Farm surveys and field trials comparing genetically modified with conventional soybean, maize, and cotton on yield, pesticide use, costs, and farmer profit.
-
-**NOTE:** The data are in a PDF file.
 
 **DATA:** Data in the journal's supporting files (CC BY).

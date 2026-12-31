@@ -22,6 +22,16 @@ tags:
 - 'Pain'
 - 'Surgery'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metabook")
+    data("Jalota2011", package = "metabook")
+    View(Jalota2011)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Jalota2011, "Jalota2011.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing drug and non-drug ways to prevent pain from propofol injection in adults.

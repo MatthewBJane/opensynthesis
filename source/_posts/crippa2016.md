@@ -16,6 +16,16 @@ tags:
 - 'Schizophrenia'
 - 'Dose-Response'
 - 'Psychiatry'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dosresmeta")
+    data("ari", package = "dosresmeta")
+    View(ari)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(ari, "ari.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of aripiprazole at several doses in schizoaffective patients, measuring change in symptom scores on the PANSS.

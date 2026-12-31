@@ -17,6 +17,23 @@ tags:
 - 'Reliability Generalization'
 - 'Diagnostic Accuracy'
 - 'Psychiatry'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the file you need.'
+  files:
+  - name: '`SPIN.xlsx`'
+    about: 'Data extraction spreadsheet for the questionnaire'
+  - name: '`Gen.xlsx`'
+    about: 'Data for the reliability generalization analysis'
+  - name: '`Retest.xlsx`'
+    about: 'Data on test-retest reliability'
+  - name: '`Correlation.xlsx`'
+    about: 'Data on correlations with other measures'
+  - name: '`Model fit.xlsx`'
+    about: 'Data on model fit'
+  - name: '`Diagnostic Accuracy.xlsx`'
+    about: 'Data on diagnostic accuracy'
 ---
 
 **SUMMARY:** Studies of the reliability, validity and diagnostic accuracy of a self-report questionnaire on social anxiety symptoms.

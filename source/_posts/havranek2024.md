@@ -1,6 +1,6 @@
 ---
 title: 'Havranek et al. (2024)'
-subtitle: 'Publication and Attenuation Biases in Measuring Skill Substitution'
+subtitle: 'Publication and attenuation biases in measuring skill substitution'
 date: 2024/01/01
 authors:
 - 'Havranek, T'
@@ -17,10 +17,14 @@ tags:
 - Economics
 - Labor
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `skill.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("skill.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how easily employers can replace skilled workers with unskilled ones, collected from 77 studies.
 
-**NOTE:** The converted data file has 1,097 rows, more than the 682 estimates the paper reports.
+**NOTE:** The data file has 1,097 rows, more than the 682 estimates the paper reports.
 
 **DATA:** Data, codebook and paper on [meta-analysis.cz](https://meta-analysis.cz/datasets/) (CC BY 4.0).

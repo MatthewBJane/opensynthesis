@@ -16,6 +16,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("colon_cancer", package = "jarbes")
+    View(colon_cancer)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(colon_cancer, "colon_cancer.csv")`.'
 ---
 
 **SUMMARY:** Trials and observational studies comparing antiangiogenic treatments with chemotherapy in metastatic colorectal cancer, measuring progression-free and overall survival.

@@ -23,6 +23,11 @@ tags:
 - 'Psychology'
 - 'fMRI'
 - 'Neurology'
+download:
+  steps:
+  - 'Click `Publications` at the top to open the main page.'
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open the `ElliottKnodt2020PS_tfMRIReliability` folder.'
 ---
 
 **SUMMARY:** Studies that scanned people twice with the same task during functional MRI, measuring test-retest reliability of brain activation.

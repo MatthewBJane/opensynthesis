@@ -1,6 +1,6 @@
 ---
 title: 'Haller et al. (2026)'
-subtitle: 'Comparative effectiveness of interventions incorporating physical activity in individuals with comorbid low back pain and depressive symptoms: a systematic review with network meta-analysis'
+subtitle: 'Comparative effectiveness of interventions incorporating physical activity in individuals with comorbid low back pain and depressive symptoms: A systematic review with network meta-analysis'
 date: 2026/01/01
 authors:
 - 'Haller, N'
@@ -19,6 +19,10 @@ tags:
 - 'Pain'
 - 'Depression'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, click `Data_NMA_ExDeL.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of interventions with physical activity for people with chronic low back pain and depressive symptoms, measuring depression, pain, disability and quality of life.

@@ -21,6 +21,15 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Environment'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `PabloCapilla/meta-analysis_variation_urban-v1.0.zip`.'
+  - 'Unzip it and open `META-ANALYSIS - URBAN_RURAL VARIATION - DATA BASE.xlsx` in the `data` folder.'
+  files:
+  - name: 'META-ANALYSIS - URBAN_RURAL VARIATION - DATA BASE.xlsx'
+    about: 'Urban and rural values from all studies'
+  - name: 'processed_RDS_data_files'
+    about: 'Processed datasets ready for analysis in R'
 ---
 
 **SUMMARY:** Studies comparing laying date, clutch size and number of fledglings between urban and non-urban populations of the same bird species.

@@ -19,10 +19,26 @@ tags:
 - 'HIV'
 - 'Vaccines'
 - 'COVID-19'
+download:
+  steps:
+  - 'Under Files, click `covid_sr_25_08_23- All 54 studies.dta`.'
+  - 'Click Download.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
+  files:
+  - name: 'covid_sr_25_08_23- All 54 studies.dta'
+    about: 'Data for all 54 studies'
+  - name: 'covid_sr_28_08_23 - Peer-reviewed only.dta'
+    about: 'Data for peer-reviewed studies only'
+  - name: 'Files with `Uptake in Acpt`'
+    about: 'Vaccine uptake among those who accept'
+  - name: 'Supplementary file 3, Details of included studies.xlsx'
+    about: 'Details of each included study'
+  - name: 'Updated COVID-19 vaccine hesitancy for in PLHIV.rm5'
+    about: 'RevMan file of the vaccine analyses'
 ---
 
 **SUMMARY:** Studies of people living with HIV reporting the share who accept or have received a COVID-19 vaccine.
 
-**NOTE:** 53 studies report acceptance and 27 report uptake; main data files are in Stata format.
+**NOTE:** 53 studies report acceptance and 27 report uptake.
 
 **DATA:** Data on OSF.

@@ -21,6 +21,15 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'PTX_2026_IPD_deaths.csv'
+    about: 'Reconstructed survival data, one row per patient'
+  - name: 'PTX_key.xlsx'
+    about: 'Key to the trials and devices'
 ---
 
 **SUMMARY:** Randomized trials recorded deaths among patients whose leg arteries were treated with paclitaxel-coated or uncoated devices.

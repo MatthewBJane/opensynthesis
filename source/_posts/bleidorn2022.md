@@ -20,6 +20,16 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("personality", package = "jarbes")
+    View(personality)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(personality, "personality.csv")`.'
 ---
 
 **SUMMARY:** Longitudinal studies that measured personality traits at two time points, with the correlation and mean scores across them.

@@ -17,6 +17,21 @@ tags:
 - 'Experimental'
 - 'Persuasion'
 - 'Communication'
+download:
+  steps:
+  - 'Click Access Dataset to download everything.'
+  - 'Unzip it and open `favorability_cates.rds` in R with `readRDS("favorability_cates.rds")`.'
+  files:
+  - name: 'Files starting with `favorability_`'
+    about: 'Effect estimates for candidate favorability ratings'
+  - name: 'Files starting with `vote_choice_`'
+    about: 'Effect estimates for vote choice'
+  - name: 'exps.rds'
+    about: 'All survey responses from the experiments'
+  - name: 'exps_with_incompletes.rds'
+    about: 'Responses including people who did not finish'
+  - name: 'ad_df.tab'
+    about: 'Information about each advertisement'
 ---
 
 **SUMMARY:** Randomized experiments on 2016 US presidential campaign advertisements measuring candidate favorability and vote choice.

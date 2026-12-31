@@ -1,6 +1,6 @@
 ---
 title: 'Stramaccia et al. (2021)'
-subtitle: 'Memory suppression and its deficiency in psychological disorders: a focused meta-analysis'
+subtitle: 'Memory suppression and its deficiency in psychological disorders: A focused meta-analysis'
 date: 2021/01/01
 authors:
 - 'Stramaccia, D F'
@@ -18,6 +18,16 @@ tags:
 - 'Psychology'
 - 'Memory'
 - 'Mental Health'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("stramaccia2021", package = "psymetadata")
+    View(stramaccia2021)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(stramaccia2021, "stramaccia2021.csv")`.'
 ---
 
 **SUMMARY:** Studies using the think/no-think procedure to measure suppression-induced forgetting in people with psychological disorders or related traits and in healthy people.

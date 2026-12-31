@@ -17,6 +17,15 @@ tags:
 - 'Ecology'
 - 'Evolution'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `meta_data.csv`.'
+  files:
+  - name: 'meta_data.csv'
+    about: 'Complete dataset used in the analyses'
+  - name: 'Compiling_data.xlsx'
+    about: 'Raw slope data taken from studies'
 ---
 
 **SUMMARY:** Studies of male-dimorphic arthropods comparing the slope of weapon size against body size between large and small male forms.

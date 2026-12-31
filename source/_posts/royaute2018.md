@@ -18,6 +18,17 @@ tags:
 - 'Animal Behavior'
 - 'Evolution'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `BEAS-D-17-00146_Data.csv`.'
+  files:
+  - name: 'BEAS-D-17-00146_Data.csv'
+    about: 'Effect sizes used in the analysis'
+  - name: 'BEAS-D-17-00146_Articles.xlsx'
+    about: 'List of the 42 included articles'
+  - name: 'BEAS-D-17-00146_PhyloTree.txt'
+    about: 'Family tree of the 30 species'
 ---
 
 **SUMMARY:** Studies of 30 animal species measuring how behavior correlates with physiological or life-history traits.

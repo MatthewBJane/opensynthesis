@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'HIV'
 - 'Behavior'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Studies of adults with HIV in Ethiopia, measuring how many told their sexual partner their status and which factors were associated with telling.

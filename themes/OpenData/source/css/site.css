@@ -53,6 +53,17 @@ details[open]{flex:1 0 100%}
 .abstract p{margin:4px 0 0}
 #more{margin-top:24px}
 
+/* Directions for getting the data */
+.links .get:not([open]){float:left}
+.how{clear:both;font-size:15px;max-width:70ch;overflow-wrap:break-word}
+.links .how{padding-bottom:10px}
+.how ol,.how ul{margin:4px 0 0;padding-left:22px}
+.how li{margin:4px 0}
+.how p{margin:12px 0 0;font-weight:600}
+.how code{font:.9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--pale);border-radius:4px;padding:1px 5px}
+.how pre{background:var(--pale);border-radius:8px;padding:12px 14px;margin:8px 0;overflow-x:auto;line-height:1.5}
+.how pre code{padding:0;background:none}
+
 /* Single dataset and text pages */
 .detail h1{color:var(--deep)}
 .detail .paper{font-size:18px}

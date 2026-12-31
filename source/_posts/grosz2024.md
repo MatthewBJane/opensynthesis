@@ -16,10 +16,12 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Intelligence'
+download:
+  steps:
+  - 'Under Files, open the `Data` folder and click `2023_11_30_Coding_Consens.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating personality traits, cognitive abilities and physical size to respect, influence, popularity and leadership in face-to-face groups.
-
-**NOTE:** The final coding file is 2023_11_30_Coding_Consens.xlsx.
 
 **DATA:** Data on OSF.

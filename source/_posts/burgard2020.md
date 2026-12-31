@@ -16,6 +16,9 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Depression'
+download:
+  steps:
+  - 'Under Files, click the data file to download it.'
 ---
 
 **SUMMARY:** Online psychology surveys of adults with depression or general anxiety disorder, with response rates as the outcome.

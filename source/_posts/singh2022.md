@@ -17,10 +17,17 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Environment'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'dataframe_crop_yield.csv'
+    about: 'Crop yield data from field trials'
+  - name: 'dataframe_soil_moisture.csv'
+    about: 'Soil moisture data from field trials'
 ---
 
 **SUMMARY:** Field trials that compared crop yield and soil moisture under controlled drainage and subirrigation with conventional free drainage.
-
-**NOTE:** Crop yield and soil moisture data are in separate files.
 
 **DATA:** Data on Dryad (CC0).

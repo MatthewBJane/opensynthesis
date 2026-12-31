@@ -15,6 +15,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Climate Change'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Appendix1_Zhang_et_al._2024.xls`.'
 ---
 
 **SUMMARY:** Studies measuring how bird survival, reproduction or abundance differed between drought and non-drought conditions.

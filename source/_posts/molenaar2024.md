@@ -17,6 +17,17 @@ tags:
 - 'Ecology'
 - 'Environment'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `neonic_alldata_effectsizes_20240919.xlsx`.'
+  files:
+  - name: 'neonic_alldata_effectsizes_20240919.xlsx'
+    about: 'All extracted data and effect sizes'
+  - name: 'neonic_directioneffects_20240909.xlsx'
+    about: 'Explains the direction of each effect'
+  - name: 'Meta_species.nex'
+    about: 'Family tree of the bird species'
 ---
 
 **SUMMARY:** Studies of birds exposed to neonicotinoid insecticides, measuring health, behavior, reproduction and survival.

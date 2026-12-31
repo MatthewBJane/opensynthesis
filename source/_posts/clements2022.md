@@ -17,10 +17,22 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Climate Change'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S2 Data'
+    about: 'Full raw data, including excluded studies'
+  - name: 'S5 to S13 Data'
+    about: 'CSV files for each R analysis'
+  - name: 'S1 Data'
+    about: 'Numbers plotted in the figure panels'
 ---
 
 **SUMMARY:** Experiments exposing fish to high carbon dioxide or low pH seawater and measuring changes in behavior.
 
-**NOTE:** The analysis uses the absolute value of the log response ratio. Analysis-ready csv files are in S5 to S13 Data.
+**NOTE:** The analysis uses the absolute value of the log response ratio.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -16,10 +16,20 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Table'
+    about: 'Data extraction summary for reviewed studies'
+  - name: 'S4 Table'
+    about: 'Data extraction table for all studies'
 ---
 
 **SUMMARY:** Studies of methods to control Aedes mosquitoes, measuring dengue incidence and mosquito indices.
 
-**NOTE:** The file covers all 41 reviewed studies; mosquito indices are pooled mainly as mean differences. S4 Table holds study characteristics.
+**NOTE:** The file covers all 41 reviewed studies; mosquito indices are pooled mainly as mean differences.
 
 **DATA:** Data in the journal's supporting files (CC BY).

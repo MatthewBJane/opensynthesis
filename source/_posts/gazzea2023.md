@@ -16,6 +16,15 @@ tags:
 - 'Agriculture'
 - 'Ecology'
 - 'Plants'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `data7.txt`.'
+  - 'Open it in Excel (it is a tab-separated text file).'
+  files:
+  - name: 'data7.txt'
+    about: 'Study data with means and effect sizes'
+  - name: 'metadata.xlsx'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Studies comparing the quality of crops grown with open, excluded or hand pollination, covering appearance, shelf life and nutritional traits.

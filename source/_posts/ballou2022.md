@@ -15,6 +15,15 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Data/partially_synthetic_df.csv`.'
+  files:
+  - name: 'partially_synthetic_df.csv'
+    about: 'Participant-level data, partly synthetic'
+  - name: 'study_summaries.xlsx'
+    about: 'Summary information about the included studies'
 ---
 
 **SUMMARY:** Participant-level data from surveys measuring internet gaming disorder criteria and well-being or distress.

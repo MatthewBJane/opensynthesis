@@ -1,6 +1,6 @@
 ---
 title: 'Michie et al. (2009)'
-subtitle: 'Effective techniques in healthy eating and physical activity interventions: a meta-regression'
+subtitle: 'Effective techniques in healthy eating and physical activity interventions: A meta-regression'
 date: 2009/01/01
 authors:
 - 'Michie, S'
@@ -18,6 +18,16 @@ tags:
 - 'Psychology'
 - 'Intervention'
 - 'Behavior'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metacart")
+    data("dat.BCT2009", package = "metacart")
+    View(dat.BCT2009)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.BCT2009, "dat.BCT2009.csv")`.'
 ---
 
 **SUMMARY:** Interventions promoting physical activity or healthy eating in adults, coded for whether they used each of five motivation-enhancing behavior change techniques.

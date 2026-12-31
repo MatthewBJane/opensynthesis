@@ -17,6 +17,16 @@ tags:
 - 'Psychology'
 - 'Criminology'
 - 'Mental Health'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("wibbelink2017", package = "psymetadata")
+    View(wibbelink2017)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(wibbelink2017, "wibbelink2017.csv")`.'
 ---
 
 **SUMMARY:** Studies of juvenile delinquents relating mental disorders to later reoffending.

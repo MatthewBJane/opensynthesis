@@ -16,6 +16,20 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Le Clercq (2023) - Biological clocks (Data).zip`.'
+  - 'Unzip it and open the `5. Meta-Analysis` folder.'
+  - 'Open `MMeth.csv` or `MTel (All).csv` in the `Data` folders.'
+  files:
+  - name: 'MMeth.csv'
+    about: 'Methylation data used in the meta-analysis'
+  - name: 'MTel (All).csv'
+    about: 'Telomere data used in the meta-analysis'
+  - name: 'MTel (Birds).csv'
+    about: 'Telomere data for birds only'
+  - name: 'Age Studies - Extracted Data.xlsx'
+    about: 'Data extracted from the reviewed studies'
 ---
 
 **SUMMARY:** Animal studies relating DNA methylation or telomere length to age, with effect sizes for how well each marker tracks age.

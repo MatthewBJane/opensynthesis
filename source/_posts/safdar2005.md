@@ -16,6 +16,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("bamdit")
+    data("safdar05", package = "bamdit")
+    View(safdar05)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(safdar05, "safdar05.csv")`.'
 ---
 
 **SUMMARY:** Studies of how accurately eight laboratory methods diagnose bloodstream infection caused by intravascular devices such as catheters.

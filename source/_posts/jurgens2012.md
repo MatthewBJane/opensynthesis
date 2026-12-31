@@ -18,6 +18,19 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    url <- "https://cran.r-project.org/src/contrib/Archive/SAMURAI/SAMURAI_1.2.1.tar.gz"
+    download.file(url, "SAMURAI.tar.gz", mode = "wb")
+    untar("SAMURAI.tar.gz")
+    load("SAMURAI/data/greentea.rda")
+    View(greentea)
+  after:
+  - 'CRAN no longer offers `SAMURAI`, so this takes the data from its archive.'
+  - 'To save it as a spreadsheet, run `write.csv(greentea, "greentea.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of green tea preparations in overweight or obese adults, measuring weight loss over at least 12 weeks.

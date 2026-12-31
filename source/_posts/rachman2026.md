@@ -25,6 +25,10 @@ tags:
 - 'Medicine'
 - 'HIV'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of people with HIV on antiretroviral therapy comparing those with and without CD4 cell recovery on clinical, demographic and biomarker characteristics.

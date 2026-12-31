@@ -19,6 +19,16 @@ tags:
 - Neurology
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.franchini2012", package = "metadat")
+    View(dat.franchini2012)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.franchini2012, "dat.franchini2012.csv")`.'
 ---
 
 **SUMMARY:** Trials of four dopamine agonists and placebo for reducing off-time in advanced Parkinson's disease.

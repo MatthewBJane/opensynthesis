@@ -17,6 +17,10 @@ tags:
 - 'Ecology'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies testing wild birds for Mycoplasma gallisepticum by culture, PCR or serological tests, with the number of birds sampled and the number positive.

@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of patients with cutaneous leishmaniasis measuring the share of Leishmania samples positive for Leishmania RNA virus.

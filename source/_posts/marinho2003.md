@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Children'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaplus")
+    data("marinho", package = "metaplus")
+    View(marinho)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(marinho, "marinho.csv")`.'
 ---
 
 **SUMMARY:** Randomized or quasi-randomized trials comparing fluoride toothpaste with placebo in children, measuring increase in tooth decay.

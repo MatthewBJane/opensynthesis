@@ -24,10 +24,12 @@ tags:
 - 'Children'
 - 'Intervention'
 - 'Mental Health'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Comprehensive Meta-Analysis.'
 ---
 
 **SUMMARY:** Randomized trials of autism interventions delivered by non-specialists such as parents, teachers, or peers, measuring children's social and communication skills and caregiver outcomes.
-
-**NOTE:** The file needs Comprehensive Meta-Analysis software.
 
 **DATA:** Data in the journal's supporting files (CC BY).

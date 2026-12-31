@@ -17,6 +17,18 @@ tags:
 - 'Cognitive'
 - 'Geriatrics'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'Dataset S1'
+    about: 'Effect sizes and moderators, all domains'
+  - name: 'Table S2'
+    about: 'Group data and individual study results'
+  - name: 'Table S3'
+    about: 'Data provided by the primary authors'
 ---
 
 **SUMMARY:** Randomized trials of computerized cognitive training in healthy older adults, measuring performance on neuropsychological tests.

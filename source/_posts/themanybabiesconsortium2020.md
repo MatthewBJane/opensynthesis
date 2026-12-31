@@ -163,6 +163,16 @@ tags:
 - 'Psychology'
 - 'Infants'
 - 'Auditory Perception'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("manybabies2020", package = "psymetadata")
+    View(manybabies2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(manybabies2020, "manybabies2020.csv")`.'
 ---
 
 **SUMMARY:** Results from laboratories running the same experiment on infants' preference for infant-directed over adult-directed speech.

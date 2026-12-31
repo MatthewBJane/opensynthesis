@@ -20,6 +20,10 @@ tags:
 - 'Psychiatry'
 - 'Mental Health'
 - 'Longitudinal'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Cohort studies that sorted psychiatric patients or people who had attempted suicide into higher and lower risk groups and recorded later suicides.

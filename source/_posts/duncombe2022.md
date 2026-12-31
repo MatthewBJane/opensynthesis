@@ -23,6 +23,10 @@ tags:
 - 'Sport'
 - 'Children'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of high-intensity interval training in schools, measuring body composition, fitness, and cardiometabolic health in children and adolescents.

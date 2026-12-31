@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials comparing short and long cephalomedullary nails for intertrochanteric femur fractures, measuring hip function, mortality, complications, surgery time and blood loss.

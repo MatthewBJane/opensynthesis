@@ -14,6 +14,15 @@ tags:
 - 'Psychology'
 - 'Cognitive'
 - 'Priming'
+download:
+  steps:
+  - 'Under Files, open the `data` folder and click `coded_data.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'coded_data.xlsx'
+    about: 'Coded data from the included studies'
+  - name: 'data.Rdata'
+    about: 'Data saved for use in R'
 ---
 
 **SUMMARY:** Experiments comparing cognitive test performance after viewing red or a control color.

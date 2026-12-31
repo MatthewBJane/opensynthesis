@@ -18,6 +18,16 @@ tags:
 - Ecology
 - Animal Behavior
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.nakagawa2007", package = "metadat")
+    View(dat.nakagawa2007)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.nakagawa2007, "dat.nakagawa2007.csv")`.'
 ---
 
 **SUMMARY:** Associations between the size of a male house sparrow's bib and its social status.

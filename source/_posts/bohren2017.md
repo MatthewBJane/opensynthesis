@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.bohren", package = "altmeta")
+    View(dat.bohren)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bohren, "dat.bohren.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing continuous one-to-one support during labor with usual care, measuring spontaneous vaginal birth.

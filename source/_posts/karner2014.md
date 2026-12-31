@@ -1,6 +1,7 @@
 ---
-title: 'Karner, Chong, and Poole (2014)'
+title: 'Karner et al. (2014)'
 subtitle: 'Tiotropium versus placebo for chronic obstructive pulmonary disease'
+permalink: karner-chong-and-poole-2014/
 date: 2014/01/01
 authors:
 - 'Karner, C'
@@ -16,6 +17,16 @@ tags:
 - Medicine
 - Pulmonology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.karner2014", package = "metadat")
+    View(dat.karner2014)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.karner2014, "dat.karner2014.csv")`.'
 ---
 
 **SUMMARY:** Trials of tiotropium versus placebo for chronic obstructive pulmonary disease, covering exacerbations, hospital stays, deaths and lung function.

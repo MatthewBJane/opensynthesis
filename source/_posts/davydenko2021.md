@@ -16,10 +16,19 @@ tags:
 - 'Psychology'
 - 'Behavioral Economics'
 - 'Consumer Spending'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `S1: Meta-analysis coding and data.xlsx`.'
+  files:
+  - name: 'S1: Meta-analysis coding and data.xlsx'
+    about: 'Meta-analysis coding scheme and data'
+  - name: 'S2: Media sample coding scheme and raw data.xlsx'
+    about: 'Coded online media strategies, separate study'
+  - name: 'S3: Lay sample coding scheme and raw data.xlsx'
+    about: 'Survey data on lay people''s strategies'
 ---
 
 **SUMMARY:** Studies testing self-control strategies for personal finances, measuring effects on spending and saving.
-
-**NOTE:** The S1 file is the meta-analysis; S2 and S3 hold separate media and survey data.
 
 **DATA:** Data on OSF.

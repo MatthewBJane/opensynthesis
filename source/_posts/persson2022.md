@@ -15,6 +15,10 @@ tags:
 - 'Psychology'
 - 'Criminology'
 - 'Prejudice'
+download:
+  steps:
+  - 'Under Files, open the `Meta-analysis dataset` folder and click `Persson & Dhingra data .xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing how much blame people assign to victims of acquaintance rape and stranger rape.

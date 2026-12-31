@@ -14,6 +14,15 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Economics'
+download:
+  steps:
+  - 'Click Download All.'
+  - 'Unzip it and open `AgTechAdoption.xlsx`.'
+  files:
+  - name: 'AgTechAdoption.xlsx'
+    about: 'All effect sizes and study details'
+  - name: 'Data Column Descriptions.pdf'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Survey-based regression studies of farmers in Africa, Asia, and Latin America, relating farmer and farm characteristics to adoption of agricultural technologies.

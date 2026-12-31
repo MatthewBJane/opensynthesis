@@ -20,10 +20,26 @@ tags:
 - 'Psychology'
 - 'Prejudice'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Components, open "Raw data".'
+  - 'Under Files, click `Meta analysis data.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'Meta analysis data.csv'
+    about: 'Full raw data, in Raw data'
+  - name: 'Codebook raw.xlsx'
+    about: 'Explains the columns in raw data'
+  - name: 'Implicit data.csv'
+    about: 'Implicit measure data, in Processed data'
+  - name: 'Files ending in `correspondence data.csv`'
+    about: 'Links between implicit and other measures'
+  - name: 'Files ending in `mediation data.csv`'
+    about: 'Data for the mediation analyses'
+  - name: 'Codebooks in Processed data'
+    about: 'Explain the columns in processed files'
 ---
 
 **SUMMARY:** Experiments testing procedures meant to change responses on implicit tasks, with explicit measures and behavior also recorded.
-
-**NOTE:** The data are in the project's 'Raw data' and 'Processed data' components.
 
 **DATA:** Data on OSF.

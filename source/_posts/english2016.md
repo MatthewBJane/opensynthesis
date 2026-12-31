@@ -15,6 +15,10 @@ tags:
 - 'Biology'
 - 'Evolution'
 - 'Experimental'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `data/DataLogHR.csv`.'
 ---
 
 **SUMMARY:** Animal experiments that changed diet before or after birth and recorded how long the animals lived.

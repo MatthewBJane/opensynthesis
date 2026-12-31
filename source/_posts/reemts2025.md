@@ -23,6 +23,15 @@ tags:
 - 'Fire'
 - 'Invasive Species'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'InvasiveBluestemMetaAnalysisData.csv'
+    about: 'Fire effects data for invasive bluestems'
+  - name: 'NativeGrassMetaAnalysisData.csv'
+    about: 'Fire effects data for native grasses'
 ---
 
 **SUMMARY:** Studies that measured how invasive bluestem grasses and native grasses respond to fire, with fire season, fuel load, and drought recorded.

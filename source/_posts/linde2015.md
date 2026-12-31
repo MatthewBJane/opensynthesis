@@ -23,6 +23,16 @@ tags:
 - Depression
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.linde2015", package = "metadat")
+    View(dat.linde2015)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.linde2015, "dat.linde2015.csv")`.'
 ---
 
 **SUMMARY:** Trials of antidepressant classes in primary care, covering response, remission, dropout and side effects.

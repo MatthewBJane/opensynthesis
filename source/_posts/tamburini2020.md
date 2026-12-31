@@ -20,10 +20,14 @@ tags:
 - 'Agriculture'
 - 'Biodiversity'
 - 'Ecology'
+download:
+  steps:
+  - 'Scroll to Supplementary Material and click Download under `aba1715_data_file_s1.xlsx`.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Second-order meta-analysis of published meta-analyses comparing diversified and simplified farming on biodiversity, ecosystem services, and crop yield.
 
-**NOTE:** The units are meta-analyses, not primary studies. The data are in Data file S1.
+**NOTE:** The units are meta-analyses, not primary studies.
 
 **DATA:** Data at the linked page.

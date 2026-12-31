@@ -1,6 +1,6 @@
 ---
 title: 'Siafis et al. (2024)'
-subtitle: 'Trace amine-associated receptor 1 (TAAR1) agonism for psychosis: a living systematic review and meta-analysis of human and non-human data'
+subtitle: 'Trace amine-associated receptor 1 (TAAR1) agonism for psychosis: A living systematic review and meta-analysis of human and non-human data'
 date: 2024/01/01
 authors:
 - 'Siafis, S'
@@ -52,6 +52,17 @@ tags:
 - 'Psychiatry'
 - 'Schizophrenia'
 - 'Medicine'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `LSR3 Humans.zip`.'
+  - 'Unzip it and open `data/data_2024-01-22_LSR3_H.xlsx` in the folder inside.'
+  files:
+  - name: 'data_2024-01-22_LSR3_H.xlsx'
+    about: 'Extracted results for each trial arm'
+  - name: 'data_doses_2024-01-22_LSR3_H.xlsx'
+    about: 'Results by drug dose and placebo'
+  - name: 'studies_2024-01-22_LSR3_H.xlsx'
+    about: 'Design and population of each trial'
 ---
 
 **SUMMARY:** Randomized trials in people and experiments in animals testing TAAR1 agonist drugs, measuring psychosis symptoms, hyperlocomotion, and adverse events.

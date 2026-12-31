@@ -1,6 +1,7 @@
 ---
-title: 'Hampl, Havranek, and Irsova (2020)'
-subtitle: 'Foreign Capital and Domestic Productivity in the Czech Republic: A Meta-Regression Analysis'
+title: 'Hampl et al. (2020)'
+subtitle: 'Foreign capital and domestic productivity in the Czech Republic: A meta-regression analysis'
+permalink: hampl-havranek-and-irsova-2020/
 date: 2020/01/01
 authors:
 - 'Hampl, M'
@@ -16,6 +17,11 @@ tags:
 - Economics
 - Foreign Investment
 - Observational
+download:
+  steps:
+  - 'On the page, click "Download data and code" to download `spillovers.zip`.'
+  - 'Unzip it to get `spillovers.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("spillovers.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how foreign investment affects the productivity of locally owned firms in the Czech Republic.

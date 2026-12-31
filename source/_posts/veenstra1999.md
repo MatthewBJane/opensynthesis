@@ -18,10 +18,20 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Intensive Care'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("rmeta")
+    data("catheter", package = "rmeta")
+    View(catheter)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(catheter, "catheter.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing antiseptic-impregnated with standard central venous catheters on catheter colonization and bloodstream infection.
 
-**NOTE:** The dataset lists 16 trials; the paper pooled 12 for colonization and 11 for bloodstream infection. The package cites a slightly different title.
+**NOTE:** The dataset lists 16 trials; the paper pooled 12 for colonization and 11 for bloodstream infection.
 
 **DATA:** `catheter` in the R package [rmeta](https://rdrr.io/cran/rmeta/man/catheter.html) (GPL).

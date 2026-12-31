@@ -19,10 +19,14 @@ tags:
 - 'Medicine'
 - 'Geriatrics'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in RevMan.'
 ---
 
 **SUMMARY:** Randomized trials of preventive home visits to adults over 65, measuring death, institutionalization, hospitalization, falls and functioning.
 
-**NOTE:** RevMan file (.rm5). Three of the 64 studies had no outcomes that could be pooled. Continuous outcomes are standardized mean differences.
+**NOTE:** Three of the 64 studies had no outcomes that could be pooled. Continuous outcomes are standardized mean differences.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -20,6 +20,16 @@ tags:
 - 'Prosocial Behavior'
 - 'Well-Being'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaforest")
+    data("curry", package = "metaforest")
+    View(curry)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(curry, "curry.csv")`.'
 ---
 
 **SUMMARY:** Experiments in which people performed acts of kindness or a control activity, measuring their own subjective well-being.

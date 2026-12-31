@@ -1,6 +1,7 @@
 ---
-title: 'Rusnak, Havranek, and Horvath (2013)'
-subtitle: 'How to Solve the Price Puzzle? A Meta-Analysis'
+title: 'Rusnak et al. (2013)'
+subtitle: 'How to solve the price puzzle? A meta-analysis'
+permalink: rusnak-havranek-and-horvath-2013/
 date: 2013/01/01
 authors:
 - 'Rusnak, M'
@@ -16,6 +17,9 @@ tags:
 - Economics
 - Monetary Policy
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `puzzle.xls`.'
 ---
 
 **SUMMARY:** Studies of why prices often appear to rise just after interest rates go up. The paper draws about 1,000 estimates from them.

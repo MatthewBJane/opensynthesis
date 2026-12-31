@@ -20,6 +20,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Education'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Basic life support comptency data extraction checklist.xlsx`.'
 ---
 
 **SUMMARY:** Cross-sectional studies of health professionals in Ethiopia, measuring the share with good knowledge of and favorable attitude toward basic life support.

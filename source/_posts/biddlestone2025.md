@@ -19,10 +19,12 @@ tags:
 - 'Psychology'
 - 'Misinformation'
 - 'Motivation'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the `Data files` folder. It holds one CSV file per motive.'
 ---
 
 **SUMMARY:** Studies relating epistemic, existential and social motives, such as need for certainty, anxiety and narcissism, to belief in conspiracy theories.
-
-**NOTE:** Data are split into one CSV file per motive.
 
 **DATA:** Data on OSF.

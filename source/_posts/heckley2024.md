@@ -17,6 +17,10 @@ tags:
 - 'Infectious Disease'
 - 'Environment'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `metaFragData.csv`.'
 ---
 
 **SUMMARY:** Studies of 64 Neotropical bat species reporting virus prevalence or seroprevalence, combined with satellite measures of habitat degradation.

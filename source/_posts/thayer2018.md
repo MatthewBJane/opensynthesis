@@ -17,10 +17,12 @@ tags:
 - 'Biology'
 - 'Evolution'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Scroll to Electronic supplementary material and click `Dataset 1`.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of humans and other vertebrates comparing glucocorticoid levels in offspring exposed or not exposed to stress before birth.
-
-**NOTE:** The data are the article's supplementary Dataset 1.
 
 **DATA:** Data at the linked page.

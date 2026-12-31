@@ -16,10 +16,18 @@ tags:
 - 'Psychology'
 - 'Prosocial Behavior'
 - 'Motivation'
+download:
+  steps:
+  - 'Under Files, open `Data extraction file` and click `Data extraction file_Metaanalysis of charitable behaviour.xlsx`.'
+  - 'Click Download.'
+  - 'Open `.cma` files in Comprehensive Meta-Analysis.'
+  files:
+  - name: 'Data extraction file_Metaanalysis of charitable behaviour.xlsx'
+    about: 'Data extracted from the included studies'
+  - name: '`Meta-analyses data files` folder'
+    about: 'One CMA file per variable pair'
 ---
 
 **SUMMARY:** Studies of donating blood, organs, time or money, relating attitudes, norms and perceived control to giving intentions and behavior.
-
-**NOTE:** The per-association files are in Comprehensive Meta-Analysis (.cma) format; the extraction file is Excel.
 
 **DATA:** Data on OSF.

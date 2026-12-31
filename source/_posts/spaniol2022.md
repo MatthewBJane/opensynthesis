@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Executive Functions'
+download:
+  steps:
+  - 'Under Files, open the `Data and code` folder and click `datafile_broader_ef.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing executive function task performance in people with intellectual disability and controls matched on mental age.

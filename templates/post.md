@@ -9,4 +9,7 @@ count: {{ number }}
 count_type: "{{ studies or effect sizes }}"
 tags:
 - {{ example tag }}
+download:
+  steps:
+  - '{{ what to do after pressing Data }}'
 ---

@@ -1,6 +1,6 @@
 ---
 title: 'Otero et al. (2024)'
-subtitle: 'Sex differences in cognitive reflection: a meta-analysis'
+subtitle: 'Sex differences in cognitive reflection: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Otero, I'
@@ -17,12 +17,15 @@ count: 77
 count_type: studies
 tags:
 - 'Psychology'
-- 'Intelligence/Cognitive Ability'
+- 'Intelligence'
 - 'Decision Making'
+download:
+  steps:
+  - 'Scroll to Supplementary Materials and click the download link.'
+  - 'Unzip it and open the PDF.'
+  - 'The data are in Table S1.'
 ---
 
 **SUMMARY:** Studies reporting scores of men and women on numerical and verbal cognitive reflection tests.
-
-**NOTE:** The data are in the supplementary zip on the article page.
 
 **DATA:** Data at the linked page.

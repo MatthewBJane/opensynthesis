@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Executive Functions'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `ego_depletion_raw_data.txt`.'
 ---
 
 **SUMMARY:** Experiments that compared self-control task performance in people who had or had not first completed a depleting task.

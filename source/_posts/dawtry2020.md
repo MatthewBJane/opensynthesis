@@ -17,10 +17,21 @@ tags:
 - 'Psychology'
 - 'Emotional Cognition'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, open the `data` folder and click `Study1_metaanalysis_data.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'Study1_metaanalysis_data.csv'
+    about: 'Data used for the meta-analysis'
+  - name: 'Study1_emotionality_rankings.csv'
+    about: 'Emotional impact rankings for Study 1'
+  - name: 'Study1_moderator_correlations.csv'
+    about: 'Moderator correlations for the meta-analysis'
+  - name: 'data_read_me.txt'
+    about: 'Notes explaining the data files'
 ---
 
 **SUMMARY:** Experiments measuring how negatively observers judge the character of an innocent victim.
-
-**NOTE:** The meta-analysis file is Study1_metaanalysis_data.csv; the other files are from the paper’s own experiments.
 
 **DATA:** Data on OSF.

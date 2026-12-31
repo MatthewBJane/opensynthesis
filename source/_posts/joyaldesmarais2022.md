@@ -20,6 +20,15 @@ tags:
 - 'Persuasion'
 - 'Motivation'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, open `Data & Screening`, then `Data to Reproduce Findings`.'
+  - 'Click `MM_data.csv` and then Download.'
+  files:
+  - name: 'MM_data.csv'
+    about: 'Data needed to reproduce the findings'
+  - name: 'Supplemental Files/Additional Supplemental Materials/Extraction Codebook.pdf'
+    about: 'Explains how the data were coded'
 ---
 
 **SUMMARY:** Experiments on persuasive messages matched to people's motives, goals or values, measuring attitudes, intentions and behavior.

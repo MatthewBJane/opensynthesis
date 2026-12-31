@@ -1,6 +1,6 @@
 ---
 title: 'Izcovich et al. (2022)'
-subtitle: 'Adverse effects of remdesivir, hydroxychloroquine and lopinavir/ritonavir when used for COVID-19: systematic review and meta-analysis of randomised trials'
+subtitle: 'Adverse effects of remdesivir, hydroxychloroquine and lopinavir/ritonavir when used for COVID-19: Systematic review and meta-analysis of randomised trials'
 date: 2022/01/01
 authors:
 - 'Izcovich, A'
@@ -28,6 +28,15 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'Files ending in `_wide.csv`'
+    about: 'One file per adverse effect analyzed'
+  - name: 'COVID19_NMA_Data_extraction_form_-_Adverse_events___other_outcomes_(10-11-2020).xlsx'
+    about: 'Data extraction form for adverse events'
 ---
 
 **SUMMARY:** Randomized trials of three antiviral treatments in patients with COVID-19, measuring adverse effects such as diarrhea, nausea, cardiac toxicity and kidney injury.

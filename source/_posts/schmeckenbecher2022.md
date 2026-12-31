@@ -1,6 +1,6 @@
 ---
 title: 'Schmeckenbecher et al. (2022)'
-subtitle: 'Effectiveness of distance-based suicide interventions: multi-level meta-analysis and systematic review'
+subtitle: 'Effectiveness of distance-based suicide interventions: Multi-level meta-analysis and systematic review'
 date: 2022/01/01
 authors:
 - 'Schmeckenbecher, J'
@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Psychiatry'
 - 'Intervention'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `03_Data.csv`.'
 ---
 
 **SUMMARY:** Studies of remotely delivered suicide prevention interventions compared with control groups, measuring suicidal ideation and suicidal behavior.

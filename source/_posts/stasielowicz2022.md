@@ -14,6 +14,15 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Misinformation'
+download:
+  steps:
+  - 'Under Files, open the `Data` folder.'
+  - 'Click `Conspiracy_dat.csv`, then click Download.'
+  files:
+  - name: 'Conspiracy_dat.csv'
+    about: 'Effect sizes and study details'
+  - name: 'data set info.pdf'
+    about: 'Explains the data set and columns'
 ---
 
 **SUMMARY:** Studies correlating 12 personality characteristics, such as narcissism, paranoia and religiosity, with belief in conspiracy theories.

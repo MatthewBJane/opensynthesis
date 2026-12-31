@@ -21,10 +21,12 @@ tags:
 - 'Medicine'
 - 'Diabetes'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip it and look for S3 to S6 Tables.'
 ---
 
 **SUMMARY:** Diagnostic accuracy studies of circulating microRNAs for telling apart stages of diabetic retinopathy in people with type 2 diabetes.
-
-**NOTE:** The ZIP also holds the search strategy and checklists; the data are S3 to S6 Tables.
 
 **DATA:** Data in the journal's supporting files (CC BY).

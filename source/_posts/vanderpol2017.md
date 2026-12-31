@@ -21,6 +21,16 @@ tags:
 - 'Children'
 - 'Mental Health'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("vanderPol17", package = "metaSEM")
+    View(vanderPol17)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(vanderPol17, "vanderPol17.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing multidimensional family therapy with other therapies on adolescent substance abuse, delinquency, psychopathology and family functioning.

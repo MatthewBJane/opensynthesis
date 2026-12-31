@@ -21,6 +21,16 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.chor", package = "altmeta")
+    View(dat.chor)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.chor, "dat.chor.csv")`.'
 ---
 
 **SUMMARY:** Studies of women in labor, with the share who had chorioamnionitis.

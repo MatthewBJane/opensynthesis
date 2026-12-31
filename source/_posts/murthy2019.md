@@ -18,6 +18,15 @@ tags:
 - 'Medicine'
 - 'Infants'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Data for meta-analysis.xlsx`.'
+  files:
+  - name: 'Data for meta-analysis.xlsx'
+    about: 'Main data for the risk factors'
+  - name: 'Data for sub group analysis.xlsx'
+    about: 'Data for the subgroup analyses'
 ---
 
 **SUMMARY:** Observational studies from India comparing newborns with and without laboratory-confirmed sepsis on birth, maternal and care-related risk factors.

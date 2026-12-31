@@ -1,6 +1,6 @@
 ---
 title: 'Srisurapanont et al. (2022)'
-subtitle: 'Efficacy and acceptability of blue-wavelength light therapy for post-TBI behavioral symptoms: a systematic review and meta-analysis of randomized controlled trials'
+subtitle: 'Efficacy and acceptability of blue-wavelength light therapy for post-TBI behavioral symptoms: A systematic review and meta-analysis of randomized controlled trials'
 date: 2022/01/01
 authors:
 - 'Srisurapanont, K'
@@ -20,6 +20,9 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Sleep'
+download:
+  steps:
+  - 'Click Download on `20220413data.bwlt.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials comparing blue-wavelength light therapy with long-wavelength or no light after traumatic brain injury, measuring sleepiness, sleep disturbance, depressive symptoms, and fatigue.

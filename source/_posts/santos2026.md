@@ -1,6 +1,6 @@
 ---
 title: 'Santos et al. (2026)'
-subtitle: 'Mate choice copying in non-human animals: an update of two meta-analyses'
+subtitle: 'Mate choice copying in non-human animals: An update of two meta-analyses'
 date: 2026/01/01
 authors:
 - 'Santos, E S A'
@@ -31,6 +31,17 @@ tags:
 - 'Biology'
 - 'Animal Behavior'
 - 'Evolution'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `esantos2ua/mate_choice_meta-v1.1.0.zip`.'
+  - 'Unzip it and open the `data` folder in the folder inside.'
+  files:
+  - name: 'Data Extraction Mate Choice Meta Analysis.xlsx'
+    about: 'Newly extracted effect sizes, with codebook'
+  - name: 'Davies_et_al_2020_Final_data.xlsx'
+    about: 'Dataset from the Davies 2020 meta-analysis'
+  - name: 'Jones_DuVal_2019_data.CSV'
+    about: 'Dataset from the Jones and DuVal meta-analysis'
 ---
 
 **SUMMARY:** Experiments on 33 animal species testing whether seeing others' mating decisions changes an individual's mate choice.

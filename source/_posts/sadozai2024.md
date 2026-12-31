@@ -1,6 +1,6 @@
 ---
 title: 'Sadozai et al. (2024)'
-subtitle: 'Executive function in children with neurodevelopmental conditions: a systematic review and meta-analysis'
+subtitle: 'Executive function in children with neurodevelopmental conditions: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Sadozai, A K'
@@ -21,6 +21,10 @@ tags:
 - 'Psychology'
 - 'Executive Functions'
 - 'Children'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies of children with neurodevelopmental conditions, comparing executive function between conditions or with control groups.

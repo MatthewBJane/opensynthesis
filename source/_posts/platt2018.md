@@ -22,6 +22,10 @@ tags:
 - 'Social Policy'
 - 'HIV'
 - 'Criminology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of sex workers comparing those exposed and not exposed to repressive policing on violence, HIV or sexually transmitted infections, and condomless sex.

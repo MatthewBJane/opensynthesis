@@ -25,6 +25,19 @@ tags:
 - 'Cognitive Behavioral Therapy'
 - 'Depression'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Statistical Analyses (Data and R Scripts)/Data/data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Main data for the meta-analysis'
+  - name: 'fu1.csv'
+    about: 'Data for the first follow-up'
+  - name: 'fu2.csv'
+    about: 'Data for the second follow-up'
+  - name: 'data_descriptives.csv'
+    about: 'Descriptive details of the included trials'
 ---
 
 **SUMMARY:** Randomized trials of transdiagnostic cognitive behavioral therapy for emotional disorders, measuring depression and anxiety symptoms.

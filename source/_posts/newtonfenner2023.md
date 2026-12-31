@@ -25,6 +25,10 @@ tags:
 - 'fMRI'
 - 'Activation Likelihood Estimation'
 - 'Decision Making'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** fMRI studies using the Becker-DeGroot-Marschak auction, reporting brain activation coordinates associated with willingness to pay.

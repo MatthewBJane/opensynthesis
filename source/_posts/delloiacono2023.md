@@ -20,10 +20,19 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Reliability Generalization'
+download:
+  steps:
+  - 'Under Files, click `Online Resource 3, "ESM_3.csv".xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'Online Resource 3, "ESM_3.csv".xlsx'
+    about: 'Data extraction form for included studies'
+  - name: 'Online Resource 10, "ESM_10.csv".xlsx'
+    about: 'Table detailing all included studies'
 ---
 
 **SUMMARY:** Studies of adult soccer players measuring high-speed, very high-speed, and sprint running distance per minute during small, medium, and large sided games.
 
-**NOTE:** The effect size is mean distance covered in meters per minute. The extraction table is Online Resource 3.
+**NOTE:** The effect size is mean distance covered in meters per minute.
 
 **DATA:** Data on OSF.

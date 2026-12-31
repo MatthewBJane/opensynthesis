@@ -1,6 +1,7 @@
 ---
-title: 'Molloy, O''Carroll, and Ferguson (2014)'
+title: 'Molloy et al. (2014)'
 subtitle: 'Conscientiousness and medication adherence: A meta-analysis'
+permalink: molloy-o-carroll-and-ferguson-2014/
 date: 2014/01/01
 authors:
 - 'Molloy, G J'
@@ -17,6 +18,16 @@ tags:
 - Medicine
 - Personality
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.molloy2014", package = "metadat")
+    View(dat.molloy2014)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.molloy2014, "dat.molloy2014.csv")`.'
 ---
 
 **SUMMARY:** Relationship between conscientiousness and taking medication as prescribed.

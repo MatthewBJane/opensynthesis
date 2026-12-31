@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Observational'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.pte", package = "altmeta")
+    str(dat.pte)
+  after:
+  - '`dat.pte` is a list with several parts. Type `dat.pte$` and pick one to open it.'
 ---
 
 **SUMMARY:** Observational studies of eight possible risk factors for pterygium, an eye growth, such as outdoor work, smoking and sunglasses use.

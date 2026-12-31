@@ -1,6 +1,7 @@
 ---
-title: 'Laopaiboon, Panpanich, and Swa Mya (2015)'
+title: 'Laopaiboon et al. (2015)'
 subtitle: 'Azithromycin for acute lower respiratory tract infections'
+permalink: laopaiboon-panpanich-and-swa-mya-2015/
 date: 2015/01/01
 authors:
 - 'Laopaiboon, M'
@@ -16,6 +17,16 @@ tags:
 - Medicine
 - Infectious Disease
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.laopaiboon2015", package = "metadat")
+    View(dat.laopaiboon2015)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.laopaiboon2015, "dat.laopaiboon2015.csv")`.'
 ---
 
 **SUMMARY:** Trials of azithromycin versus amoxycillin for acute lower respiratory tract infections, with treatment failures.

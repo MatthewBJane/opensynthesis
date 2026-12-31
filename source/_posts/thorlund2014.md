@@ -21,6 +21,16 @@ tags:
 - 'Neurology'
 - 'Pain'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("MBNMAdose")
+    data("triptans", package = "MBNMAdose")
+    View(triptans)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(triptans, "triptans.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of seven triptans for acute migraine, measuring freedom from headache two hours after treatment.

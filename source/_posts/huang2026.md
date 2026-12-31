@@ -18,6 +18,14 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Click Download on `Metadata.csv`.'
+  files:
+  - name: 'Metadata.csv'
+    about: 'Main dataset used in the analyses'
+  - name: 'README_for_Metadata.xlsx'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies comparing plant mixtures with monocultures on pathogens, invertebrate herbivores, and plant productivity.

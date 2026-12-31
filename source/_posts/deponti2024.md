@@ -23,6 +23,15 @@ tags:
 - 'Mental Health'
 - 'Psychiatry'
 - 'Intervention'
+download:
+  steps:
+  - 'Click Download, then the `.zip` for the latest version.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Effect size data for included studies'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Randomized trials comparing psychotherapy with control conditions in adults with social anxiety disorder, with social anxiety symptoms measured after treatment.

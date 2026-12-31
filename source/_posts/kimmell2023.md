@@ -15,6 +15,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Environment'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `SoilRestoreData.xlsx`.'
 ---
 
 **SUMMARY:** Dryland experiments testing soil restoration treatments and measuring soil stability, bulk density, moisture, carbon, nitrogen, mycorrhizal colonization, and respiration.

@@ -25,6 +25,10 @@ tags:
 - 'Infectious Disease'
 - 'Epidemiology'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies testing suspected cholera cases by culture, PCR or rapid test, measuring the share confirmed as Vibrio cholerae infections.

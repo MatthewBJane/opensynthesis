@@ -18,6 +18,16 @@ tags:
 - Oncology
 - Dose-Response
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.ursino2021", package = "metadat")
+    View(dat.ursino2021)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.ursino2021, "dat.ursino2021.csv")`.'
 ---
 
 **SUMMARY:** Dose-limiting side effects at each dose in early trials of the cancer drug sorafenib.

@@ -1,6 +1,6 @@
 ---
 title: 'Anjos et al. (2022)'
-subtitle: 'The effects of ants on pest control: a meta-analysis'
+subtitle: 'The effects of ants on pest control: A meta-analysis'
 date: 2022/01/01
 authors:
 - 'Anjos, D V'
@@ -19,6 +19,9 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Ecology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Dataset_Anjos et al..xlsx`.'
 ---
 
 **SUMMARY:** Field studies comparing crops with and without ants on pest abundance, natural enemies, plant damage, and yield.

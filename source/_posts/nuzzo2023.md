@@ -17,6 +17,15 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Biology'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Data - ECC-CON.csv`.'
+  files:
+  - name: 'Data - ECC-CON.csv'
+    about: 'Eccentric and concentric strength data'
+  - name: 'Data - studies.csv'
+    about: 'Information about the included studies'
 ---
 
 **SUMMARY:** Studies measuring both eccentric and concentric muscle strength in the same people, across joint actions, movement velocities, ages, and sexes.

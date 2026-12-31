@@ -1,6 +1,6 @@
 ---
 title: 'Jreidini and Green (2024)'
-subtitle: 'Study methodology impacts density-dependent dispersal observations: a systematic review'
+subtitle: 'Study methodology impacts density-dependent dispersal observations: A systematic review'
 date: 2024/01/01
 authors:
 - 'Jreidini, N'
@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Jreidini_and_Green_DDD_systematic_review_2000_2023.csv`.'
 ---
 
 **SUMMARY:** Studies that tested for a correlation between conspecific density and dispersal in birds, fishes, amphibians, reptiles, invertebrates, and mammals.

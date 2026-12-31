@@ -1,6 +1,6 @@
 ---
 title: 'Havranek (2010)'
-subtitle: 'Rose Effect and the Euro: Is the Magic Gone?'
+subtitle: 'Rose effect and the euro: Is the magic gone?'
 date: 2010/01/01
 authors:
 - 'Havranek, T'
@@ -14,6 +14,11 @@ tags:
 - Economics
 - International Trade
 - Observational
+download:
+  steps:
+  - 'On the page, click "Download the dataset" to download `data.zip`.'
+  - 'Unzip it to get `trade_meta.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("trade_meta.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how sharing a currency affects trade. 28 studies are about the euro and 33 about other currency unions, with one estimate from each.

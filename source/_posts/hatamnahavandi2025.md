@@ -21,10 +21,14 @@ tags:
 - 'Infectious Disease'
 - 'Biology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Studies reporting how common Giardia infection is in wild, captive and domestic mammals other than humans.
 
-**NOTE:** The data are a table in a Word document, whose caption gives 882 studies.
+**NOTE:** The caption of the data table gives 882 studies.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -19,6 +19,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.henry", package = "altmeta")
+    View(dat.henry)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.henry, "dat.henry.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of tranexamic acid versus placebo around surgery, with counts for donor blood transfusion.

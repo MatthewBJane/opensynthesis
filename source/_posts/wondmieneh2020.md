@@ -20,6 +20,10 @@ tags:
 - 'HIV'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Cross-sectional studies of people living with HIV in Ethiopia reporting the share with intestinal parasites and associated factors.

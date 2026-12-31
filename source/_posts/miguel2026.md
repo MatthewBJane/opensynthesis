@@ -30,6 +30,17 @@ tags:
 - 'Depression'
 - 'Mental Health'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, click the file you need.'
+  - 'Click Download.'
+  files:
+  - name: 'NMA_main_analysis.xlsx'
+    about: 'Data for the main network meta-analysis'
+  - name: 'NMA_long_term.xlsx'
+    about: 'Data for the long-term analysis'
+  - name: 'data dictionary.xlsx'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Randomized trials of psychotherapy, antidepressants, combined treatment and controls in adults with major depression, measuring social functioning.

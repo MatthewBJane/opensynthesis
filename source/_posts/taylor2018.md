@@ -1,6 +1,6 @@
 ---
 title: 'Taylor et al. (2018)'
-subtitle: 'Investigating Science Education Effect Sizes: Implications for Power Analyses and Programmatic Decisions'
+subtitle: 'Investigating science education effect sizes: Implications for power analyses and programmatic decisions'
 date: 2018/01/01
 authors:
 - 'Taylor, J A'
@@ -21,6 +21,11 @@ tags:
 - Education
 - Science Education
 - Intervention
+download:
+  steps:
+  - 'Log in to openICPSR (free account).'
+  - 'Click Download this project.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies of science education programs, with features such as the type of program, who developed the test and the students' ages.

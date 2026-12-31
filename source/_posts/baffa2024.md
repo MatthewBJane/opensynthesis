@@ -1,6 +1,6 @@
 ---
 title: 'Baffa et al. (2024)'
-subtitle: 'Prevalence of iodine deficiency and associated factors among school-age children in Ethiopia: a systematic review and meta-analysis'
+subtitle: 'Prevalence of iodine deficiency and associated factors among school-age children in Ethiopia: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Baffa, L D'
@@ -22,6 +22,9 @@ tags:
 - 'Medicine'
 - 'Children'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Iodine defciency data extraction sheet.xlsx`.'
 ---
 
 **SUMMARY:** Studies measuring the prevalence of iodine deficiency among school-age children in Ethiopia.

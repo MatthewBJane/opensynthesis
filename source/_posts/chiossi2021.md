@@ -18,10 +18,18 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Dataset'
+    about: 'First of two Stata data files'
+  - name: 'S2 Dataset'
+    about: 'Second of two Stata data files'
 ---
 
 **SUMMARY:** Studies of women given prostaglandin E2 to induce labor, with or without one prior cesarean section, reporting how often uterine rupture occurred.
-
-**NOTE:** The data are in two Stata files; the second is https://doi.org/10.1371/journal.pone.0253957.s003.
 
 **DATA:** Data in the journal's supporting files (CC BY).

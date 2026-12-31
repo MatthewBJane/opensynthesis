@@ -16,10 +16,11 @@ tags:
 - 'Psychology'
 - 'Reliability Generalization'
 - 'Climate Change'
+download:
+  steps:
+  - 'Click File, then Download, then Microsoft Excel (.xlsx).'
 ---
 
 **SUMMARY:** Studies that administered the Climate Change Worry Scale and reported its internal consistency, coded with sample and administration characteristics.
-
-**NOTE:** The data link is a shortened address, not a repository.
 
 **DATA:** Data at the linked page.

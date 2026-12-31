@@ -16,10 +16,21 @@ tags:
 - 'Medicine'
 - 'Behavior'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Meta-analysis/data_PA_feedback-yes-no_updated.csv`.'
+  files:
+  - name: 'data_PA_feedback-yes-no_updated.csv'
+    about: 'Updated physical activity meta-analysis table'
+  - name: 'ExtractionAllComparisons.xlsx'
+    about: 'Extracted results for all study comparisons'
+  - name: 'FeedbackReview_RawData.xlsx'
+    about: 'Raw data extracted for the review'
 ---
 
 **SUMMARY:** Randomized trials comparing self-monitoring with and without feedback, measuring physical activity.
 
-**NOTE:** A 2024 correction changed the pooled result; the file marked 'updated' is the meta-analysis table. Means for all 19 reviewed studies are in a separate file.
+**NOTE:** A 2024 correction changed the pooled result.
 
 **DATA:** Data on OSF (CC BY-NC 4.0).

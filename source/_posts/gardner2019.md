@@ -18,6 +18,10 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Under Available Files, click `Data`.'
+  - 'Open the file in Excel.'
 ---
 
 **SUMMARY:** Studies comparing forest regeneration and woody vegetation between sites with high and low numbers of vertebrate animals.

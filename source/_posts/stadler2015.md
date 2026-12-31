@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Intelligence'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Stadler15", package = "metaSEM")
+    View(Stadler15)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Stadler15, "Stadler15.csv")`.'
 ---
 
 **SUMMARY:** Studies correlating performance on complex problem solving tasks with measures of intelligence.

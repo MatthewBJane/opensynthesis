@@ -19,6 +19,10 @@ tags:
 - 'Evolution'
 - 'Animal Behavior'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Dynamism_data_Aug22.xlsx`.'
 ---
 
 **SUMMARY:** Studies that correlated the quality of sexually selected ornaments with parasite load in individual animals.

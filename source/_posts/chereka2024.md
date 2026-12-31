@@ -25,10 +25,20 @@ tags:
 - 'Medicine'
 - 'Education'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Dataset'
+    about: 'Data for the prevalence analysis'
+  - name: 'S2 Dataset'
+    about: 'Data on factors linked to literacy'
 ---
 
 **SUMMARY:** Studies of health professionals in Ethiopia measuring the share with adequate digital literacy and factors associated with it.
 
-**NOTE:** Odds ratios are used for associated factors; those data are at https://doi.org/10.1371/journal.pone.0300344.s004.
+**NOTE:** Odds ratios are used for associated factors.
 
 **DATA:** Data in the journal's supporting files (CC BY).

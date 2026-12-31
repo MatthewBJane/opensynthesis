@@ -23,6 +23,16 @@ tags:
 - 'Gastroenterology'
 - 'Surgery'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("NMAoutlier")
+    data("Schoenberg2013", package = "NMAoutlier")
+    View(Schoenberg2013)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Schoenberg2013, "Schoenberg2013.csv")`.'
 ---
 
 **SUMMARY:** Prospective studies of treatments for achalasia, including laparoscopic Heller myotomy and endoscopic balloon dilation, measuring treatment success at 12 months.

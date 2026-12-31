@@ -32,6 +32,10 @@ tags:
 - 'Medicine'
 - 'Infants'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of infants in Ethiopia measuring the share with good sunlight exposure practice and its links to maternal and household factors.

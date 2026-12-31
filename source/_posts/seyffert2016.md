@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Sleep'
 - 'Cognitive Behavioral Therapy'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of internet-delivered cognitive behavioral therapy for adults with insomnia, measuring sleep efficiency, insomnia severity and other sleep outcomes.

@@ -15,10 +15,14 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Climate Change'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Appendix 1_Final.xlsx`.'
 ---
 
 **SUMMARY:** Experiments tested whether populations of the same plant species differ in how their traits respond to environmental conditions.
 
-**NOTE:** The effect is the share of traits with a significant population-by-environment interaction; only the 64% of cases that tested it apply.
+**NOTE:** The effect is the share of traits with a significant population-by-environment interaction; it is based only on the 64% of cases that tested for it.
 
 **DATA:** Data on Dryad (CC0).

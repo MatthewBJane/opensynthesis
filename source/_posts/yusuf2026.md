@@ -24,6 +24,10 @@ tags:
 - 'Primary Care'
 - 'Cardiology'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of programs led by community health workers in vulnerable populations, measuring blood pressure, body mass index, HbA1c and LDL cholesterol.

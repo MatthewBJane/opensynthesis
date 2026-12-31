@@ -19,6 +19,10 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Plants'
+download:
+  steps:
+  - 'Scroll to Supplementary material and download Data Sheet S2, the Excel file.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Field studies comparing crops with and without microbial inoculants, measuring yield and nitrogen and phosphorus use efficiency.

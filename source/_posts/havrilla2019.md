@@ -1,6 +1,6 @@
 ---
 title: 'Havrilla et al. (2019)'
-subtitle: 'Towards a predictive framework for biocrust mediation of plant performance: a meta-analysis'
+subtitle: 'Towards a predictive framework for biocrust mediation of plant performance: A meta-analysis'
 date: 2019/01/01
 authors:
 - 'Havrilla, C A'
@@ -25,6 +25,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `BSC_PLANT_Database.xlsx`.'
 ---
 
 **SUMMARY:** Studies comparing plant germination, survival, growth and cover with and without biological soil crusts.

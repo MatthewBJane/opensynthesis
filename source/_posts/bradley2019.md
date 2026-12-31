@@ -24,6 +24,17 @@ tags:
 - 'Ecology'
 - 'Invasive Species'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Under Files, click `AvI_data_code.zip`.'
+  - 'Unzip it and open `Avi_combined.xlsx`.'
+  files:
+  - name: 'Avi_combined.xlsx'
+    about: 'All raw values with column definitions'
+  - name: 'AvI_data_sheet.txt'
+    about: 'Abundance and response values per study'
+  - name: 'AvI_attribute_sheet.txt'
+    about: 'Characteristics of each study'
 ---
 
 **SUMMARY:** Studies relating the abundance of invasive species to the response of native populations and communities.

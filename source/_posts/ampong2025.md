@@ -26,10 +26,18 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S12 File'
+    about: 'Data used for the meta-analysis'
+  - name: 'S11 File'
+    about: 'All data extracted from included studies'
 ---
 
 **SUMMARY:** Studies testing machine learning and deep learning models that detect, diagnose, or predict refractive errors of the eye, measuring diagnostic accuracy.
-
-**NOTE:** Data extracted from all 45 reviewed studies are in a separate file (S11 File, .s011).
 
 **DATA:** Data in the journal's supporting files (CC BY).

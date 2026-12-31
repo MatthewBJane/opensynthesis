@@ -20,6 +20,16 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `moonlight_meta_repository.zip`.'
+  - 'Unzip it and open `data/yivi.csv`.'
+  files:
+  - name: 'data/yivi.csv'
+    about: 'One row per bright versus dark comparison'
+  - name: 'data/traits'
+    about: 'Effect sizes and moderators by animal group'
 ---
 
 **SUMMARY:** Studies comparing the behavior of mammals, birds, amphibians and reptiles under brighter and darker moonlight.

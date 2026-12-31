@@ -1,6 +1,6 @@
 ---
 title: 'Li et al. (2023)'
-subtitle: 'Long-term evaluation of the seroprevalence of SARS-CoV-2 IgG and IgM antibodies in recovered patients: a meta-analysis'
+subtitle: 'Long-term evaluation of the seroprevalence of SARS-CoV-2 IgG and IgM antibodies in recovered patients: A meta-analysis'
 permalink: li2023-evaluation/
 date: 2023/01/01
 authors:
@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies following recovered COVID-19 patients for at least six months and testing for IgG and IgM antibodies.

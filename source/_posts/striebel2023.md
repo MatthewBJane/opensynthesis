@@ -1,6 +1,6 @@
 ---
 title: 'Striebel et al. (2023)'
-subtitle: 'Marine primary producers in a darker future: a meta-analysis of light effects on pelagic and benthic autotrophs'
+subtitle: 'Marine primary producers in a darker future: A meta-analysis of light effects on pelagic and benthic autotrophs'
 date: 2023/01/01
 authors:
 - 'Striebel, M'
@@ -19,6 +19,15 @@ tags:
 - 'Ecology'
 - 'Climate Change'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `metalight.csv`.'
+  files:
+  - name: 'metalight.csv'
+    about: 'Main data on light reduction experiments'
+  - name: 'latlong.csv'
+    about: 'Map coordinates of the study sites'
 ---
 
 **SUMMARY:** Experiments that reduced light and measured the biomass and physiology of marine algae and plants.

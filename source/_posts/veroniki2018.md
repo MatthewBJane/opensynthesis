@@ -29,6 +29,15 @@ tags:
 - 'HIV'
 - 'Obstetrics'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the PDF for your outcome.'
+  files:
+  - name: 'Files starting with `CM`'
+    about: 'Congenital malformation data in PDF tables'
+  - name: 'Files starting with `MTCT`'
+    about: 'Mother-to-child transmission data in PDF tables'
 ---
 
 **SUMMARY:** Studies of antiretroviral drugs in pregnant women with HIV, measuring congenital malformations and mother-to-child transmission.

@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of pregnant women in Ethiopia measuring the share with adequate dietary diversity and its links to education, nutrition knowledge, and wealth.

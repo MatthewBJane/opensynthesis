@@ -18,6 +18,16 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Executive Functions'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metamisc")
+    data("Roberts", package = "metamisc")
+    View(Roberts)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Roberts, "Roberts.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing people with eating disorders and healthy controls on set-shifting tasks.

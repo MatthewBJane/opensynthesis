@@ -20,6 +20,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Geriatrics'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.bjelakovic", package = "altmeta")
+    View(dat.bjelakovic)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bjelakovic, "dat.bjelakovic.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing vitamin D supplementation with placebo or no intervention in adults, with the number of deaths.

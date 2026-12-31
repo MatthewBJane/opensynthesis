@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Neurology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("bayesmeta")
+    data("NicholasEtAl2019", package = "bayesmeta")
+    View(NicholasEtAl2019)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(NicholasEtAl2019, "NicholasEtAl2019.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials in progressive multiple sclerosis, with the proportion of placebo patients whose disability progressed within 24 months.

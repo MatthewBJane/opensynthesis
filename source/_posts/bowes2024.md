@@ -15,6 +15,10 @@ tags:
 - 'Psychology'
 - 'Misinformation'
 - 'Personality'
+download:
+  steps:
+  - 'Under Files, open the `Datasets` folder and click `metatotalOSF_07.06.24.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating intellectual humility to misinformation beliefs, intentions and behaviors.

@@ -1,6 +1,6 @@
 ---
 title: 'Furukawa et al. (2019)'
-subtitle: 'Optimal dose of selective serotonin reuptake inhibitors, venlafaxine, and mirtazapine in major depression: a systematic review and dose-response meta-analysis'
+subtitle: 'Optimal dose of selective serotonin reuptake inhibitors, venlafaxine, and mirtazapine in major depression: A systematic review and dose-response meta-analysis'
 date: 2019/01/01
 authors:
 - 'Furukawa, T A'
@@ -20,6 +20,16 @@ tags:
 - 'Depression'
 - 'Psychiatry'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("MBNMAdose")
+    data("ssri", package = "MBNMAdose")
+    View(ssri)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(ssri, "ssri.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing fixed doses of five SSRI antidepressants with placebo in adults with major depression, counting treatment responders.

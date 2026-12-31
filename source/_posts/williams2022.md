@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Under Files, click `updated_rugby_meta_analysis_data_24092021.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Prospective cohort studies of elite senior male rugby union players, measuring match and training injuries per 1000 hours and days missed.

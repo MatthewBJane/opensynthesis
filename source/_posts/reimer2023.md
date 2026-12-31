@@ -15,6 +15,10 @@ tags:
 - 'Psychology'
 - 'Prejudice'
 - 'Observational'
+download:
+  steps:
+  - 'Under Files, open the GitHub storage, then `data` and `csv`.'
+  - 'Click `es.csv` and then Download.'
 ---
 
 **SUMMARY:** Studies of disadvantaged-group members relating intergroup contact to perceived injustice, collective action and support for reparative policies.

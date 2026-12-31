@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials comparing virtual reality therapy with conventional therapy in adults after stroke, measuring body function, activity, and participation.

@@ -1,6 +1,6 @@
 ---
 title: 'Weibel et al. (2020)'
-subtitle: 'Drugs for preventing postoperative nausea and vomiting in adults after general anaesthesia: a network meta-analysis'
+subtitle: 'Drugs for preventing postoperative nausea and vomiting in adults after general anaesthesia: A network meta-analysis'
 date: 2020/01/01
 authors:
 - 'Weibel, S'
@@ -29,6 +29,16 @@ tags:
 - 'Surgery'
 - 'Network Meta-Analysis'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("netdose")
+    data("anesthesia", package = "netdose")
+    View(anesthesia)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(anesthesia, "anesthesia.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of single antiemetic drugs at different doses in adults under general anesthesia, measuring vomiting within 24 hours after surgery.

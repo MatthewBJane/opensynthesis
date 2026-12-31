@@ -1,6 +1,6 @@
 ---
 title: 'van Eijk et al. (2026)'
-subtitle: 'Effect of menstrual cups on vaginal health, reproductive tract and urogenital infections: a systematic review and meta-analysis'
+subtitle: 'Effect of menstrual cups on vaginal health, reproductive tract and urogenital infections: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'van Eijk, A M'
@@ -20,6 +20,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Click Download on `biocup_file_26apr26.csv`.'
 ---
 
 **SUMMARY:** Trials and observational studies comparing menstrual cup users with users of other menstrual products on laboratory-confirmed infections and the vaginal microbiome.

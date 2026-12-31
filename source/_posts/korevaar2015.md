@@ -1,6 +1,6 @@
 ---
 title: 'Korevaar et al. (2015)'
-subtitle: 'Diagnostic accuracy of minimally invasive markers for detection of airway eosinophilia in asthma: a systematic review and meta-analysis'
+subtitle: 'Diagnostic accuracy of minimally invasive markers for detection of airway eosinophilia in asthma: A systematic review and meta-analysis'
 date: 2015/01/01
 authors:
 - 'Korevaar, D A'
@@ -21,6 +21,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Pulmonology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dmetatools")
+    data("asthma", package = "dmetatools")
+    View(asthma)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(asthma, "asthma.csv")`.'
 ---
 
 **SUMMARY:** Diagnostic accuracy studies of exhaled nitric oxide for detecting airway eosinophilia in people with asthma, as two-by-two counts.

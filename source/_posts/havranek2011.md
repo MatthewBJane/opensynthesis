@@ -1,6 +1,6 @@
 ---
 title: 'Havranek and Irsova (2011)'
-subtitle: 'Estimating Vertical Spillovers from FDI: Why Results Vary and What the True Effect Is'
+subtitle: 'Estimating vertical spillovers from FDI: Why results vary and what the true effect is'
 date: 2011/01/01
 authors:
 - 'Havranek, T'
@@ -15,10 +15,13 @@ tags:
 - Economics
 - Foreign Investment
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data in XLS" to download `data.xls`.'
 ---
 
 **SUMMARY:** Estimates of how foreign investment affects the productivity of local firms that supply or buy from the foreign-owned ones.
 
-**NOTE:** The converted data file has 4,147 rows because it also holds estimates of spillovers within industries, used in Irsova and Havranek (2013).
+**NOTE:** The data file has 4,147 rows because it also holds estimates of spillovers within industries, used in Irsova and Havranek (2013).
 
 **DATA:** Data, codebook and paper on [meta-analysis.cz](https://meta-analysis.cz/datasets/) (CC BY 4.0).

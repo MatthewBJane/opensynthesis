@@ -18,6 +18,16 @@ tags:
 - Psychiatry
 - Depression
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.linde2005", package = "metadat")
+    View(dat.linde2005)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.linde2005, "dat.linde2005.csv")`.'
 ---
 
 **SUMMARY:** Placebo-controlled trials of St. John's wort for depression, with treatment response.

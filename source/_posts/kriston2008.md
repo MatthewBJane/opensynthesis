@@ -18,10 +18,20 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Primary Care'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("mada")
+    data("AuditC", package = "mada")
+    View(AuditC)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(AuditC, "AuditC.csv")`.'
 ---
 
 **SUMMARY:** Diagnostic accuracy studies of the three-item AUDIT-C questionnaire for detecting unhealthy alcohol use in adults.
 
-**NOTE:** Use the data frame named AuditC; it holds the AUDIT-C results only, without study names.
+**NOTE:** The `AuditC` data hold AUDIT-C results only, without study names.
 
-**DATA:** `mada-data` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).
+**DATA:** `AuditC` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).

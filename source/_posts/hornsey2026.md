@@ -15,10 +15,19 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Prosocial Behavior'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the data file you need.'
+  files:
+  - name: 'Empathy_Data.xlsx'
+    about: 'Data for the empathy meta-analysis'
+  - name: 'Effectiveness_Data.xlsx'
+    about: 'Data for the charity effectiveness meta-analysis'
 ---
 
 **SUMMARY:** Studies that measured or manipulated empathy or perceived charity effectiveness and related it to charitable giving.
 
-**NOTE:** Count is papers. Empathy and effectiveness data are in separate files.
+**NOTE:** The count refers to papers.
 
 **DATA:** Data on OSF.

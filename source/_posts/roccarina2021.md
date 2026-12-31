@@ -1,6 +1,6 @@
 ---
 title: 'Roccarina et al. (2021)'
-subtitle: 'Primary prevention of variceal bleeding in people with oesophageal varices due to liver cirrhosis: a network meta-analysis'
+subtitle: 'Primary prevention of variceal bleeding in people with oesophageal varices due to liver cirrhosis: A network meta-analysis'
 date: 2021/01/01
 authors:
 - 'Roccarina, D'
@@ -32,6 +32,9 @@ tags:
 - 'Gastroenterology'
 - 'Network Meta-Analysis'
 - 'Medicine'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Appendix 2.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials in people with cirrhosis and varices that had not bled, comparing preventive treatments on death, bleeding, and adverse events.

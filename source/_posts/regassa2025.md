@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from Ethiopia reporting annual incidence of human exposure to suspected rabid animals and of rabies in humans and domestic animals.

@@ -19,6 +19,16 @@ tags:
 - 'Psychology'
 - 'Emotional Intelligence'
 - 'Education'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("maccann2020", package = "psymetadata")
+    View(maccann2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(maccann2020, "maccann2020.csv")`.'
 ---
 
 **SUMMARY:** Studies of students reporting the association between emotional intelligence and academic performance.

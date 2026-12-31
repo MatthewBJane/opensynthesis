@@ -1,6 +1,6 @@
 ---
 title: 'Schnell-Inderst et al. (2017)'
-subtitle: 'A bias-adjusted evidence synthesis of RCT and observational data: the case of total hip replacement'
+subtitle: 'A bias-adjusted evidence synthesis of RCT and observational data: The case of total hip replacement'
 date: 2017/01/01
 authors:
 - 'Schnell-Inderst, P'
@@ -21,6 +21,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("hips", package = "jarbes")
+    View(hips)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(hips, "hips.csv")`.'
 ---
 
 **SUMMARY:** Randomized and observational studies comparing the risk of revision surgery after cemented and uncemented total hip replacement.

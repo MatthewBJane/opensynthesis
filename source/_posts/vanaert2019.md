@@ -15,6 +15,17 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Medicine'
+download:
+  steps:
+  - 'Under Files, click `Data_psy_verified_OSF.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'Data_psy_verified_OSF.xlsx'
+    about: 'Primary study data, psychology meta-analyses'
+  - name: 'meta.out.psy.txt'
+    about: 'Subset results for psychology meta-analyses'
+  - name: 'meta.out.med.txt'
+    about: 'Subset results for medicine meta-analyses'
 ---
 
 **SUMMARY:** Meta-analyses from Psychological Bulletin and the Cochrane Database, with primary study effect sizes used to test for publication bias.

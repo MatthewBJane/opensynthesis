@@ -21,6 +21,16 @@ tags:
 - 'Medicine'
 - 'Depression'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("acupuncture", package = "jarbes")
+    View(acupuncture)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(acupuncture, "acupuncture.csv")`.'
 ---
 
 **SUMMARY:** Clinical trials of acupuncture for major depressive disorder compared with usual care, sham or medication, with severity of depression.

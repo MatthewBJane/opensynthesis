@@ -21,10 +21,12 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip the RAR file and open the data file inside.'
 ---
 
 **SUMMARY:** Cross-sectional studies of Ethiopian healthcare workers reporting the share testing positive for hepatitis B or hepatitis C.
-
-**NOTE:** The data are in a RAR archive.
 
 **DATA:** Data in the journal's supporting files (CC BY).

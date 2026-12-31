@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, click `Data sharing.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of healthy adults walking outdoors at slow, usual, medium, fast or maximal pace, measuring walking speed, cadence and oxygen use.

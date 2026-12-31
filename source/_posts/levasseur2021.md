@@ -1,6 +1,6 @@
 ---
 title: 'LeVasseur et al. (2021)'
-subtitle: 'Optimising weight-loss interventions in cancer patients, A systematic review and network meta-analysis'
+subtitle: 'Optimising weight-loss interventions in cancer patients: A systematic review and network meta-analysis'
 date: 2021/01/01
 authors:
 - 'LeVasseur, N'
@@ -29,10 +29,20 @@ tags:
 - 'Oncology'
 - 'Network Meta-Analysis'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Data'
+    about: 'Raw data on weight change'
+  - name: 'S2 Data'
+    about: 'Raw data on body mass index change'
+  - name: 'S3 Data'
+    about: 'Raw data on waist circumference change'
 ---
 
 **SUMMARY:** Randomized trials of diet and exercise programs in adult cancer patients and survivors, measuring changes in weight, body mass index and waist circumference.
-
-**NOTE:** This file covers weight change; BMI and waist circumference are in separate files (.s011 and .s012).
 
 **DATA:** Data in the journal's supporting files (CC BY).

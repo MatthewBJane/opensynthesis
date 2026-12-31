@@ -23,6 +23,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Predator_effects_on_mosquitoes_database.csv`.'
 ---
 
 **SUMMARY:** Experiments comparing mosquito survival, body size, development time and egg laying with and without predators.

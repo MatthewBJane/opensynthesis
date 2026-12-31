@@ -31,6 +31,14 @@ tags:
 - 'Environment'
 - 'Plants'
 - 'Climate Change'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Mixed_monoculture_plantation_carbon_biomass_UPLOAD.csv`.'
+  files:
+  - name: 'Mixed_monoculture_plantation_carbon_biomass_UPLOAD.csv'
+    about: 'Carbon and biomass values by treatment'
+  - name: 'Metadata_mixed_monoculture_plantation_carbon_biomass.pdf'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies of planted forests comparing mixed-species stands with monocultures on aboveground carbon or biomass.

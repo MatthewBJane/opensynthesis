@@ -19,6 +19,16 @@ tags:
 - 'Oncology'
 - 'Epidemiology'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dosresmeta")
+    data("red_bc", package = "dosresmeta")
+    View(red_bc)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(red_bc, "red_bc.csv")`.'
 ---
 
 **SUMMARY:** Cohort and case-control studies of red meat intake and the risk of bladder cancer.

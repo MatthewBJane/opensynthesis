@@ -1,6 +1,6 @@
 ---
 title: 'Davis and Weller (2021)'
-subtitle: 'Intensity of statin therapy and muscle symptoms: a network meta-analysis of 153 000 patients'
+subtitle: 'Intensity of statin therapy and muscle symptoms: A network meta-analysis of 153 000 patients'
 date: 2021/01/01
 authors:
 - 'Davis, J W'
@@ -15,6 +15,10 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `master_sheet_dryad.csv`.'
 ---
 
 **SUMMARY:** Randomized trials comparing high-intensity statins, moderate-intensity statins and placebo on muscle symptoms, rhabdomyolysis and elevated creatine kinase.

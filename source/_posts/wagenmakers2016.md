@@ -67,6 +67,16 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Emotional Cognition'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaBMA")
+    data("facial_feedback", package = "metaBMA")
+    View(facial_feedback)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(facial_feedback, "facial_feedback.csv")`.'
 ---
 
 **SUMMARY:** Direct replications by independent laboratories testing whether holding a pen in a smiling or pouting position changes how funny cartoons seem.

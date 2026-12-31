@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Children'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("bayesmeta")
+    data("CrinsEtAl2014", package = "bayesmeta")
+    View(CrinsEtAl2014)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(CrinsEtAl2014, "CrinsEtAl2014.csv")`.'
 ---
 
 **SUMMARY:** Controlled studies of pediatric liver transplant recipients with or without interleukin-2 receptor antagonists, measuring rejection, graft loss, death and adverse reactions.

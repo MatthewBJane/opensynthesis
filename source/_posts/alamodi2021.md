@@ -16,6 +16,10 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Behavior'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of the general public early in the COVID-19 pandemic, measuring the share with adequate knowledge, positive attitudes, worry and precautionary practices.

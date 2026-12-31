@@ -13,7 +13,7 @@ authors:
 - 'Maldonado, S'
 - 'Honig, P'
 - 'Anello, C'
-journal: 'Clinical Pharmacology & Therapeutics'
+journal: 'Clinical Pharmacology and Therapeutics'
 paper_url: 'https://doi.org/10.1016/S0009-9236(98)90049-2'
 data_url: https://wviechtb.github.io/metadat/reference/dat.dagostino1998.html
 effect_size: 'Standardized mean difference'
@@ -22,6 +22,16 @@ count_type: studies
 tags:
 - Medicine
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.dagostino1998", package = "metadat")
+    View(dat.dagostino1998)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.dagostino1998, "dat.dagostino1998.csv")`.'
 ---
 
 **SUMMARY:** Trials of antihistamines for runny nose and sneezing in the common cold, after one and two days of treatment.

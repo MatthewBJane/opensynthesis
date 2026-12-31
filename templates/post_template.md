@@ -15,6 +15,17 @@ count_type: "WHAT THE NUMBER COUNTS: studies OR effect sizes"
 tags:
 - TAG1
 - TAG2
+download:
+  steps:
+  - 'FIRST THING TO DO AFTER PRESSING DATA (E.G., Click Download on `data.csv`.)'
+  - 'NEXT STEP, IF ANY'
+  code: |
+    R CODE TO PASTE, SHOWN AFTER THE LAST STEP (DELETE IF NOT NEEDED)
+  after:
+  - 'STEP THAT COMES AFTER THE R CODE (DELETE IF NOT NEEDED)'
+  files:
+  - name: 'FILE NAME (LIST FILES ONLY IF THERE ARE SEVERAL)'
+    about: 'WHAT IT HOLDS, IN 4 TO 7 WORDS'
 ---
 
 **ABSTRACT:** PASTE ABSTRACT HERE

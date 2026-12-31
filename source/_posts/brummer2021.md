@@ -29,6 +29,10 @@ tags:
 - 'COVID-19'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Covid Ag SR_MA Update V2.xlsx`.'
+  - 'Open the `Clinical Study Data` sheet.'
 ---
 
 **SUMMARY:** Studies testing commercial rapid antigen tests for SARS-CoV-2 against RT-PCR, measuring sensitivity and specificity.

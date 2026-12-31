@@ -17,6 +17,16 @@ tags:
 - Psychology
 - Industrial/Organizational
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.mcdaniel1994", package = "metadat")
+    View(dat.mcdaniel1994)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.mcdaniel1994, "dat.mcdaniel1994.csv")`.'
 ---
 
 **SUMMARY:** Correlations between employment interview ratings and later job performance, with the type and structure of the interview.

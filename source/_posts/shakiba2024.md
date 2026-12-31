@@ -1,6 +1,6 @@
 ---
 title: 'Shakiba and Rassouli (2024)'
-subtitle: 'Joining up the scattered anticancer knowledge on auraptene and umbelliprenin: a meta-analysis'
+subtitle: 'Joining up the scattered anticancer knowledge on auraptene and umbelliprenin: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Shakiba, M'
@@ -14,6 +14,17 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click the file you need.'
+  files:
+  - name: 'AUR.csv'
+    about: 'Cell viability data for auraptene'
+  - name: 'UMB.csv'
+    about: 'Cell viability data for umbelliprenin'
+  - name: 'combined.csv'
+    about: 'Data for both compounds together'
 ---
 
 **SUMMARY:** Laboratory studies testing auraptene or umbelliprenin on cancer cell lines, with cell viability measured at different doses.

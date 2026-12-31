@@ -1,6 +1,6 @@
 ---
 title: 'Miller et al. (2021)'
-subtitle: 'Aerobic, resistance, and mind-body exercise are equivalent to mitigate symptoms of depression in older adults: a systematic review and network meta-analysis of randomised controlled trials'
+subtitle: 'Aerobic, resistance, and mind-body exercise are equivalent to mitigate symptoms of depression in older adults: A systematic review and network meta-analysis of randomised controlled trials'
 date: 2021/01/01
 authors:
 - 'Miller, K J'
@@ -20,10 +20,21 @@ tags:
 - 'Geriatrics'
 - 'Depression'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click Download on `Main Data.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
+  files:
+  - name: 'Main Data.dta'
+    about: 'Main data for the network analyses'
+  - name: 'Data File D1.pdf'
+    about: 'Raw outcome data as a table'
+  - name: 'Descriptive Statistics.dta'
+    about: 'Data for the descriptive statistics'
+  - name: 'Meta-Regression.dta'
+    about: 'Data for the meta-regression analyses'
 ---
 
 **SUMMARY:** Randomized trials of aerobic, resistance, and mind-body exercise in adults aged 65 or older, measuring depressive symptoms.
-
-**NOTE:** The main data file is in Stata format.
 
 **DATA:** Data on Figshare.

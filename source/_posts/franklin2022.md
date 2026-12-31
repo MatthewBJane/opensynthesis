@@ -19,6 +19,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Meta-analysis_data-2022.csv`.'
 ---
 
 **SUMMARY:** Studies that tracked individual birds over several years and estimated the repeatability of their migration timing.

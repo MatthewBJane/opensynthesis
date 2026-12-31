@@ -40,6 +40,16 @@ tags:
 - Genetics
 - Oncology
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.frank2008", package = "metadat")
+    View(dat.frank2008)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.frank2008, "dat.frank2008.csv")`.'
 ---
 
 **SUMMARY:** Case-control studies of a deletion in the CASP8 gene promoter and breast cancer risk, with genotype counts.

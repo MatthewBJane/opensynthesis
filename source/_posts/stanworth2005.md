@@ -20,6 +20,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("multinma")
+    data("transfusion", package = "multinma")
+    View(transfusion)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(transfusion, "transfusion.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of granulocyte transfusion versus control in patients with neutropenia or neutrophil dysfunction, with deaths in each group.

@@ -17,6 +17,15 @@ count_type: effect sizes
 tags:
 - Ecology
 - Evolution
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Data_FDS.csv`.'
+  files:
+  - name: 'Data_FDS.csv'
+    about: 'All data used in the analyses'
+  - name: 'Metadata.csv'
+    about: 'Explains every variable in the data'
 ---
 
 **SUMMARY:** Tests of whether a trait's advantage depends on how common it is in a population, collected from 101 studies.

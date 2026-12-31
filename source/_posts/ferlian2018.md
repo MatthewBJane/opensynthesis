@@ -21,6 +21,10 @@ tags:
 - 'Ecology'
 - 'Invasive Species'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Ferlian et al. 2017-Soil fauna density data_FINAL.xlsx`.'
 ---
 
 **SUMMARY:** Studies comparing soil invertebrates and microorganisms in soils with and without invasive earthworms.

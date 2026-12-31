@@ -22,6 +22,16 @@ tags:
 - 'COVID-19'
 - 'Diabetes'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("covid19", package = "jarbes")
+    View(covid19)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(covid19, "covid19.csv")`.'
 ---
 
 **SUMMARY:** Observational studies relating diabetes, hypertension, cardiovascular disease and ACEI/ARB use to severity and mortality of COVID-19.

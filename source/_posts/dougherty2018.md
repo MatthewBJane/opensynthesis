@@ -1,6 +1,6 @@
 ---
 title: 'Dougherty and Guillette (2018)'
-subtitle: 'Linking personality and cognition: a meta-analysis'
+subtitle: 'Linking personality and cognition: A meta-analysis'
 date: 2018/01/01
 authors:
 - 'Dougherty, L R'
@@ -16,6 +16,9 @@ tags:
 - 'Animal Behavior'
 - 'Personality'
 - 'Cognitive'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies testing whether individual animals' personality traits, such as boldness or exploration, are related to their learning performance.

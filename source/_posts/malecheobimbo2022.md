@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Pulmonology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from low- and middle-income countries of people who completed tuberculosis treatment, measuring abnormal lung function, respiratory symptoms and chest imaging findings.

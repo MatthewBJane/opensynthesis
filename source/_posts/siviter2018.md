@@ -17,6 +17,10 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Agriculture'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Meta-anaylsis_DRYAD.docx.xlsx`.'
 ---
 
 **SUMMARY:** Experiments comparing learning and memory of pesticide-exposed and unexposed bees in proboscis extension tests.

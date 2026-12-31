@@ -1,6 +1,6 @@
 ---
 title: 'Carrick and Forsythe (2020)'
-subtitle: 'The species composition, ecosystem function relationship: A global meta-analysis using data from intact and recovering ecosystems'
+subtitle: 'The species composition–ecosystem function relationship: A global meta-analysis using data from intact and recovering ecosystems'
 date: 2020/01/01
 authors:
 - 'Carrick, P J'
@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Restoration ecology studies comparing species composition and ecosystem function between recovering sites and intact reference sites.

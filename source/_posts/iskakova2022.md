@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Diagnostic Accuracy'
 - 'Biology'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Datasets of variables.xlsx`.'
 ---
 
 **SUMMARY:** Studies testing real-time PCR for identifying meat species in food products, measuring sensitivity and specificity against reference standards.

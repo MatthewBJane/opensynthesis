@@ -17,6 +17,15 @@ tags:
 - 'Animal Behavior'
 - 'Evolution'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Under Files, click `dataFinal.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'dataFinal.csv'
+    about: 'Final data used in the analysis'
+  - name: 'dataDictionary.pdf'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies of animals solving cooperative string-pulling and similar tasks, measuring success in coordinating with a partner.

@@ -18,6 +18,10 @@ tags:
 - 'Children'
 - 'Environmental Health'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Randomized and nonrandomized studies of household water, sanitation and hygiene interventions in low- and middle-income countries, measuring childhood deaths from all causes and from diarrhea.

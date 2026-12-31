@@ -16,6 +16,19 @@ tags:
 - 'Education'
 - 'Prejudice'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, open the `Data and R scripts` folder and click `Original R File_v4.csv`.'
+  - 'Click Download.'
+  files:
+  - name: '`Original R File_v4.csv`'
+    about: 'Main coded data for the meta-analysis'
+  - name: '`Original R File_v4_Well-being_withouth_influential_cases.csv`'
+    about: 'Well-being data without influential cases'
+  - name: '`Original R File_v4_academics_withouth_influential_cases.csv`'
+    about: 'Academic outcome data without influential cases'
+  - name: '`Codebook.xlsx` in `Supplementary Materials`'
+    about: 'Explains the coded variables in data'
 ---
 
 **SUMMARY:** Studies relating students' perceived racial or ethnic discrimination by teachers to their well-being, substance use, grades and school motivation.

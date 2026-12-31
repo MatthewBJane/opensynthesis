@@ -14,10 +14,24 @@ count_type: studies
 tags:
 - 'Sport'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Dataset.rar`.'
+  - 'Unzip it with a tool that opens `.rar` files, such as 7-Zip.'
+  - 'Open `Dataset/data/rct-only-primary-effects.csv`.'
+  files:
+  - name: 'Dataset/data/rct-only-primary-effects.csv'
+    about: 'Randomized trial effects for main analysis'
+  - name: 'Dataset/data/all-effects-with-design.csv'
+    about: 'All effects, labeled by study design'
+  - name: 'Dataset/data/cod-covariates.csv'
+    about: 'Extra variables for change-of-direction studies'
+  - name: 'Dataset/data/combined-subtypes.csv'
+    about: 'Effects with training subtypes combined'
 ---
 
 **SUMMARY:** Controlled trials of physical training methods for badminton players, measuring change-of-direction ability, balance, leg power, sprint speed, and badminton technique.
 
-**NOTE:** The deposit is a .rar archive with 133 effects from 80 studies, including non-randomized ones.
+**NOTE:** The dataset has 133 effects from 80 studies, including non-randomized ones.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

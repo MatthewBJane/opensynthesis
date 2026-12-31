@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("mixmeta")
+    data("p53", package = "mixmeta")
+    View(p53)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(p53, "p53.csv")`.'
 ---
 
 **SUMMARY:** Observational studies of oropharyngeal squamous cell carcinoma comparing disease-free and overall survival by p53 status.

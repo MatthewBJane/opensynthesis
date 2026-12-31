@@ -1,6 +1,6 @@
 ---
 title: 'Venegas-Sanabria et al. (2022)'
-subtitle: 'Effect of multicomponent exercise in cognitive impairment: a systematic review and meta-analysis'
+subtitle: 'Effect of multicomponent exercise in cognitive impairment: A systematic review and meta-analysis'
 date: 2022/01/01
 authors:
 - 'Venegas-Sanabria, L C'
@@ -18,10 +18,12 @@ tags:
 - 'Medicine'
 - 'Geriatrics'
 - 'Cognitive'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `data_set_srma.dta` in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Randomized trials of multicomponent exercise in people with mild cognitive impairment or dementia, measuring global cognition.
-
-**NOTE:** The data file is in Stata format (.dta).
 
 **DATA:** Data on GitHub.

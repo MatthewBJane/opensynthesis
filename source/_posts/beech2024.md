@@ -18,10 +18,17 @@ tags:
 - 'Sport'
 - 'Epidemiology'
 - 'Children'
+download:
+  steps:
+  - 'Under Files, click `inc_sev_bur_data.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'inc_sev_bur_data.xlsx'
+    about: 'Injury incidence, severity, and burden data'
+  - name: 'proportions.xlsx'
+    about: 'Injury proportions by type and location'
 ---
 
 **SUMMARY:** Injury surveillance studies of female athletes aged 19 or younger, measuring time-loss injury incidence, days lost, and injury burden.
-
-**NOTE:** Injury proportions by type, location, and severity are in a separate file.
 
 **DATA:** Data on OSF.

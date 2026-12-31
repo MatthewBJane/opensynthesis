@@ -1,6 +1,6 @@
 ---
 title: 'Thomson et al. (2015)'
-subtitle: 'Laparoscopic assistance for primary transanal pull-through in Hirschsprung''s disease: a systematic review and meta-analysis'
+subtitle: 'Laparoscopic assistance for primary transanal pull-through in Hirschsprung''s disease: A systematic review and meta-analysis'
 date: 2015/01/01
 authors:
 - 'Thomson, D'
@@ -19,10 +19,15 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Children'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `lap vs transanal for Hirschsprung''s.rm5`.'
+  - 'Open it in RevMan.'
 ---
 
 **SUMMARY:** Retrospective studies of infants with Hirschsprung's disease comparing transanal pull-through with and without laparoscopic assistance on complications, bowel outcomes and operating time.
 
-**NOTE:** RevMan (.rm5) file. Operating time was pooled as a mean difference.
+**NOTE:** Operating time was pooled as a mean difference.
 
 **DATA:** Data on Dryad (CC0).

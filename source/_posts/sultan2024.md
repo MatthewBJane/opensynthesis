@@ -20,6 +20,18 @@ tags:
 - 'Psychology'
 - 'Misinformation'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Under Files, open `Project Files`, then `Data`.'
+  - 'Click `Unzip for individual studies.zip`, then click Download.'
+  - 'Unzip it and open the study you need.'
+  files:
+  - name: 'Unzip for individual studies.zip'
+    about: 'Zipped data for the individual studies'
+  - name: 'Files in `_Processed`'
+    about: 'Combined participant data as R files'
+  - name: 'Files in `Headline Data`'
+    about: 'Information about the news headlines used'
 ---
 
 **SUMMARY:** Experiments in which US participants judged true and false news headlines, with age, education, political identity, analytical thinking, and familiarity as predictors.

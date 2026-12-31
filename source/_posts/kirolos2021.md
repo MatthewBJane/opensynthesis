@@ -1,6 +1,6 @@
 ---
 title: 'Kirolos et al. (2021)'
-subtitle: 'The impact of childhood malnutrition on mortality from pneumonia: a systematic review and network meta-analysis'
+subtitle: 'The impact of childhood malnutrition on mortality from pneumonia: A systematic review and network meta-analysis'
 date: 2021/01/01
 authors:
 - 'Kirolos, A'
@@ -23,6 +23,10 @@ tags:
 - 'Children'
 - 'Pulmonology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Hospital-based studies comparing pneumonia deaths among young children who were moderately underweight, severely underweight, or not underweight.

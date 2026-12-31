@@ -16,6 +16,10 @@ tags:
 - 'Economics'
 - 'Consumer Spending'
 - 'Agriculture'
+download:
+  steps:
+  - 'Click `DatasetAMeta-RegressionAnalysisonWillingnesstoPayforLocalFood.txt` to download it.'
+  - 'Open it in Excel or a text editor.'
 ---
 
 **SUMMARY:** Studies estimating how much consumers would pay for the attribute "local" in food products.

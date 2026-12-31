@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Diabetes'
+download:
+  steps:
+  - 'Click Download All.'
+  - 'Unzip it and open `data+extraction.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials of locally applied sustained-release drugs in patients with periodontitis and diabetes, measuring probing depth, attachment loss, bleeding, plaque, gingival index, and blood sugar control.

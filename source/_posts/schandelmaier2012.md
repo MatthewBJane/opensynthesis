@@ -21,10 +21,15 @@ tags:
 - 'Medicine'
 - 'Labor'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
+  - 'Look for the raw data in the RevMan output.'
 ---
 
 **SUMMARY:** Randomized trials of return-to-work coordination versus usual practice for employees on work absence, measuring return to work, function, and pain.
 
-**NOTE:** The data are RevMan output in a Word document. Mean differences are used for function and pain.
+**NOTE:** Mean differences are used for function and pain.
 
 **DATA:** Data in the journal's supporting files (CC BY).

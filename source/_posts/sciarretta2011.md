@@ -1,6 +1,6 @@
 ---
 title: 'Sciarretta et al. (2011)'
-subtitle: 'Antihypertensive treatment and development of heart failure in hypertension: a Bayesian network meta-analysis of studies in patients with hypertension and high cardiovascular risk'
+subtitle: 'Antihypertensive treatment and development of heart failure in hypertension: A Bayesian network meta-analysis of studies in patients with hypertension and high cardiovascular risk'
 date: 2011/01/01
 authors:
 - 'Sciarretta, S'
@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("NMA")
+    data("heartfailure", package = "NMA")
+    View(heartfailure)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(heartfailure, "heartfailure.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing classes of blood pressure drugs or placebo in people with hypertension or high cardiovascular risk, recording new heart failure.

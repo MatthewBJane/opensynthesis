@@ -20,6 +20,16 @@ tags:
 - 'Vaccines'
 - 'Geriatrics'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("ppvipd", package = "jarbes")
+    View(ppvipd)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(ppvipd, "ppvipd.csv")`.'
 ---
 
 **SUMMARY:** Trials, cohort and case-control studies of the PPV23 vaccine in older adults, with the odds of invasive pneumococcal disease.

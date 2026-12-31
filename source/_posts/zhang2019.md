@@ -18,10 +18,22 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Under Components, open "Basic conclusion".'
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Go back to the main project, open "Subgroup analysis", and download `subgroup.xlsx`.'
+  files:
+  - name: 'midkine.csv'
+    about: 'Accuracy counts for the midkine test'
+  - name: 'afp.csv'
+    about: 'Accuracy counts for the AFP test'
+  - name: 'pool.csv'
+    about: 'Data for the pooled analysis'
+  - name: 'subgroup.xlsx'
+    about: 'Data for the subgroup analyses'
 ---
 
 **SUMMARY:** Diagnostic studies measuring how accurately blood levels of the protein midkine identify hepatocellular carcinoma.
-
-**NOTE:** The data files are in the project's components, not at its top level.
 
 **DATA:** Data on OSF.

@@ -13,10 +13,14 @@ count_type: effect sizes
 tags:
 - 'Ecology'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Data_PlantInteractionNetworks.csv`.'
 ---
 
 **SUMMARY:** Published experiments that grew plant species in pairs and alone, recast as networks of competitive and facilitative interactions for each community.
 
-**NOTE:** The count is the number of plant interaction networks; the number of source studies is not stated in the abstract or data description.
+**NOTE:** The count is the number of plant interaction networks, not source studies.
 
 **DATA:** Data on Dryad (CC0).

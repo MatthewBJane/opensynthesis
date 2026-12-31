@@ -20,6 +20,16 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Sport'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaviz")
+    data("exrehab", package = "metaviz")
+    View(exrehab)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(exrehab, "exrehab.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing exercise-based cardiac rehabilitation with usual care in coronary heart disease, recording hospital admissions.

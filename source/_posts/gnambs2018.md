@@ -16,6 +16,16 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Testing'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Gnambs18", package = "metaSEM")
+    str(Gnambs18)
+  after:
+  - '`Gnambs18` is a list with several parts. Type `Gnambs18$` and pick one to open it.'
 ---
 
 **SUMMARY:** Samples completing the ten-item Rosenberg Self-Esteem Scale across countries, with correlations among the items.

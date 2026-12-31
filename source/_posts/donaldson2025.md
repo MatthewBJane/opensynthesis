@@ -1,6 +1,6 @@
 ---
 title: 'Donaldson et al. (2025)'
-subtitle: 'Association between exposure to digital alcohol marketing and alcohol use: a systematic review and meta-analysis'
+subtitle: 'Association between exposure to digital alcohol marketing and alcohol use: A systematic review and meta-analysis'
 date: 2025/01/01
 authors:
 - 'Donaldson, S I'
@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Behavior'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `Alc_Meta_DATA.xlsx`.'
 ---
 
 **SUMMARY:** Studies relating self-reported exposure to digital alcohol marketing to past 30-day drinking, binge drinking and susceptibility to alcohol use.

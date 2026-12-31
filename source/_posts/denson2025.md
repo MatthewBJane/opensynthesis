@@ -17,6 +17,10 @@ tags:
 - 'Psychology'
 - 'Behavior'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `all between v2.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Sham-controlled experiments of anodal transcranial direct current stimulation of the prefrontal cortex, measuring anger and aggression.

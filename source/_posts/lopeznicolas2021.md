@@ -17,6 +17,9 @@ tags:
 - 'Psychology'
 - 'Reliability Generalization'
 - 'Psychiatry'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies reporting the internal consistency of total and subscale scores on a questionnaire about obsessive-compulsive symptom dimensions.

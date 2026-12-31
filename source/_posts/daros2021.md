@@ -20,10 +20,21 @@ tags:
 - 'Depression'
 - 'Emotional Cognition'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `meta_data_RCTs_R_import_and_coding.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'meta_data_RCTs_R_import_and_coding.xlsx'
+    about: 'Randomized trial data with coding'
+  - name: 'meta_data_RCTs_CMA3_export.xlsx'
+    about: 'Randomized trial data exported from CMA'
+  - name: 'meta_data_nonRCTs_R_import.xlsx'
+    about: 'Non-randomized study data for R'
+  - name: 'meta_data_nonRCTs_raw_extractions.xlsx'
+    about: 'Raw extractions from non-randomized studies'
 ---
 
 **SUMMARY:** Randomized trials of psychological treatment for depression or anxiety in people aged 14 to 24, measuring emotion regulation and symptoms.
-
-**NOTE:** Separate files cover 55 non-randomized studies used in a secondary analysis.
 
 **DATA:** Data on OSF (CC BY 4.0).

@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Mental Health'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of people in West African countries measuring the share who use alcohol, cannabis, tramadol, codeine, and other substances.

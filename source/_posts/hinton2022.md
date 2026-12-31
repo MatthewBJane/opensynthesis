@@ -18,6 +18,15 @@ tags:
 - 'Psychology'
 - 'Prejudice'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Data extraction table (LGBTIQ Identity Centrality).xlsx`.'
+  files:
+  - name: 'Data extraction table (LGBTIQ Identity Centrality).xlsx'
+    about: 'Data extracted from each study'
+  - name: 'Correlations aggregated before CMA inclusion.xlsx'
+    about: 'Correlations combined before the analysis'
 ---
 
 **SUMMARY:** Studies relating how central an LGBTQ identity is to the self with identity affirmation, discrimination experiences and health.

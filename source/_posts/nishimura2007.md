@@ -25,6 +25,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Rheumatology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("CopulaREMADA")
+    data("arthritis", package = "CopulaREMADA")
+    View(arthritis)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(arthritis, "arthritis.csv")`.'
 ---
 
 **SUMMARY:** Studies testing both rheumatoid factor and anti-CCP2 antibody for diagnosing rheumatoid arthritis.

@@ -24,6 +24,16 @@ count: 29
 count_type: studies
 tags:
 - 'Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.whiting", package = "altmeta")
+    View(dat.whiting)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.whiting, "dat.whiting.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of cannabinoids versus placebo, measuring adverse events.

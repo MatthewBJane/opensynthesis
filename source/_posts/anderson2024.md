@@ -1,6 +1,6 @@
 ---
 title: 'Anderson et al. (2024)'
-subtitle: 'Dung beetles increase plant growth: a meta-analysis'
+subtitle: 'Dung beetles increase plant growth: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Anderson, D J'
@@ -18,6 +18,10 @@ tags:
 - 'Ecology'
 - 'Agriculture'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `meta_analysis_data.csv`.'
 ---
 
 **SUMMARY:** Experiments comparing plant growth where dung was colonized by dung beetles with plant growth where dung was left without beetles.

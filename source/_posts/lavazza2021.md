@@ -1,6 +1,6 @@
 ---
 title: 'Lavazza et al. (2021)'
-subtitle: 'Sham treatment effects in manual therapy trials on back pain patients: a systematic review and pairwise meta-analysis'
+subtitle: 'Sham treatment effects in manual therapy trials on back pain patients: A systematic review and pairwise meta-analysis'
 date: 2021/01/01
 authors:
 - 'Lavazza, C'
@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Sham_VS_MT_control_dataset.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials in adults with back pain comparing hand-contact sham treatment with manual therapy or no treatment on pain, adverse effects, and dropout.

@@ -20,6 +20,10 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Climate Change'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Anderegg_Dryad_MortalityDatabase_v1_3-2016.xlsx`.'
 ---
 
 **SUMMARY:** Field studies recorded how often trees of different species died during droughts, which was compared with the species' water transport traits.

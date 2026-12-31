@@ -1,6 +1,6 @@
 ---
 title: 'Nguyen et al. (2025)'
-subtitle: 'Associations of water quality with cholera in case-control studies: a systematic review and meta-analysis'
+subtitle: 'Associations of water quality with cholera in case-control studies: A systematic review and meta-analysis'
 date: 2025/01/01
 authors:
 - 'Nguyen, T T'
@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Environmental Health'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Case-control studies in low- and middle-income countries relating drinking water sources and water treatment to cholera.

@@ -16,6 +16,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `data extraction table.xlsx`.'
 ---
 
 **SUMMARY:** Observational studies of adults with chronic tear sac infection, recording the share of cultured isolates by bacterial taxon and their antibiotic susceptibility.

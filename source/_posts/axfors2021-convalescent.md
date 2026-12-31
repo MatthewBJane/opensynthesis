@@ -1,6 +1,6 @@
 ---
 title: 'Axfors et al. (2021)'
-subtitle: 'Association between convalescent plasma treatment and mortality in COVID-19: a collaborative systematic review and meta-analysis of randomized clinical trials'
+subtitle: 'Association between convalescent plasma treatment and mortality in COVID-19: A collaborative systematic review and meta-analysis of randomized clinical trials'
 permalink: axfors2021-convalescent/
 date: 2021/01/01
 authors:
@@ -222,6 +222,10 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Under Files, click `Data-Collaborative MA convalescent plasma.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of convalescent plasma versus placebo or no treatment in COVID-19 patients, measuring deaths from any cause.

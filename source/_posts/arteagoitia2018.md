@@ -16,6 +16,10 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Randomized trials comparing chlorhexidine with no chlorhexidine before tooth extraction, measuring bacteremia within ten minutes after extraction.

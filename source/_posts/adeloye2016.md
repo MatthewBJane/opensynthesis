@@ -22,10 +22,12 @@ tags:
 - 'Oncology'
 - 'Epidemiology'
 - 'Urology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Studies from 16 African countries reporting the incidence of prostate cancer per 100,000 population.
-
-**NOTE:** The data are a table in a Word document.
 
 **DATA:** Data in the journal's supporting files (CC BY).

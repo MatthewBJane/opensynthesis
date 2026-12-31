@@ -19,6 +19,10 @@ tags:
 - 'Schizophrenia'
 - 'Network Meta-Analysis'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Under Files, open the `data and r script` folder and click `data.lu.20200913.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of fixed lurasidone doses, other antipsychotics or placebo in adults with acute schizophrenia, measuring symptoms, dropout and adverse effects.

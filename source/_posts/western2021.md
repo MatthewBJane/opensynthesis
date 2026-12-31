@@ -1,6 +1,6 @@
 ---
 title: 'Western et al. (2021)'
-subtitle: 'The effectiveness of digital interventions for increasing physical activity in individuals of low socioeconomic status: a systematic review and meta-analysis'
+subtitle: 'The effectiveness of digital interventions for increasing physical activity in individuals of low socioeconomic status: A systematic review and meta-analysis'
 date: 2021/01/01
 authors:
 - 'Western, M J'
@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Intervention'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `PA sys rev data.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials of digital interventions to increase physical activity, with results for participants of low and high socioeconomic status.

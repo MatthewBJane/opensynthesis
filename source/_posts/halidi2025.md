@@ -19,6 +19,10 @@ tags:
 - 'Infectious Disease'
 - 'Children'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies in Turkey reporting the share of school-age children infected with intestinal parasites, by parasite species and region.

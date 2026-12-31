@@ -1,6 +1,6 @@
 ---
 title: 'van ''t Erve et al. (2017)'
-subtitle: 'Classifying oxidative stress by F2-isoprostane levels across human diseases: a meta-analysis'
+subtitle: 'Classifying oxidative stress by F2-isoprostane levels across human diseases: A meta-analysis'
 date: 2017/01/01
 authors:
 - 'van ''t Erve, T J'
@@ -16,6 +16,15 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Environmental Health'
+download:
+  steps:
+  - 'Click Download All.'
+  - 'Unzip it and open the `.csv` files.'
+  files:
+  - name: '170329 Free IsoP Lit.csv'
+    about: 'Study data on free isoprostane levels'
+  - name: '170329 Total IsoP Lit.csv'
+    about: 'Study data on total isoprostane levels'
 ---
 
 **SUMMARY:** Human studies comparing levels of the oxidative stress marker 8-iso-prostaglandin F2α between people with a disease or exposure and controls.

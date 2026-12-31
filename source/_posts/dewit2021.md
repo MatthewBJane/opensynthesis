@@ -1,6 +1,6 @@
 ---
 title: 'de Wit et al. (2021)'
-subtitle: 'Hormonal contraceptive use and depressive symptoms: systematic review and network meta-analysis of randomised trials'
+subtitle: 'Hormonal contraceptive use and depressive symptoms: Systematic review and network meta-analysis of randomised trials'
 date: 2021/01/01
 authors:
 - 'de Wit, A E'
@@ -21,10 +21,13 @@ tags:
 - 'Depression'
 - 'Obstetrics'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Components, open "Data".'
+  - 'Under Files, click `Data_rev1_march9''21.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials comparing hormonal contraceptives with each other or placebo, measuring change in depressive symptoms.
-
-**NOTE:** The data file is in the 'Data' component (osf.io/h7qpw).
 
 **DATA:** Data on OSF.

@@ -1,6 +1,6 @@
 ---
 title: 'Flood et al. (2020)'
-subtitle: 'Health system interventions for adults with type 2 diabetes in low- and middle-income countries: a systematic review and meta-analysis'
+subtitle: 'Health system interventions for adults with type 2 diabetes in low- and middle-income countries: A systematic review and meta-analysis'
 date: 2020/01/01
 authors:
 - 'Flood, D'
@@ -22,6 +22,9 @@ tags:
 - 'Medicine'
 - 'Diabetes'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click the download icon next to `2020_10_26 - Extraction.xlsx` and choose a format.'
 ---
 
 **SUMMARY:** Randomized trials of health system interventions for adults with type 2 diabetes in low- and middle-income countries, measuring hemoglobin A1c.

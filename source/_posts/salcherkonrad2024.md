@@ -1,6 +1,6 @@
 ---
 title: 'Salcher-Konrad et al. (2024)'
-subtitle: 'Treatment effects in randomized and nonrandomized studies of pharmacological interventions: a meta-analysis'
+subtitle: 'Treatment effects in randomized and nonrandomized studies of pharmacological interventions: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Salcher-Konrad, M'
@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `IMPACT-HTA NRS vs RCT database_for_upload.xlsx`.'
+  - 'Open the `Study level data` sheet.'
 ---
 
 **SUMMARY:** Randomized and nonrandomized studies of drug treatments drawn from published meta-analyses, with effects on the same clinical questions compared.

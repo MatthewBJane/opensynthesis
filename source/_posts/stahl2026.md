@@ -1,6 +1,6 @@
 ---
 title: 'Ståhl et al. (2026)'
-subtitle: 'Outcomes of resin infiltration for white spot lesions at different time points: a systematic review and meta-analysis'
+subtitle: 'Outcomes of resin infiltration for white spot lesions at different time points: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Ståhl, L'
@@ -16,6 +16,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Dentistry'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `resinf qdata 2025 11 01.xlsx`.'
 ---
 
 **SUMMARY:** Clinical studies of resin infiltration for white spot lesions on front teeth, measuring changes in color, fluorescence, lesion area, and patient satisfaction over time.

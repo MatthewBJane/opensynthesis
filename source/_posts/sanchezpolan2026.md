@@ -1,6 +1,6 @@
 ---
 title: 'Sánchez-Polán et al. (2026)'
-subtitle: 'Physical activity during pregnancy and gestational weight gain depending on pre-pregnancy body mass index: systematic review and meta-analysis'
+subtitle: 'Physical activity during pregnancy and gestational weight gain depending on pre-pregnancy body mass index: Systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Sánchez-Polán, M'
@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, open the `Tabulated data and statistical code analysis` folder and click `Tabulated data.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of physical activity programs during pregnancy, measuring gestational weight gain overall and by body mass index before pregnancy.

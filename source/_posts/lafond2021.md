@@ -60,6 +60,10 @@ tags:
 - 'Infectious Disease'
 - 'Pulmonology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Published studies and surveillance datasets reporting the share of adult acute respiratory hospitalizations that tested positive for influenza.

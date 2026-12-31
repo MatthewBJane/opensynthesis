@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of women of reproductive age in Ethiopia measuring the share with short birth spacing and associated factors.

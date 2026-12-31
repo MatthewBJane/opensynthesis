@@ -28,6 +28,10 @@ tags:
 - Plants
 - Invasive Species
 - Experimental
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Sheppard_etal_Golivets_data_metaanalysis.xlsx`.'
 ---
 
 **SUMMARY:** Experiments on how native communities limit invading plants through competition, natural enemies and diversity.

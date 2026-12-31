@@ -19,6 +19,17 @@ tags:
 - 'Psychology'
 - 'Behavior'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click `CodingData.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'CodingData.csv'
+    about: 'Coded data used in the analyses'
+  - name: 'Codebook.xlsx'
+    about: 'Explains the columns in the data'
+  - name: 'Meta_Countries.csv'
+    about: 'Extra information about the study countries'
 ---
 
 **SUMMARY:** Experiments that manipulated social commitment to people, groups, or honesty norms and measured dishonest behavior.

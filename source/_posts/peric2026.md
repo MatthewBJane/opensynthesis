@@ -19,6 +19,9 @@ count_type: studies
 tags:
 - 'Sport'
 - 'Performance Adaptation'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `master_data.csv`.'
 ---
 
 **SUMMARY:** Endurance training studies measuring change in aerobic and anaerobic thresholds from before to after training at different intensities.

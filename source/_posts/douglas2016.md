@@ -15,6 +15,10 @@ tags:
 - 'Agriculture'
 - 'Ecology'
 - 'Environment'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized field studies comparing abundance of predatory and parasitic arthropods in plots with neonicotinoid-treated seed and in control plots.

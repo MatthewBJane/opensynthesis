@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Single-arm studies of nivolumab or pembrolizumab in relapsed central nervous system or testicular lymphoma, measuring response rates and progression-free survival.

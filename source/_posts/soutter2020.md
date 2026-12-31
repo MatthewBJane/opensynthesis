@@ -16,6 +16,17 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Environment'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Meta-Analysis.xls`.'
+  files:
+  - name: '`Meta-Analysis.xls`'
+    about: 'Main spreadsheet for the meta-analysis'
+  - name: '`.xls` files named by trait'
+    about: 'One file per trait and outcome'
+  - name: '`Information on datafiles.docx`'
+    about: 'Explains what the data files hold'
 ---
 
 **SUMMARY:** Studies relating Big Five and HEXACO personality traits to proenvironmental attitudes and behaviors.

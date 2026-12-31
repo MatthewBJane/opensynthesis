@@ -1,6 +1,6 @@
 ---
 title: 'Cortes et al. (2023)'
-subtitle: 'Effect of aerobic and resistance exercise training on endothelial function in individuals with overweight and obesity: a systematic review with meta-analysis of randomized clinical trials'
+subtitle: 'Effect of aerobic and resistance exercise training on endothelial function in individuals with overweight and obesity: A systematic review with meta-analysis of randomized clinical trials'
 date: 2023/01/01
 authors:
 - 'Cortes, M B'
@@ -20,6 +20,15 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Cardiology'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `SobObe.xlsx`.'
+  files:
+  - name: 'SobObe.xlsx'
+    about: 'Study data for flow-mediated dilation'
+  - name: 'SobObe_without_outline.xlsx'
+    about: 'Same data with one outlier study removed'
 ---
 
 **SUMMARY:** Randomized trials of aerobic or resistance training against no exercise in adults with overweight or obesity, measuring flow-mediated dilation.

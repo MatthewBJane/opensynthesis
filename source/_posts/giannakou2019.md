@@ -21,10 +21,15 @@ tags:
 - 'Obstetrics'
 - 'Diabetes'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Under Components, open "Dataset".'
+  - 'Under Files, click `GD 8.01.19.dta` and then Download.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Observational study estimates taken from published meta-analyses of risk factors for gestational diabetes.
 
-**NOTE:** Umbrella review; a few meta-analyses use risk ratios. The data file is in Stata format.
+**NOTE:** Umbrella review; a few meta-analyses use risk ratios.
 
 **DATA:** Data on OSF.

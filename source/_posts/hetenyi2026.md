@@ -1,6 +1,6 @@
 ---
 title: 'Hetényi et al. (2026)'
-subtitle: 'Wavelength-specific UV-C inactivation of viruses in liquids: dose–response, mechanistic insights, and structural integrity, a systematic review and meta-analysis'
+subtitle: 'Wavelength-specific UV-C inactivation of viruses in liquids: Dose–response, mechanistic insights, and structural integrity, a systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Hetényi, R'
@@ -21,6 +21,15 @@ tags:
 - 'Biology'
 - 'Infectious Disease'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Click Download on `04_Meta-Analysis_Data_Extraction.xlsx`.'
+  - 'Open the `Data_final_cleared` sheet.'
+  files:
+  - name: '04_Meta-Analysis_Data_Extraction.xlsx'
+    about: 'Data used in the meta-analysis'
+  - name: '03_Systematic_Review_Data_Extraction_Reviewer_Notes.xlsx'
+    about: 'Review data extraction with reviewer notes'
 ---
 
 **SUMMARY:** Laboratory studies of ultraviolet-C light applied to SARS-CoV-2 in liquids, measuring the log10 reduction in virus titer by dose and wavelength.

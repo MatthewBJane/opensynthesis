@@ -1,6 +1,6 @@
 ---
 title: 'Cortese et al. (2018)'
-subtitle: 'Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis'
+subtitle: 'Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: A systematic review and network meta-analysis'
 date: 2018/01/01
 authors:
 - 'Cortese, S'
@@ -32,6 +32,10 @@ tags:
 - 'Psychiatry'
 - 'Medicine'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Cortese el al_Lancet Psyc 2018_OPEN DATA.xlsx`.'
 ---
 
 **SUMMARY:** Double-blind randomized trials of oral ADHD medications in children, adolescents and adults, measuring core symptoms and dropout because of side effects.

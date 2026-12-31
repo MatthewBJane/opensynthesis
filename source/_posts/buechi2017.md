@@ -1,6 +1,6 @@
 ---
 title: 'Buechi et al. (2017)'
-subtitle: 'Evidence assessing the diagnostic performance of medical smartphone apps: a systematic review and exploratory meta-analysis'
+subtitle: 'Evidence assessing the diagnostic performance of medical smartphone apps: A systematic review and exploratory meta-analysis'
 date: 2017/01/01
 authors:
 - 'Buechi, R'
@@ -20,6 +20,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Appendix_studies_description.xls`.'
 ---
 
 **SUMMARY:** Studies that tested how accurately health apps using built-in smartphone sensors diagnose disease, most of them melanoma screening apps.

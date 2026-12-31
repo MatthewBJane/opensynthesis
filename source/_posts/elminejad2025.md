@@ -1,6 +1,7 @@
 ---
-title: 'Elminejad, Havranek, and Irsova (2025)'
-subtitle: 'Relative Risk Aversion: A Meta-Analysis'
+title: 'Elminejad et al. (2025)'
+subtitle: 'Relative risk aversion: A meta-analysis'
+permalink: elminejad-havranek-and-irsova-2025/
 date: 2025/01/01
 authors:
 - 'Elminejad, A'
@@ -17,6 +18,10 @@ tags:
 - Finance
 - Decision Making
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `risk.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("risk.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how averse people are to financial risk, collected from 92 studies in economics and finance.

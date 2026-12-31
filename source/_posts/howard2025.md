@@ -16,6 +16,15 @@ tags:
 - 'Psychology'
 - 'Education'
 - 'Motivation'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the `Data` folder.'
+  files:
+  - name: '40 `.xlsx` files in `Data`'
+    about: 'One file per behavior and covariate group'
+  - name: 'Name starts `AS_`, `AT_`, `CS_` or `RS_`'
+    about: 'Prefix shows the type of behavior'
 ---
 
 **SUMMARY:** Studies of students relating need-supportive and need-thwarting behaviors to motivation, engagement, performance and well-being.

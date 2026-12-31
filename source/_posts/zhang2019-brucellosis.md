@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Observational studies from 22 countries measuring the share of people who are aware of brucellosis and know its transmission and symptoms.

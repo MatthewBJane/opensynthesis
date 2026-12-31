@@ -16,10 +16,20 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("CopulaREMADA")
+    data("Pap", package = "CopulaREMADA")
+    View(Pap)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Pap, "Pap.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing Pap test results with histology to assess diagnostic accuracy.
 
-**NOTE:** No study names are listed among the columns.
+**NOTE:** The dataset has no study names.
 
 **DATA:** `Pap` in the R package [CopulaREMADA](https://rdrr.io/cran/CopulaREMADA/man/Pap.html) (GPL).

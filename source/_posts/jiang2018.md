@@ -25,10 +25,12 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Surgery'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip it and open the data files in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Cohort studies and single-arm trials of hybrid ablation for atrial fibrillation, measuring the share of patients free of arrhythmia and the share with complications.
-
-**NOTE:** The data are Stata files in a ZIP archive.
 
 **DATA:** Data in the journal's supporting files (CC BY).

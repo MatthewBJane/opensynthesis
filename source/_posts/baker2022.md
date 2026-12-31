@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Sport'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Exercise intervention studies in people with inflammatory bowel disease measuring inflammatory blood markers before and after exercise.

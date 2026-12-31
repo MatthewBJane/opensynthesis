@@ -18,6 +18,16 @@ tags:
 - Infectious Disease
 - Vaccines
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.graves2010", package = "metadat")
+    View(dat.graves2010)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.graves2010, "dat.graves2010.csv")`.'
 ---
 
 **SUMMARY:** Cholera cases up to seven months after injected vaccines, compared with placebo or control. Some trials contribute more than one comparison.

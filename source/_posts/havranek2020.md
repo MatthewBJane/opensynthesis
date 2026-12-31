@@ -1,6 +1,6 @@
 ---
 title: 'Havranek and Sokolova (2020)'
-subtitle: 'Do Consumers Really Follow a Rule of Thumb? Three Thousand Estimates from 144 Studies Say ''Probably Not'''
+subtitle: 'Do consumers really follow a rule of thumb? Three thousand estimates from 144 studies say ''probably not'''
 date: 2020/01/01
 authors:
 - 'Havranek, T'
@@ -15,6 +15,11 @@ tags:
 - Economics
 - Consumer Spending
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data and Code" to download `data_code.zip`.'
+  - 'Unzip it to get `excess.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("excess.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how strongly spending follows predictable changes in income, collected from 144 studies.

@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `all_effect_sizes.csv`.'
 ---
 
 **SUMMARY:** Field experiments that compared abundance, biomass, diversity, or composition in disturbed and control communities over time after a pulse disturbance.

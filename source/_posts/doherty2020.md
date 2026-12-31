@@ -1,6 +1,6 @@
 ---
 title: 'Doherty et al. (2020)'
-subtitle: 'Reptile responses to anthropogenic habitat modification: a global meta-analysis'
+subtitle: 'Reptile responses to anthropogenic habitat modification: A global meta-analysis'
 date: 2020/01/01
 authors:
 - 'Doherty, T S'
@@ -23,6 +23,10 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `reptile_data.csv`.'
 ---
 
 **SUMMARY:** Studies comparing the abundance of lizards and snakes between modified and unmodified habitats.

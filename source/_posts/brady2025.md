@@ -17,10 +17,12 @@ tags:
 - 'Psychology'
 - 'Communication'
 - 'Emotional Cognition'
+download:
+  steps:
+  - 'Under Files, open the `Meta-analysis` folder and click `meta_moralcontagion.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Analyses of social media posts relating the number of moral-emotional words to how often posts are shared.
-
-**NOTE:** The study-level data are in the Meta-analysis folder; the other files are from the replication.
 
 **DATA:** Data on OSF.

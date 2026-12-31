@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Rheumatology'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Results final.xls`.'
 ---
 
 **SUMMARY:** Prospective cohort studies relating knee joint loading during walking to later structural progression of knee osteoarthritis on X-ray or MRI.

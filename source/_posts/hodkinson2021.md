@@ -21,6 +21,9 @@ tags:
 - 'Cardiology'
 - 'Diabetes'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, download `Outcome_data_extractions.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials of pedometers, accelerometers and fitness trackers in adults with diabetes, obesity or cardiovascular disease, measuring physical activity.

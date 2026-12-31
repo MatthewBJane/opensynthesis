@@ -16,6 +16,10 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Evolution'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `ELEscholer2020_data.csv`.'
 ---
 
 **SUMMARY:** Studies estimating the apparent survival rate of adult birds, with study location and species traits.

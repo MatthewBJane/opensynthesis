@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Vaccines'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Phase III and follow-up trials of approved COVID-19 vaccines measuring efficacy against infection, symptomatic disease, severe disease and death, including by virus variant.

@@ -1,6 +1,6 @@
 ---
 title: 'Keeney et al. (2026)'
-subtitle: 'Prevalence of physical abuse by caregivers toward infants aged 0–24 months: a systematic review and meta-analysis'
+subtitle: 'Prevalence of physical abuse by caregivers toward infants aged 0–24 months: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Keeney, C L'
@@ -23,6 +23,10 @@ tags:
 - 'Infants'
 - 'Child-Parent Relationships'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Anonymous surveys of primary caregivers reporting whether they had physically abused an infant up to 24 months old, covering 16 types of abuse.

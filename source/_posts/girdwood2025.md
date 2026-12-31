@@ -23,6 +23,10 @@ tags:
 - 'Sport'
 - 'Surgery'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies of people after anterior cruciate ligament reconstruction, comparing hop test performance of the operated leg with the other leg or with uninjured controls over time.

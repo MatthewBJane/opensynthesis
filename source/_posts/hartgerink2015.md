@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Experimental'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Experiments using the Cyberball ball-tossing game to exclude or include participants, measuring need satisfaction and other interpersonal and intrapersonal responses.

@@ -20,6 +20,10 @@ tags:
 - 'Attachment Styles'
 - 'Child-Parent Relationships'
 - 'Children'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies comparing caregiver sensitivity between preschoolers with secure and insecure, or organized and disorganized, attachment to their caregivers.

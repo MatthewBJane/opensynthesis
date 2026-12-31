@@ -17,6 +17,17 @@ tags:
 - 'Psychology'
 - 'Well-Being'
 - 'Prosocial Behavior'
+download:
+  steps:
+  - 'Under Files, click `OSF dataset final.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: '`OSF dataset final.xlsx`'
+    about: 'Main dataset, labeled as final version'
+  - name: '`Sacrifice Dec 2019.xlsx` in "Final Analysis and Datasets"'
+    about: 'Larger dataset stored with analysis scripts'
+  - name: '`Correlations Actual and willing.xlsx` in that component'
+    about: 'Correlations on actual and willing sacrifice'
 ---
 
 **SUMMARY:** Data sets relating sacrifice for a romantic partner to both partners' personal and relationship well-being.

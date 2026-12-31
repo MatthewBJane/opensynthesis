@@ -1,6 +1,6 @@
 ---
 title: 'Seekircher et al. (2023)'
-subtitle: 'The effects of clinical meditation programs on stress and well-being: an updated rapid review and meta-analysis of randomized controlled trials (RCTs) with active comparison groups'
+subtitle: 'The effects of clinical meditation programs on stress and well-being: An updated rapid review and meta-analysis of randomized controlled trials (RCTs) with active comparison groups'
 date: 2023/01/01
 authors:
 - 'Seekircher, J'
@@ -17,6 +17,9 @@ tags:
 - 'Mindfulness'
 - 'Alternative Medicine'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, click the data file to download it.'
 ---
 
 **SUMMARY:** Randomized trials comparing meditation programs with active comparison groups in people with chronic clinical conditions, measuring perceived stress and well-being.

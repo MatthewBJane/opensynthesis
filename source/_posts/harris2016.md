@@ -1,6 +1,6 @@
 ---
 title: 'Harris et al. (2016)'
-subtitle: 'Obesity and the receipt of influenza and pneumococcal vaccination: a systematic review and meta-analysis'
+subtitle: 'Obesity and the receipt of influenza and pneumococcal vaccination: A systematic review and meta-analysis'
 date: 2016/01/01
 authors:
 - 'Harris, J A'
@@ -18,10 +18,12 @@ tags:
 - 'Medicine'
 - 'Vaccines'
 - 'Observational'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `20150507immunizationSR.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Cross-sectional and cohort studies of adults comparing receipt of influenza and pneumococcal vaccines between people with obesity and people of normal weight.
-
-**NOTE:** The data are in a Stata (.dta) file.
 
 **DATA:** Data on Zenodo (CC0).

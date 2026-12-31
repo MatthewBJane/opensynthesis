@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Children'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from African countries reporting how many children had their uvula removed by traditional healers, and factors associated with it.

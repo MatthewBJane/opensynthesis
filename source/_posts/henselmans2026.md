@@ -1,6 +1,6 @@
 ---
 title: 'Henselmans et al. (2026)'
-subtitle: 'The effect of carbohydrate intake on muscle hypertrophy: a systematic review and meta-analysis'
+subtitle: 'The effect of carbohydrate intake on muscle hypertrophy: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Henselmans, M'
@@ -16,6 +16,10 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `Carbohydrate intake meta data ''24-25.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials comparing higher and lower carbohydrate intake during resistance training in healthy adults, measuring muscle size.

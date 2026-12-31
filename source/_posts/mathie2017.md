@@ -1,6 +1,6 @@
 ---
 title: 'Mathie et al. (2017)'
-subtitle: 'Randomised, double-blind, placebo-controlled trials of non-individualised homeopathic treatment: systematic review and meta-analysis'
+subtitle: 'Randomised, double-blind, placebo-controlled trials of non-individualised homeopathic treatment: Systematic review and meta-analysis'
 date: 2017/01/01
 authors:
 - 'Mathie, R T'
@@ -20,6 +20,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaviz")
+    data("homeopath", package = "metaviz")
+    View(homeopath)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(homeopath, "homeopath.csv")`.'
 ---
 
 **SUMMARY:** Randomized placebo-controlled trials of standardized homeopathic medicines across many clinical conditions, recording each trial's main outcome.

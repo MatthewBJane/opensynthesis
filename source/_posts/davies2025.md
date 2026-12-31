@@ -1,6 +1,6 @@
 ---
 title: 'Davies et al. (2025)'
-subtitle: 'Recipient-focused interventions to increase vaccine uptake in high and upper-middle income countries: a systematic review and network meta-analysis'
+subtitle: 'Recipient-focused interventions to increase vaccine uptake in high and upper-middle income countries: A systematic review and network meta-analysis'
 date: 2025/01/01
 authors:
 - 'Davies, S R'
@@ -29,6 +29,10 @@ tags:
 - 'Vaccines'
 - 'Intervention'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Randomized trials of reminders, education, easier access, affordability and combined programs aimed at vaccine recipients or caregivers, measuring the number vaccinated.

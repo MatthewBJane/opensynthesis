@@ -24,10 +24,14 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Cardiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Randomized trials of evolocumab, alirocumab and inclisiran, measuring percent change in LDL cholesterol, major cardiac events and death.
 
-**NOTE:** The data are in a Word document. Cardiac events were pooled as risk ratios and odds ratios.
+**NOTE:** Cardiac events were pooled as risk ratios and odds ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -1,6 +1,6 @@
 ---
 title: 'Mehta et al. (2022)'
-subtitle: 'Outcomes of over 40,000 eyes treated for diabetic macula edema in routine clinical practice: a systematic review and meta-analysis'
+subtitle: 'Outcomes of over 40,000 eyes treated for diabetic macula edema in routine clinical practice: A systematic review and meta-analysis'
 date: 2022/01/01
 authors:
 - 'Mehta, H'
@@ -20,6 +20,16 @@ tags:
 - 'Medicine'
 - 'Diabetes'
 - 'Observational'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("macula_rwe", package = "jarbes")
+    View(macula_rwe)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(macula_rwe, "macula_rwe.csv")`.'
 ---
 
 **SUMMARY:** Observational studies of routine treatment for diabetic macular edema, measuring mean change in visual acuity 12 months after starting treatment.

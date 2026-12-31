@@ -21,6 +21,10 @@ tags:
 - 'Medicine'
 - 'Mental Health'
 - 'Job Demands'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Cross-sectional studies of medical residents across specialties, measuring the share with burnout, high emotional exhaustion, high depersonalization, and low personal accomplishment.

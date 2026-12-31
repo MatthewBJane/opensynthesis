@@ -23,10 +23,19 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Invasive Species'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'Plant_Abundance.csv'
+    about: 'Herbivore effects on plant abundance'
+  - name: 'Plant_Diversity.csv'
+    about: 'Herbivore effects on plant diversity'
+  - name: 'Plant_Metadata.csv'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Studies comparing plant abundance and diversity between areas with low and high densities of large mammalian herbivores.
-
-**NOTE:** Plant abundance and plant diversity are in separate files.
 
 **DATA:** Data on Dryad (CC0).

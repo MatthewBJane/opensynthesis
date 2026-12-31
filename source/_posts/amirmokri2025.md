@@ -17,6 +17,9 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Studies for Association of PCa Metastasis & Cardiometabolic Diseases.xlsx`.'
 ---
 
 **SUMMARY:** Cohort studies of diabetes, dyslipidemia, obesity and hypertension in men, measuring the risk of aggressive prostate cancer.

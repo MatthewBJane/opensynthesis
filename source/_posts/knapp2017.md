@@ -19,6 +19,16 @@ tags:
 - Schizophrenia
 - Executive Functions
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.knapp2017", package = "metadat")
+    View(dat.knapp2017)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.knapp2017, "dat.knapp2017.csv")`.'
 ---
 
 **SUMMARY:** Differences in planning performance between people with schizophrenia and healthy controls, using tower tasks.

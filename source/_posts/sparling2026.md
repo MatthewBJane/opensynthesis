@@ -18,10 +18,12 @@ tags:
 - 'Medicine'
 - 'Mental Health'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `cornejo-cesar/healthy-diets-meta-analysis-v1.0.zip`.'
+  - 'Unzip it and open `Dataset/Excel files/Raw data 1.xlsx` in the folder inside.'
 ---
 
 **SUMMARY:** Studies from low- and middle-income countries relating healthy versus unhealthy dietary patterns to screening measures of depression, anxiety and stress.
-
-**NOTE:** The data are Excel files inside a zip archive, in the Dataset folder.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

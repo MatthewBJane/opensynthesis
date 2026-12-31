@@ -15,10 +15,18 @@ count_type: studies
 tags:
 - 'Biology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Table'
+    about: 'Data used in the meta-analysis'
+  - name: 'S1 Data'
+    about: 'Mosquito infection and transmission rates'
 ---
 
 **SUMMARY:** Laboratory studies exposing Aedes albopictus mosquitoes to Zika virus, measuring infection and transmission rates 7 and 14 days later.
-
-**NOTE:** Infection and transmission rates are also in a separate Excel file (S1 Data, .s004).
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -19,10 +19,21 @@ tags:
 - 'Psychology'
 - 'Emotional Cognition'
 - 'Behavior'
+download:
+  steps:
+  - 'Under Files, click the file you need.'
+  - 'Click Download.'
+  files:
+  - name: 'Adaptive.xlsx'
+    about: 'Data on adaptive emotion regulation strategies'
+  - name: 'Maladaptive.xlsx'
+    about: 'Data on maladaptive emotion regulation strategies'
+  - name: 'Difficulty.xlsx'
+    about: 'Data on emotion regulation difficulties'
+  - name: 'DERS_subscales.xlsx'
+    about: 'Data for the DERS difficulty subscales'
 ---
 
 **SUMMARY:** Studies relating adaptive and maladaptive emotion regulation strategies and emotion regulation difficulties to aggression.
-
-**NOTE:** Adaptive strategies, maladaptive strategies and regulation difficulties are in separate Excel files.
 
 **DATA:** Data on OSF.

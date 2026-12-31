@@ -48,6 +48,16 @@ tags:
 - 'Psychology'
 - 'Depression'
 - 'Intervention'
+download:
+  steps:
+  - 'Scroll to the Download section and click the newest version.'
+  - 'On Zenodo, click Download next to the `.zip` file.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Study information and effect size data'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Randomized trials comparing psychotherapy with control conditions in adults with depression, measuring depression after treatment.

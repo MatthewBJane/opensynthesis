@@ -20,6 +20,16 @@ tags:
 - 'Education'
 - 'Children'
 - 'Psychology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("noble2019", package = "psymetadata")
+    View(noble2019)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(noble2019, "noble2019.csv")`.'
 ---
 
 **SUMMARY:** Studies of shared book reading interventions with children, measuring language skills.

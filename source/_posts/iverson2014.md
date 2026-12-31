@@ -20,6 +20,10 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Ecology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Iverson_et_al_datasubmitted.xlsx`.'
 ---
 
 **SUMMARY:** Field studies comparing monocultures and polycultures that recorded both primary crop yield and biological control of crop pests.

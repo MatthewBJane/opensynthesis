@@ -20,6 +20,16 @@ tags:
 - Surgery
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.gurusamy2011", package = "metadat")
+    View(dat.gurusamy2011)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.gurusamy2011, "dat.gurusamy2011.csv")`.'
 ---
 
 **SUMMARY:** Deaths within 60 days in trials of ways to reduce blood loss during liver transplantation.

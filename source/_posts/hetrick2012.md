@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Depression'
 - 'Children'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("rnmamod")
+    data("pma.hetrick2012", package = "rnmamod")
+    View(pma.hetrick2012)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(pma.hetrick2012, "pma.hetrick2012.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing paroxetine with placebo in children and adolescents with depressive disorders, with counts of remission or response.

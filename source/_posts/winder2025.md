@@ -17,6 +17,15 @@ tags:
 - 'Evolution'
 - 'Animal Behavior'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `all__clutch_surv_dat.csv`.'
+  files:
+  - name: 'all__clutch_surv_dat.csv'
+    about: 'Data on clutch size and survival'
+  - name: 'phy_all_dat'
+    about: 'Family tree of the bird species'
 ---
 
 **SUMMARY:** Brood manipulation experiments and observational studies of wild birds measuring how clutch or brood size relates to parental survival.

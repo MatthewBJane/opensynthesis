@@ -1,6 +1,6 @@
 ---
 title: 'Cheng et al. (2025)'
-subtitle: 'Determinants of SARS-CoV-2 outcomes in patients with cancer vs controls without cancer: a multivariable meta-analysis with genomic imputation'
+subtitle: 'Determinants of SARS-CoV-2 outcomes in patients with cancer vs controls without cancer: A multivariable meta-analysis with genomic imputation'
 date: 2025/01/01
 authors:
 - 'Cheng, M T K'
@@ -35,10 +35,17 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'COVID-19'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `output/Meta_analysis_verification_PyMARE/raw_data.csv`.'
+  files:
+  - name: 'output/Meta_analysis_verification_PyMARE/raw_data.csv'
+    about: 'Values and standard errors by cohort'
+  - name: 'code/SCERC2_MA_DATA.dta'
+    about: 'Stata data file for the meta-analysis'
 ---
 
 **SUMMARY:** Cohort and case-control studies comparing COVID-19 mortality and severity between patients with active cancer and controls without cancer.
-
-**NOTE:** A readable effect size table is output/Meta_analysis_verification_PyMARE/raw_data.csv.
 
 **DATA:** Data on GitHub.

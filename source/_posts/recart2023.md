@@ -18,6 +18,15 @@ tags:
 - 'Ecology'
 - 'Infectious Disease'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `cleaned_meta-analysis_data_for_Dryad_2_17_2023.csv`.'
+  files:
+  - name: 'cleaned_meta-analysis_data_for_Dryad_2_17_2023.csv'
+    about: 'All comparisons with effect sizes'
+  - name: 'metadata.csv'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies comparing infected and uninfected insect pollinators and herbivores on behavior, demography, physiology and morphology.

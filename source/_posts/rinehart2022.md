@@ -1,6 +1,6 @@
 ---
 title: 'Rinehart and Long (2022)'
-subtitle: 'Population responses of omnivorous arthropods to plant alternative resources suppress prey populations: a meta-analysis'
+subtitle: 'Population responses of omnivorous arthropods to plant alternative resources suppress prey populations: A meta-analysis'
 date: 2022/01/01
 authors:
 - 'Rinehart, S'
@@ -15,6 +15,19 @@ tags:
 - 'Ecology'
 - 'Agriculture'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click the file you need.'
+  files:
+  - name: 'Consumption_09_17_2021.csv'
+    about: 'Effect sizes for prey consumption experiments'
+  - name: 'Density_09_19_2021.csv'
+    about: 'Effect sizes for prey density experiments'
+  - name: 'Data_Summary_09_17_2021.csv'
+    about: 'Species and study counts per paper'
+  - name: 'ExtractionTimepointComparison_AppendixS2_09_19_2021.csv'
+    about: 'Compares final and time-averaged data extraction'
 ---
 
 **SUMMARY:** Experiments measuring prey consumption by omnivorous arthropods, or prey density, with and without plant foods such as pollen and flowers.

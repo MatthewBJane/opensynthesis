@@ -1,6 +1,6 @@
 ---
 title: 'Hossain et al. (2026)'
-subtitle: 'Regional prevalence and trends of mental health symptoms among university students in Gulf Cooperation Countries from 2010 to 2025 with forecasts to 2030: a systematic review and meta-analysis'
+subtitle: 'Regional prevalence and trends of mental health symptoms among university students in Gulf Cooperation Countries from 2010 to 2025 with forecasts to 2030: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Hossain, A'
@@ -22,6 +22,10 @@ tags:
 - 'Mental Health'
 - 'Epidemiology'
 - 'Education'
+download:
+  steps:
+  - 'Under Files, click `MentalHealthMetaData.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of university students in Gulf Cooperation Council countries from 2010 to 2025, measuring the prevalence of depression, anxiety and stress.

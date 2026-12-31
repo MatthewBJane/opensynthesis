@@ -15,6 +15,10 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Misinformation'
+download:
+  steps:
+  - 'Under Files, click `Consp_Beliefs_Data.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies correlating the Big Five personality traits with belief in conspiracy theories.

@@ -16,6 +16,10 @@ tags:
 - 'Psychology'
 - 'Prosocial Behavior'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, open the `Preprint` folder and click `Dataset_OSF.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized double-blind placebo-controlled studies giving healthy adults the opioid blocker naltrexone, measuring self-reported social connectedness.

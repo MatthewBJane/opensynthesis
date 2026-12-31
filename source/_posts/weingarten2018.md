@@ -15,6 +15,16 @@ tags:
 - 'Psychology'
 - 'Decision Making'
 - 'Memory'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("RoBMA")
+    data("Weingarten2018", package = "RoBMA")
+    View(Weingarten2018)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Weingarten2018, "Weingarten2018.csv")`.'
 ---
 
 **SUMMARY:** Experiments in which participants listed few or many examples and then made a judgment, with subjective ease measured as a mediator.

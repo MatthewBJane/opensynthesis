@@ -19,6 +19,16 @@ tags:
 - 'COVID-19'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("fnrpcr", package = "jarbes")
+    View(fnrpcr)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(fnrpcr, "fnrpcr.csv")`.'
 ---
 
 **SUMMARY:** Studies of people with SARS-CoV-2 infection giving the share of RT-PCR tests positive by day since symptom onset.

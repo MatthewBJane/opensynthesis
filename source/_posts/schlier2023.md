@@ -19,6 +19,19 @@ tags:
 - 'Medicine'
 - 'Schizophrenia'
 - 'Psychiatry'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `SF_ES.xlsx` or `QOL_ES.xlsx`.'
+  files:
+  - name: 'SF_ES.xlsx'
+    about: 'Effect sizes for social functioning'
+  - name: 'QOL_ES.xlsx'
+    about: 'Effect sizes for quality of life'
+  - name: 'madisc_updated_MP.xlsx'
+    about: 'Larger updated data sheet called madisc'
+  - name: 'ES_add_final_updated.xlsx'
+    about: 'Additional effect sizes, final updated version'
 ---
 
 **SUMMARY:** Studies comparing antipsychotic maintenance with discontinuation or dose reduction in schizophrenia-spectrum disorders, measuring social functioning and quality of life.

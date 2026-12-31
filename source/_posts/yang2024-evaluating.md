@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Data_Extraction_Form.csv`.'
 ---
 
 **SUMMARY:** Diagnostic studies testing how well nutritional screening tools identify malnutrition in patients with digestive system tumors.

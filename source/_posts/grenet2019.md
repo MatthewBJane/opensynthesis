@@ -30,6 +30,10 @@ tags:
 - 'Diabetes'
 - 'Cardiology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of glucose-lowering drugs in type 2 diabetes, measuring deaths, major cardiovascular events and severe hypoglycemia.

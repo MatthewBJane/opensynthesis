@@ -19,6 +19,10 @@ tags:
 - 'Agriculture'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Studies of sheep and goats in Ethiopia measuring the share infected with liver flukes (fasciolosis).

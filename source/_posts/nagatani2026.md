@@ -20,6 +20,20 @@ count_type: studies
 tags:
 - 'Sport'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, click Download As Zip and unzip it.'
+  files:
+  - name: 'SMD_SE_MV_OSF.xlsx'
+    about: 'Effect sizes for mean movement velocity'
+  - name: 'SMD_SE_PV_OSF.xlsx'
+    about: 'Effect sizes for peak movement velocity'
+  - name: 'Files starting with `SMD_SE_meta-regression`'
+    about: 'Data for intensity and exercise meta-regressions'
+  - name: 'Intensity_MV_OSF.xlsx'
+    about: 'Mean velocity data by training intensity'
+  - name: 'Exercise_MV_OSF.xlsx'
+    about: 'Mean velocity data by exercise type'
 ---
 
 **SUMMARY:** Studies comparing traditional, cluster and rest-redistribution sets in resistance training, measuring how well mean and peak movement velocity were maintained.

@@ -20,6 +20,17 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Under Files, click `tcampers.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'tcampers.csv'
+    about: 'Prepared data used in the analyses'
+  - name: 'tcampers_dataset_raw.xlsx'
+    about: 'Raw coded data before transformations'
+  - name: 'tcampers_codebook.pdf'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies relating Big Five, HEXACO and Disintegration traits to attitudes toward and use of traditional, complementary and alternative medicine.

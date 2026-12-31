@@ -16,6 +16,16 @@ tags:
 - 'Infants'
 - 'Intelligence'
 - 'Memory'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("puniform")
+    data("data.mccall93", package = "puniform")
+    View(data.mccall93)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(data.mccall93, "data.mccall93.csv")`.'
 ---
 
 **SUMMARY:** Studies correlating infants' habituation to a stimulus in the first year of life with their later IQ.

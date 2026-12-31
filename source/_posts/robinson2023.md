@@ -23,6 +23,10 @@ tags:
 - 'Medicine'
 - 'Behavior'
 - 'Social Policy'
+download:
+  steps:
+  - 'Under Files, click `data_final.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of menu energy labeling measuring the energy content of food and drink choices in people of higher and lower socioeconomic position.

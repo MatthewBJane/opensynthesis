@@ -15,6 +15,10 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of antibiotics or probiotics in people with cirrhosis and portal hypertension, measuring change in hepatic venous pressure gradient.

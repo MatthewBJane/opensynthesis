@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Sport'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of exercise programs in people with Parkinson's disease, measuring freezing of gait, motor function and balance.

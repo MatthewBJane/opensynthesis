@@ -15,10 +15,25 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Evolution'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Data.zip`.'
+  - 'Unzip it and open `Data/3-Tables main analysis/Effectsize_FEM.csv`.'
+  files:
+  - name: 'Effectsize_FEM.csv'
+    about: 'Effect sizes used in main models'
+  - name: 'Effectsize_IOM.csv'
+    about: 'Effect sizes for a sensitivity analysis'
+  - name: 'FULL_DATA.csv'
+    about: 'Variance estimates used to compute effects'
+  - name: 'README_Tables used in R.md'
+    about: 'Explains the columns in the tables'
+  - name: '1-Extracted estimates'
+    about: 'Data and estimates for each study'
 ---
 
 **SUMMARY:** Studies with repeated measurements of wild animals, comparing trait variation among and within individuals between urban and non-urban populations.
 
-**NOTE:** The data are in Data.zip on Zenodo; the R scripts are in the linked Dryad record (10.5061/dryad.2rbnzs82d).
+**NOTE:** The R scripts are in the linked Dryad record (10.5061/dryad.2rbnzs82d).
 
 **DATA:** Data on Zenodo (CC BY 4.0).

@@ -15,6 +15,16 @@ tags:
 - Ecology
 - Climate Change
 - Experimental
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.curtis1998", package = "metadat")
+    View(dat.curtis1998)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.curtis1998, "dat.curtis1998.csv")`.'
 ---
 
 **SUMMARY:** Experiments on how raised carbon dioxide levels change the total mass of woody plants.

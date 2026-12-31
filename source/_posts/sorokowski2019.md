@@ -19,10 +19,14 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Biology'
+download:
+  steps:
+  - 'Under Files, click `shared-data-and-analyses.zip` and then Download.'
+  - 'Unzip it and open the files in the free program jamovi.'
 ---
 
 **SUMMARY:** Studies comparing women and men on olfactory threshold, discrimination, and identification using the Sniffin' Sticks Test or the University of Pennsylvania Smell Identification Test.
 
-**NOTE:** The count is for the Sniffin' Sticks Test; 24 more papers used the UPSIT. Data are in a zip file with Jamovi analyses.
+**NOTE:** The count is for the Sniffin' Sticks Test; 24 more papers used the UPSIT.
 
 **DATA:** Data on OSF.

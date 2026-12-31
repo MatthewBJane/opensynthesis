@@ -1,6 +1,7 @@
 ---
-title: 'Furukawa, McGuire, and Barbui (2003)'
+title: 'Furukawa et al. (2003)'
 subtitle: 'Low dosage tricyclic antidepressants for depression'
+permalink: furukawa-mcguire-and-barbui-2003/
 date: 2003/01/01
 authors:
 - 'Furukawa, T A'
@@ -17,6 +18,16 @@ tags:
 - Psychiatry
 - Depression
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.furukawa2003", package = "metadat")
+    View(dat.furukawa2003)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.furukawa2003, "dat.furukawa2003.csv")`.'
 ---
 
 **SUMMARY:** Depression severity at four weeks in trials of low-dose tricyclic antidepressants versus placebo.

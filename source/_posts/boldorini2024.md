@@ -1,6 +1,6 @@
 ---
 title: 'Boldorini et al. (2024)'
-subtitle: 'Predators control pests and increase yield across crop types and climates: a meta-analysis'
+subtitle: 'Predators control pests and increase yield across crop types and climates: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Boldorini, G X'
@@ -20,10 +20,19 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Ecology'
+download:
+  steps:
+  - 'Click the item starting `Yield dataset` or `Pest dataset`.'
+  - 'Click Download.'
+  files:
+  - name: 'rspb20232522_si_005.csv'
+    about: 'Data for the crop yield analyses'
+  - name: 'rspb20232522_si_004.csv'
+    about: 'Data for the pest population analyses'
+  - name: 'rspb20232522_si_003.csv'
+    about: 'Table S6: information on included articles'
 ---
 
 **SUMMARY:** Field studies comparing crop plots with and without natural predators, measuring pest populations and crop yield.
-
-**NOTE:** Pest and yield data are separate csv files in the collection.
 
 **DATA:** Data on Figshare (CC BY 4.0).

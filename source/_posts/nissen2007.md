@@ -16,6 +16,16 @@ tags:
 - Cardiology
 - Diabetes
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.nissen2007", package = "metadat")
+    View(dat.nissen2007)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.nissen2007, "dat.nissen2007.csv")`.'
 ---
 
 **SUMMARY:** Trials of the diabetes drug rosiglitazone, with heart attacks and cardiovascular deaths. Many trials had no events.

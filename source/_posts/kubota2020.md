@@ -1,6 +1,6 @@
 ---
 title: 'Kubota et al. (2020)'
-subtitle: 'Treatment effects on neurometabolite levels in schizophrenia: a meta-analysis dataset of proton magnetic resonance spectroscopy'
+subtitle: 'Treatment effects on neurometabolite levels in schizophrenia: A meta-analysis dataset of proton magnetic resonance spectroscopy'
 date: 2020/01/01
 authors:
 - 'Kubota, M'
@@ -18,10 +18,11 @@ tags:
 - 'Medicine'
 - 'Schizophrenia'
 - 'Psychiatry'
+download:
+  steps:
+  - 'Scroll to the supplementary material and click `mmc1.xlsx`.'
 ---
 
 **SUMMARY:** Magnetic resonance spectroscopy studies measuring brain neurometabolite levels before and after treatment in people with schizophrenia.
-
-**NOTE:** Data are in the supplementary file mmc1.xlsx.
 
 **DATA:** Data on PubMed Central (CC BY).

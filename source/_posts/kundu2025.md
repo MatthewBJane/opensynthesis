@@ -1,6 +1,6 @@
 ---
 title: 'Kundu et al. (2025)'
-subtitle: 'Role of human infection challenge studies (HICs) in drug development for respiratory syncytial virus (RSV): systematic review and meta-analysis'
+subtitle: 'Role of human infection challenge studies (HICs) in drug development for respiratory syncytial virus (RSV): Systematic review and meta-analysis'
 date: 2025/01/01
 authors:
 - 'Kundu, P'
@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Pulmonology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `database_for_meta_analysis.xlsx`.'
 ---
 
 **SUMMARY:** Placebo-controlled trials of antiviral drugs in volunteers deliberately infected with respiratory syncytial virus, measuring viral load and symptom scores.

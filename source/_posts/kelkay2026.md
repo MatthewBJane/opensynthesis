@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Well-Being'
 - 'Children'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Cross-sectional studies measuring health-related quality of life scores among caregivers of children with cerebral palsy in Sub-Saharan Africa.

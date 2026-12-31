@@ -31,10 +31,20 @@ tags:
 - 'Obstetrics'
 - 'Infants'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S2 Dataset'
+    about: 'Main dataset with all relevant variables'
+  - name: 'S1 Dataset'
+    about: 'List of variables and value labels'
 ---
 
 **SUMMARY:** Cluster-randomized trials of women's groups in India, Bangladesh, Nepal and Malawi, measuring pregnancy, delivery and newborn care behaviors.
 
-**NOTE:** The paper analyzed individual participant data; variables are described in the separate S1 Dataset file.
+**NOTE:** The paper analyzed individual participant data.
 
 **DATA:** Data in the journal's supporting files (CC BY).

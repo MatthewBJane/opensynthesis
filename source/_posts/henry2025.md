@@ -24,6 +24,19 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Genetics'
+download:
+  steps:
+  - 'Under Files, click Download As Zip and unzip it.'
+  - 'Open `Scripts for Analysis/Necessary Data Files/HEXACO_AllData.RData` in R with `load()`.'
+  files:
+  - name: 'HEXACO_AllData.RData'
+    about: 'Combined data for all the samples'
+  - name: 'SavedRData'
+    about: 'Per-sample results, in `Scripts for Analysis`'
+  - name: 'HEXACO_AllDataV2.xlsx'
+    about: 'Data from the listwise deletion reanalysis'
+  - name: 'README - Codebook.docx'
+    about: 'Explains the files and their columns'
 ---
 
 **SUMMARY:** Seven samples from six countries measuring agreement between raters, heritability and two-year stability of single HEXACO personality items.

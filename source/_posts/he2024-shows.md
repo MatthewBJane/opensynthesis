@@ -24,10 +24,14 @@ tags:
 - 'Environment'
 - 'Climate Change'
 - 'Ecology'
+download:
+  steps:
+  - 'Scroll to Supplementary information and click `Supplementary Data 1-5`.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Field studies measuring methane, nitrous oxide and carbon dioxide fluxes in restored forests, grasslands and wetlands and in paired unrestored sites.
 
-**NOTE:** Effect sizes are Hedges' d, which the paper calls weighted response ratios. The data are the article's Supplementary Data 1 to 5.
+**NOTE:** Effect sizes are Hedges' d, which the paper calls weighted response ratios.
 
 **DATA:** Data at the linked page (CC BY 4.0).

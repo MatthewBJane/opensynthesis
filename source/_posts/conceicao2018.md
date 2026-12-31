@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Neurology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of healthy seated adults measuring the angle at which they perceive their body to be upright, in the frontal and sagittal planes.

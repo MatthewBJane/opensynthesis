@@ -23,6 +23,16 @@ tags:
 - Gastroenterology
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.pagliaro1992", package = "metadat")
+    View(dat.pagliaro1992)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.pagliaro1992, "dat.pagliaro1992.csv")`.'
 ---
 
 **SUMMARY:** Trials of beta-blockers and sclerotherapy for preventing a first bleed in people with cirrhosis.

@@ -1,6 +1,6 @@
 ---
 title: 'Nelwan et al. (2024)'
-subtitle: 'Role of probiotic as adjuvant in treating various infections: a systematic review and meta-analysis'
+subtitle: 'Role of probiotic as adjuvant in treating various infections: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Nelwan, E J'
@@ -20,10 +20,14 @@ tags:
 - 'Infectious Disease'
 - 'Gastroenterology'
 - 'Intervention'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Final_DATA METAANALISIS jan 2024.rm5`.'
+  - 'Open it in RevMan.'
 ---
 
 **SUMMARY:** Randomized trials of probiotics added to standard treatment for infections, mainly Helicobacter pylori, measuring eradication or cure.
 
-**NOTE:** The data are in a RevMan 5 (.rm5) file. Only H. pylori and urinary tract infection studies were pooled.
+**NOTE:** Only H. pylori and urinary tract infection studies were pooled.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

@@ -17,6 +17,15 @@ tags:
 - 'Ecology'
 - 'Biology'
 - 'Climate Change'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Meta-analysis Data, Heine et al..xlsx`.'
+  files:
+  - name: 'Meta-analysis Data, Heine et al..xlsx'
+    about: 'Data collected from the published studies'
+  - name: 'MetaData, Heine et al..doc'
+    about: 'Explains the variables in the data'
 ---
 
 **SUMMARY:** Studies that measured copepod respiration rates at different water temperatures.

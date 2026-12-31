@@ -17,6 +17,9 @@ tags:
 - 'Agriculture'
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Under Files, click the download icon next to `Landscape_complexity_Biodiversity.xlsx` and choose a format.'
 ---
 
 **SUMMARY:** Field studies relating landscape complexity around farmland to the richness, abundance and evenness of wild land species.

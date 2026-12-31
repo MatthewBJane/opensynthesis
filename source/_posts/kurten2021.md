@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Genetics'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("trisomy21", package = "jarbes")
+    View(trisomy21)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(trisomy21, "trisomy21.csv")`.'
 ---
 
 **SUMMARY:** Observational studies of fetuses with an isolated choroid plexus cyst, giving the number with trisomy 21.

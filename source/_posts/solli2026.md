@@ -21,10 +21,22 @@ tags:
 - 'Geriatrics'
 - 'Decision Making'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S2 Appendix'
+    about: 'Data used for the meta-analyses'
+  - name: 'S3 Appendix'
+    about: 'All data extracted from the studies'
+  - name: 'S1 Appendix'
+    about: 'Data on healthcare practitioner performance outcomes'
 ---
 
 **SUMMARY:** Trials and non-randomized studies of decision support tools for clinicians caring for older adults, measuring fall risk, fall rates and fall injuries.
 
-**NOTE:** Fall rates and fall injury rates are rate ratios. All extracted data are in a separate CSV file: https://doi.org/10.1371/journal.pone.0340025.s012.
+**NOTE:** Fall rates and fall injury rates are rate ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

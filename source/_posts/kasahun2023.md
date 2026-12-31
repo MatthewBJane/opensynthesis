@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Vaccines'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of health professionals in Ethiopia measuring the share with good knowledge of vaccine cold chain management and associated factors.

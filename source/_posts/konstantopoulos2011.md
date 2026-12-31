@@ -13,6 +13,16 @@ count_type: studies
 tags:
 - Education
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.konstantopoulos2011", package = "metadat")
+    View(dat.konstantopoulos2011)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.konstantopoulos2011, "dat.konstantopoulos2011.csv")`.'
 ---
 
 **SUMMARY:** Effects of modified school calendars, with shorter and more frequent breaks, on student achievement. Schools are nested in districts.

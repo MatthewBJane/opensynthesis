@@ -17,6 +17,16 @@ tags:
 - 'Psychology'
 - 'Depression'
 - 'Memory'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("gamble2019", package = "psymetadata")
+    View(gamble2019)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(gamble2019, "gamble2019.csv")`.'
 ---
 
 **SUMMARY:** Studies relating depression to how specific people's imagined future events are, measured as correlations.

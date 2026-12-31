@@ -1,6 +1,6 @@
 ---
 title: 'Hirst et al. (2014)'
-subtitle: 'A systematic review and meta-analysis of gene therapy in animal models of cerebral glioma: why did promise not translate to human therapy?'
+subtitle: 'A systematic review and meta-analysis of gene therapy in animal models of cerebral glioma: Why did promise not translate to human therapy?'
 date: 2014/01/01
 authors:
 - 'Hirst, T C'
@@ -24,6 +24,10 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Experimental'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Hirst_gene therapy_raw data.xls`.'
 ---
 
 **SUMMARY:** Experiments testing gene therapy in rodent models of glioma, measuring median survival of treated and control animals.

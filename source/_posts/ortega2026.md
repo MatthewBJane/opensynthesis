@@ -19,6 +19,15 @@ count_type: studies
 tags:
 - 'Animal Behavior'
 - 'Music'
+download:
+  steps:
+  - 'Click Access Dataset and download the original format.'
+  - 'Unzip it and open `db_effect_sizes.csv` in the `data` folder.'
+  files:
+  - name: 'db_effect_sizes.csv'
+    about: 'Extracted data with calculated effect sizes'
+  - name: 'extraction_mm_251105.xlsx'
+    about: 'Data extracted from each study'
 ---
 
 **SUMMARY:** Experiments exposing laboratory rodents to music and measuring anxiety- and depression-like behavior in standard behavioral tests.

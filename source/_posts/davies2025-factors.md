@@ -1,6 +1,6 @@
 ---
 title: 'Davies et al. (2025)'
-subtitle: 'Factors associated with the effectiveness of interventions to prevent obesity in children: a synthesis of evidence from 204 randomised trials'
+subtitle: 'Factors associated with the effectiveness of interventions to prevent obesity in children: A synthesis of evidence from 204 randomised trials'
 permalink: davies2025-factors/
 date: 2025/01/01
 authors:
@@ -23,6 +23,10 @@ tags:
 - 'Medicine'
 - 'Children'
 - 'Intervention'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Randomized trials of diet and physical activity interventions for people aged 5 to 18, measuring change in body mass index.

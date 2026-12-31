@@ -30,6 +30,16 @@ tags:
 - Cognitive Behavioral Therapy
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.lopez2019", package = "metadat")
+    View(dat.lopez2019)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.lopez2019, "dat.lopez2019.csv")`.'
 ---
 
 **SUMMARY:** Trials of face-to-face, multimedia and hybrid cognitive behavioral therapy for adult depression.

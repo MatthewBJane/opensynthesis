@@ -20,6 +20,10 @@ tags:
 - 'Behavior'
 - 'Persuasion'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `df4_20240701.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of social norms messages in developed countries, measuring health behaviors such as diet, screening, vaccination, and drinking.

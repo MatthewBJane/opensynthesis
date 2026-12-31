@@ -16,6 +16,16 @@ tags:
 - 'Psychology'
 - 'Industrial/Organizational'
 - 'Testing'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("weightr")
+    data("dat.gatb", package = "weightr")
+    View(dat.gatb)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.gatb, "dat.gatb.csv")`.'
 ---
 
 **SUMMARY:** Validity studies correlating General Aptitude Test Battery scores with job performance.

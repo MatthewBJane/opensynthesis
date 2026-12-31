@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dosresmeta")
+    data("coffee_mort", package = "dosresmeta")
+    View(coffee_mort)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(coffee_mort, "coffee_mort.csv")`.'
 ---
 
 **SUMMARY:** Prospective studies of daily coffee intake and death from any cause.

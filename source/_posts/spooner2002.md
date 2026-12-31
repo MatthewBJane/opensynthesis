@@ -1,6 +1,7 @@
 ---
-title: 'Spooner, Saunders, and Rowe (2002)'
-subtitle: 'Nedocromil sodium for preventing exercise‐induced bronchoconstriction'
+title: 'Spooner et al. (2002)'
+subtitle: 'Nedocromil sodium for preventing exercise-induced bronchoconstriction'
+permalink: spooner-saunders-and-rowe-2002/
 date: 2002/01/01
 authors:
 - 'Spooner, C'
@@ -16,6 +17,16 @@ tags:
 - Medicine
 - Pulmonology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.spooner2002", package = "metadat")
+    View(dat.spooner2002)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.spooner2002, "dat.spooner2002.csv")`.'
 ---
 
 **SUMMARY:** Trials of nedocromil sodium for preventing narrowing of the airways during exercise, in children and adults.

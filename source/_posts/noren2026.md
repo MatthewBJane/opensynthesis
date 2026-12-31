@@ -1,6 +1,6 @@
 ---
 title: 'Norén et al. (2026)'
-subtitle: 'Short-term psychodynamic psychotherapy for social anxiety disorder: a meta-analysis of randomized controlled trials'
+subtitle: 'Short-term psychodynamic psychotherapy for social anxiety disorder: A meta-analysis of randomized controlled trials'
 date: 2026/01/01
 authors:
 - 'Norén, M'
@@ -17,6 +17,9 @@ tags:
 - 'Psychology'
 - 'Psychiatry'
 - 'Intervention'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `STPP_for_SAD_meta_SPSS_ver_2.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials comparing short-term psychodynamic therapy with waitlist or active treatments for social anxiety disorder, measuring social anxiety and depression symptoms.

@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Surgery'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from 13 sub-Saharan African countries reporting how many women had an unsuccessful obstetric fistula repair, and factors related to repair failure.

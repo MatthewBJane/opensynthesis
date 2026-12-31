@@ -21,6 +21,10 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Oncology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies comparing robotic surgery through a unilateral axillary approach with open surgery for differentiated thyroid carcinoma, measuring complications, operation time, lymph nodes, and recovery.

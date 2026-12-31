@@ -17,6 +17,16 @@ tags:
 - Medicine
 - Diagnostic Accuracy
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.kearon1998", package = "metadat")
+    View(dat.kearon1998)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.kearon1998, "dat.kearon1998.csv")`.'
 ---
 
 **SUMMARY:** Accuracy of ultrasound for diagnosing deep venous thrombosis in patients with and without symptoms.

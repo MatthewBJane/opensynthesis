@@ -21,6 +21,15 @@ tags:
 - 'PTSD'
 - 'Memory'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, open the `Data` folder and click `IntrusionMetaData_Clean_v2.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'IntrusionMetaData_Clean_v2.csv'
+    about: 'Cleaned data for the meta-analysis'
+  - name: 'Cookbook/coding_sheet_guidebook_v3.docx'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Lab experiments testing techniques that change intrusive memories, related distress, and symptoms after analogue trauma exposure in non-clinical samples.

@@ -1,6 +1,6 @@
 ---
 title: 'Seeley et al. (2020)'
-subtitle: 'Pharmacotherapy for hypertension in Sub-Saharan Africa: a systematic review and network meta-analysis'
+subtitle: 'Pharmacotherapy for hypertension in Sub-Saharan Africa: A systematic review and network meta-analysis'
 date: 2020/01/01
 authors:
 - 'Seeley, A'
@@ -19,6 +19,17 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, click Access Dataset and download the original format ZIP.'
+  - 'Unzip it and open `summary_data_long.dta` in Stata, or in R with `haven::read_dta()`.'
+  files:
+  - name: 'summary_data_long.dta'
+    about: 'Detailed outcomes used in main analysis'
+  - name: 'summary_data_wide.dta'
+    about: 'Study data arranged in wide format'
+  - name: 'ASeeley_ssa_data_codebook.pdf'
+    about: 'Explains variables and value labels'
 ---
 
 **SUMMARY:** Trials of blood pressure drugs in people with hypertension in Sub-Saharan Africa, measuring change in systolic and diastolic blood pressure.

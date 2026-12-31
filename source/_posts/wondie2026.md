@@ -20,6 +20,14 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Extracted dataset in CSV format used for meta-analysis.csv`.'
+  files:
+  - name: 'Extracted dataset in CSV format used for meta-analysis.csv'
+    about: 'Births and cesarean counts per study'
+  - name: 'Stata dataset (.dta) prepared for analysis.dta'
+    about: 'Data prepared for analysis in Stata'
 ---
 
 **SUMMARY:** Facility-based studies from Sub-Saharan Africa measuring the share of births by primary cesarean section, by Robson group.

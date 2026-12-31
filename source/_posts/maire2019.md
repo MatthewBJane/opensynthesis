@@ -17,6 +17,16 @@ tags:
 - Ecology
 - Climate Change
 - Longitudinal
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.maire2019", package = "metadat")
+    str(dat.maire2019)
+  after:
+  - '`dat.maire2019` is a list with several parts. Type `dat.maire2019$` and pick one to open it.'
 ---
 
 **SUMMARY:** Trends in the abundance of fish species at 35 sampling stations on French rivers, with distances between stations.

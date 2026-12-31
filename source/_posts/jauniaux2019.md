@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Jauniaux et al Final DB for MetaAnalysis for PPv & PAS study 22 Nov 18.xlsx`.'
 ---
 
 **SUMMARY:** Cohort studies reporting how often placenta previa, with and without placenta accreta spectrum, occurred in defined obstetric populations.

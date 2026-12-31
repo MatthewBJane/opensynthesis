@@ -17,6 +17,10 @@ tags:
 - 'Psychology'
 - 'Persuasion'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, open the `2. Results` folder and click `Vicarious-dissonance-coding-sheet-meta1.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Experiments on whether seeing an ingroup member act inconsistently changes observers' attitudes, discomfort and hypocrisy judgments.

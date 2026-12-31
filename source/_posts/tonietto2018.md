@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `JAE_Tonietto&LarkinST1.csv`.'
 ---
 
 **SUMMARY:** Field studies comparing wild bee abundance and richness between restored or managed habitats and unrestored controls.

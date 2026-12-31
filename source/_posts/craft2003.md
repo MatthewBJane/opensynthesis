@@ -17,6 +17,16 @@ tags:
 - Psychology
 - Sport
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.craft2003", package = "metadat")
+    View(dat.craft2003)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.craft2003, "dat.craft2003.csv")`.'
 ---
 
 **SUMMARY:** Correlations among anxiety, self-confidence and sport performance, measured before competition with the CSAI-2.

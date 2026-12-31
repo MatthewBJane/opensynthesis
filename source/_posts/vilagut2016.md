@@ -18,6 +18,10 @@ tags:
 - 'Depression'
 - 'Diagnostic Accuracy'
 - 'Primary Care'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Validation studies in general population and primary care samples, measuring how accurately the CES-D questionnaire detects depression against diagnostic interviews.

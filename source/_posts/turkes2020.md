@@ -31,6 +31,17 @@ count: 21
 count_type: studies
 tags:
 - 'Engineering'
+download:
+  steps:
+  - 'Click Download All.'
+  - 'Unzip it and open `data_analyzed_improved.xls`.'
+  files:
+  - name: 'data_analyzed_improved.xls'
+    about: 'Effect, variance and weight per study'
+  - name: 'data_individual_studies_filtered_improved.zip'
+    about: 'Filtered results, one spreadsheet per study'
+  - name: 'data_individual_studies_raw.zip'
+    about: 'Raw results from the individual studies'
 ---
 
 **SUMMARY:** Studies of a large neighborhood search optimization algorithm, comparing solution quality with and without its adaptive layer.

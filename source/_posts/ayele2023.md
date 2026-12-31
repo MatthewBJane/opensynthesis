@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Children'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of adolescents in Ethiopia measuring the share with good dietary diversity and its links to parental education, wealth, and residence.

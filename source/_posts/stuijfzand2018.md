@@ -19,10 +19,19 @@ tags:
 - 'Mental Health'
 - 'Children'
 - 'Cognitive Bias'
+download:
+  steps:
+  - 'Click `MetaAnalysis.zip` to download it.'
+  - 'Unzip it and open `2. Meta-analysis-EffectSizes&StudyVariables.xlsx`.'
+  files:
+  - name: '2. Meta-analysis-EffectSizes&StudyVariables.xlsx'
+    about: 'Effect sizes and study variables'
+  - name: '4. Legend_Meta-analysis-EffectSizes&StudyVariables.xlsx'
+    about: 'Explains the columns and codes'
 ---
 
 **SUMMARY:** Studies of children and adolescents relating anxiety to negative interpretation of ambiguous situations.
 
-**NOTE:** The deposit record does not name the paper; matched on topic, year and authors.
+**NOTE:** The shared file has 76 of the 77 studies; one unpublished dataset could not be made public.
 
 **DATA:** Data at the linked page.

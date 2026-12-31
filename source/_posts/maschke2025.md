@@ -17,6 +17,10 @@ tags:
 - 'Cardiology'
 - 'Depression'
 - 'Geriatrics'
+download:
+  steps:
+  - 'Under Files, click `data_R.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of older people undergoing transcatheter aortic valve implantation, measuring depression prevalence and change in depressive symptoms after the procedure.

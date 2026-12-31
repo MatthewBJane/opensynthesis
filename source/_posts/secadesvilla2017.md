@@ -18,6 +18,10 @@ tags:
 - 'Smoking'
 - 'Depression'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of psychological, pharmacological, and combined smoking cessation treatments in smokers with current depression, measuring short-term and long-term abstinence.

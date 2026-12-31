@@ -1,6 +1,6 @@
 ---
 title: 'Cunningham et al. (2026)'
-subtitle: 'Individualisation of exercise prescription in cancer: a systematic review and meta-analysis'
+subtitle: 'Individualisation of exercise prescription in cancer: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Cunningham, B'
@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, click `dat_individualisation.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of individualized exercise programs for people with cancer, measuring fatigue severity.

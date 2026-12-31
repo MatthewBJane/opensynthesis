@@ -17,6 +17,16 @@ tags:
 - 'Education'
 - 'Teaching'
 - 'Motivation'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Roorda11", package = "metaSEM")
+    str(Roorda11)
+  after:
+  - '`Roorda11` is a list with several parts. Type `Roorda11$` and pick one to open it.'
 ---
 
 **SUMMARY:** Studies correlating positive and negative teacher-student relationships with school engagement and achievement.

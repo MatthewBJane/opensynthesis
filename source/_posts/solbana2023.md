@@ -16,6 +16,9 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Observational studies of adults in Ethiopia, measuring the prevalence of undiagnosed hypertension and the factors associated with it.

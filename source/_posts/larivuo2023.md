@@ -19,10 +19,14 @@ tags:
 - 'Psychiatry'
 - 'Rheumatology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Observational studies relating use of psychiatric medications to autoimmune and immune-mediated inflammatory diseases such as microscopic colitis, psoriasis and bullous pemphigoid.
 
-**NOTE:** 31 is the number of studies in the review; not all of them were pooled. The data are in an RTF text file.
+**NOTE:** 31 is the number of studies in the review; not all of them were pooled.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -17,10 +17,14 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Gastroenterology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip the RAR archive (for example with 7-Zip) and look for the data files.'
 ---
 
 **SUMMARY:** Studies following patients with gastric atrophy or intestinal metaplasia, recording gastric cancer incidence, progression, regression and persistence.
 
-**NOTE:** Regression and persistence were pooled as proportions. The data are in a RAR archive.
+**NOTE:** Regression and persistence were pooled as proportions.
 
 **DATA:** Data in the journal's supporting files (CC BY).

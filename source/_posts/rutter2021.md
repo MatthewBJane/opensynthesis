@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Rheumatology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaGLMM")
+    data("rutter2021", package = "metaGLMM")
+    View(rutter2021)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(rutter2021, "rutter2021.csv")`.'
 ---
 
 **SUMMARY:** Studies reporting new cases of Takayasu arteritis, a rare blood vessel disease, per person-year in general populations.

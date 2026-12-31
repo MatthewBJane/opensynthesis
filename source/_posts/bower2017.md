@@ -15,6 +15,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Scidata EV Asymp Serology Dataset 061216.csv`.'
 ---
 
 **SUMMARY:** Surveys testing people without known ebolavirus disease for antibodies, recording the share who tested positive.

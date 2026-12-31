@@ -17,6 +17,16 @@ tags:
 - 'Oncology'
 - 'Epidemiology'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dosresmeta")
+    data("milk_ov", package = "dosresmeta")
+    View(milk_ov)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(milk_ov, "milk_ov.csv")`.'
 ---
 
 **SUMMARY:** Case-control and cohort studies of milk intake and the risk of ovarian cancer.

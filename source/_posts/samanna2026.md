@@ -1,6 +1,6 @@
 ---
 title: 'Samanna et al. (2026)'
-subtitle: 'The impact of exercise on intervertebral disc health: a systematic review and meta-analysis'
+subtitle: 'The impact of exercise on intervertebral disc health: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Samanna, C L'
@@ -25,6 +25,15 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Observational'
+download:
+  steps:
+  - 'Under Files, click `2026_02_23_MA-ExIVD_Extractions_FINAL.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: '`2026_02_23_MA-ExIVD_Extractions_FINAL.xlsx`'
+    about: 'Data extracted from the included studies'
+  - name: '`2026_02_23_ExIVD-All-Stats-Code-and_Data.do`'
+    about: 'Stata code with the analysis data'
 ---
 
 **SUMMARY:** Mostly observational studies comparing exercise, sport or physical activity with controls, measuring intervertebral disc health on MRI.

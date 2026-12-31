@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Data CTS mendeley.xlsx`.'
 ---
 
 **SUMMARY:** Studies of dentists and dental auxiliaries worldwide, measuring the prevalence of carpal tunnel syndrome by self-report, clinical examination, or nerve conduction.

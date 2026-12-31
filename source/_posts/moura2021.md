@@ -19,6 +19,16 @@ tags:
 - Evolution
 - Phylogenetic
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.moura2021", package = "metadat")
+    str(dat.moura2021)
+  after:
+  - '`dat.moura2021` is a list with several parts. Type `dat.moura2021$` and pick one to open it.'
 ---
 
 **SUMMARY:** Similarity in body size between mates across 341 animal species. There are 1,828 correlations and a phylogenetic tree.

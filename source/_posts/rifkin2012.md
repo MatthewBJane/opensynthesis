@@ -16,6 +16,17 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Effect sizes and study identities.xls`.'
+  files:
+  - name: 'Effect sizes and study identities.xls'
+    about: 'Effect sizes for every included study'
+  - name: 'Final data used.txt'
+    about: 'Data used for the phylogenetic analysis'
+  - name: 'Final Tree used.txt'
+    about: 'Evolutionary tree used in the analysis'
 ---
 
 **SUMMARY:** Studies of animals that related host group size to parasite risk, measured as parasitism or immune defenses.

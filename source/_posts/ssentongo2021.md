@@ -27,6 +27,10 @@ tags:
 - 'Infectious Disease'
 - 'Infants'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies that screened all newborns for cytomegalovirus, reporting how many were infected at birth in low-, middle- and high-income countries.

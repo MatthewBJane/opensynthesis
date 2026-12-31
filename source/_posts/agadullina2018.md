@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Prejudice'
+download:
+  steps:
+  - 'Under Files, click `final_dataset_for_ma.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating how unified an out-group is perceived to be to prejudice toward that group.

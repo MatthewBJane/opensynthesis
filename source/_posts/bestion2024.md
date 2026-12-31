@@ -1,6 +1,6 @@
 ---
 title: 'Bestion et al. (2024)'
-subtitle: 'Species interactions affect dispersal: a meta-analysis'
+subtitle: 'Species interactions affect dispersal: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Bestion, E'
@@ -33,6 +33,19 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Bestion_2024_PhilTransB.zip`.'
+  - 'Unzip it and open `Bestion_2024_PhilTransB/data/Database_Bestion.csv`.'
+  files:
+  - name: 'Database_Bestion.csv'
+    about: 'Effect sizes and moderators for each comparison'
+  - name: 'Raw_database_Bestion.csv'
+    about: 'Raw extracted data before effect sizes'
+  - name: 'Files starting with `Phylogeny_`'
+    about: 'Phylogeny data for the study species'
+  - name: 'catalogue_life_taxonomy.csv'
+    about: 'Taxonomy information for the study species'
 ---
 
 **SUMMARY:** Empirical studies of actively dispersing species, measuring how interactions with predators, competitors, parasites, resources, hosts or mutualists affect their dispersal.

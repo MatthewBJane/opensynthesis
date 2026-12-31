@@ -1,6 +1,7 @@
 ---
-title: 'Havranek, Irsova, and Janda (2012)'
-subtitle: 'Demand for Gasoline is More Price-Inelastic than Commonly Thought'
+title: 'Havranek et al. (2012)'
+subtitle: 'Demand for gasoline is more price-inelastic than commonly thought'
+permalink: havranek-irsova-and-janda-2012/
 date: 2012/01/01
 authors:
 - 'Havranek, T'
@@ -16,6 +17,10 @@ tags:
 - Economics
 - Energy
 - Observational
+download:
+  steps:
+  - 'On the page, click "Download the dataset" to download `data.zip`.'
+  - 'Unzip it and open `papers_revised.xls`.'
 ---
 
 **SUMMARY:** Estimates of how gasoline use changes with its price: 110 short-run and 92 long-run, from 41 studies.

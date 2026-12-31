@@ -20,6 +20,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("DTAplots")
+    data("Xpert", package = "DTAplots")
+    View(Xpert)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Xpert, "Xpert.csv")`.'
 ---
 
 **SUMMARY:** Diagnostic studies comparing the Xpert MTB/RIF test on cerebrospinal fluid with culture for detecting tuberculous meningitis.

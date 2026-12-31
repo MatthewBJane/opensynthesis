@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Diabetes'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("NMA")
+    data("antidiabetic", package = "NMA")
+    View(antidiabetic)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(antidiabetic, "antidiabetic.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of adding a second non-insulin drug to metformin in type 2 diabetes, recording change in HbA1c.

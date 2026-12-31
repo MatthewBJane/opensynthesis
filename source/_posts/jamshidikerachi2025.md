@@ -19,10 +19,12 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click Download on `IHC of Pregnancy - Data extraction - v9.xlsx`.'
+  - 'Open the `data` sheet.'
 ---
 
 **SUMMARY:** Studies of pregnant women worldwide, measuring the share who develop intrahepatic cholestasis of pregnancy.
-
-**NOTE:** The main file is "IHC of Pregnancy - Data extraction - v9.xlsx", sheet "data".
 
 **DATA:** Data on Figshare.

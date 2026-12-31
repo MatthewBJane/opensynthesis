@@ -49,6 +49,18 @@ tags:
 - 'Ecology'
 - 'Climate Change'
 - 'Environment'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `MA_Data_table_complete_GCB_R2.xlsx`.'
+  - 'Open the `Data Table` sheet.'
+  files:
+  - name: 'MA_Data_table_complete_GCB_R2.xlsx'
+    about: 'Full data table with column explanations'
+  - name: 'MA_Data_table_complete_GCB_R2.csv'
+    about: 'The data table as plain text'
+  - name: 'MA_coding_GCB_R2.csv'
+    about: 'Extra coding for soil carbon and CO2'
 ---
 
 **SUMMARY:** Field studies comparing restored with altered coastal wetlands on soil carbon, plant biomass and greenhouse gas fluxes.

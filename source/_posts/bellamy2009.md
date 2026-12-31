@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Diabetes'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.bellamy", package = "altmeta")
+    View(dat.bellamy)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bellamy, "dat.bellamy.csv")`.'
 ---
 
 **SUMMARY:** Cohort studies comparing women with and without gestational diabetes, with the number who later developed type 2 diabetes.

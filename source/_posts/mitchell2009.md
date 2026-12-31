@@ -15,10 +15,20 @@ tags:
 - 'Diagnostic Accuracy'
 - 'Geriatrics'
 - 'Neurology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("mada")
+    data("Dementia", package = "mada")
+    View(Dementia)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Dementia, "Dementia.csv")`.'
 ---
 
 **SUMMARY:** Diagnostic studies of how accurately the Mini-Mental State Examination detects dementia in clinical, community, and primary care settings.
 
-**NOTE:** Dataset name: Dementia. The count is the paper's; the package does not state the number of rows.
+**NOTE:** The count is the paper's; the package does not state the number of rows.
 
-**DATA:** `mada-data` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).
+**DATA:** `Dementia` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).

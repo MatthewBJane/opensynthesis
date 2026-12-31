@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Diagnostic accuracy studies of point-of-care tests for scrub typhus, measuring sensitivity and specificity against reference tests.

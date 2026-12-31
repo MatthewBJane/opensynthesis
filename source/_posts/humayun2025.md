@@ -22,10 +22,12 @@ tags:
 - 'Mental Health'
 - 'Depression'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Studies of artificial intelligence tools, mainly conversational agents, for mental health, measuring symptoms of anxiety and depression.
-
-**NOTE:** The data are a table in a Word file.
 
 **DATA:** Data in the journal's supporting files (CC BY).

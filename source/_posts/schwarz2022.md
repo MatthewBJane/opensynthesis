@@ -15,10 +15,25 @@ tags:
 - 'Political Science'
 - 'Experimental'
 - 'Prejudice'
+download:
+  steps:
+  - 'Under Files, click Access Dataset to download everything.'
+  - 'Unzip it and open a file in R, such as `readRDS("sate_estimates.rds")`.'
+  files:
+  - name: 'sate_estimates.rds'
+    about: 'Gender effect estimate for each study'
+  - name: 'cand_attributes_cate_estimates.rds'
+    about: 'Effects split by other candidate traits'
+  - name: 'cand_race_cate_estimates.rds'
+    about: 'Effects split by candidate race'
+  - name: 'resp_gender_cate_estimates.rds'
+    about: 'Effects split by respondent gender'
+  - name: 'resp_pid_cate_estimates.rds'
+    about: 'Effects split by respondent party'
 ---
 
 **SUMMARY:** Conjoint and vignette survey experiments that varied candidate gender and measured respondents' vote choice.
 
-**NOTE:** Effects are percentage point differences in vote choice. Data files are in R format (.rds).
+**NOTE:** Effects are percentage point differences in vote choice.
 
 **DATA:** Data on Harvard Dataverse (CC0).

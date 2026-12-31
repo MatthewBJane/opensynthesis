@@ -1,6 +1,6 @@
 ---
 title: 'Raveloaritiana and Wanger (2026)'
-subtitle: 'Long-term agricultural diversification increases financial profitability, biodiversity, and ecosystem services: a second-order meta-analysis'
+subtitle: 'Long-term agricultural diversification increases financial profitability, biodiversity, and ecosystem services: A second-order meta-analysis'
 date: 2026/01/01
 authors:
 - 'Raveloaritiana, E'
@@ -15,6 +15,15 @@ tags:
 - 'Agriculture'
 - 'Biodiversity'
 - 'Economics'
+download:
+  steps:
+  - 'Under Files, open the `Anonymised data` folder.'
+  - 'Click the file you need, then click Download.'
+  files:
+  - name: 'Fully anonymised data for SOM.xlsx'
+    about: 'Anonymized data for the main analysis'
+  - name: 'Fully anonymised data for trade off analysis.xlsx'
+    about: 'Anonymized data for the trade-off analysis'
 ---
 
 **SUMMARY:** Published meta-analyses of diversified farming practices, with effects over time on profit, yield, biodiversity, soil quality and other ecosystem services.

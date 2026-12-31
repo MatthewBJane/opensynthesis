@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of virtual reality rehabilitation in people with subacute stroke, measuring upper-limb motor function, manual dexterity and functional independence.

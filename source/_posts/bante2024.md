@@ -21,6 +21,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of health care providers in Ethiopia measuring the share with a positive attitude toward safe abortion and associated factors.

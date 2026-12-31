@@ -21,10 +21,16 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get both CSV files.'
+  files:
+  - name: 'Meta-analysis_TBPrevalence - TB.csv'
+    about: 'Raw data on active tuberculosis'
+  - name: 'Meta-analysis_TBPrevalence - LTBI.csv'
+    about: 'Raw data on latent tuberculosis infection'
 ---
 
 **SUMMARY:** Studies of people in informal settlements, townships and poor communities in South Africa, measuring prevalence of active and latent tuberculosis by HIV status.
-
-**NOTE:** Active and latent tuberculosis data are in separate CSV files.
 
 **DATA:** Data on OSF.

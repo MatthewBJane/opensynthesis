@@ -1,6 +1,6 @@
 ---
 title: 'Crístian de Carvalho et al. (2024)'
-subtitle: 'Effectiveness of preoxygenation strategies: a systematic review and network meta-analysis'
+subtitle: 'Effectiveness of preoxygenation strategies: A systematic review and network meta-analysis'
 date: 2024/01/01
 authors:
 - 'Crístian de Carvalho, C'
@@ -19,6 +19,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Table Data SR on Pre-oxygenation.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials in adults having general anesthesia, comparing preoxygenation techniques on safe apnea time and oxygen levels.

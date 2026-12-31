@@ -1,6 +1,6 @@
 ---
 title: 'Babecky and Havranek (2014)'
-subtitle: 'Structural Reforms and Growth in Transition: A Meta-Analysis'
+subtitle: 'Structural reforms and growth in transition: A meta-analysis'
 date: 2014/01/01
 authors:
 - 'Babecky, J'
@@ -15,6 +15,9 @@ tags:
 - Economics
 - Economic Growth
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data in XLS" to download `reform.xls`.'
 ---
 
 **SUMMARY:** Studies of how structural reforms affected economic growth in 26 transition countries, in the short and long run.

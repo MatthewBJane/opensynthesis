@@ -28,6 +28,9 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `COVID-19 Outcomes - Systematic Literature Review.xlsx`.'
 ---
 
 **SUMMARY:** Studies of COVID-19 patients comparing demographic, laboratory, and clinical indicators by survival and by intensive care admission.

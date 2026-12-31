@@ -19,6 +19,10 @@ tags:
 - 'Geriatrics'
 - 'Depression'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `Studies_coding_ELDERLY_171224 - OSF.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of psychosocial interventions to prevent depression and anxiety in adults aged 60 and over, measuring symptoms after the intervention and at follow-up.

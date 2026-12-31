@@ -1,6 +1,6 @@
 ---
 title: 'Seimandi-Corda et al. (2026)'
-subtitle: 'Implementation of practices shapes the effectiveness of agricultural diversification for arthropod related ecosystem services: a meta-analysis'
+subtitle: 'Implementation of practices shapes the effectiveness of agricultural diversification for arthropod related ecosystem services: A meta-analysis'
 date: 2026/01/01
 authors:
 - 'Seimandi-Corda, G'
@@ -21,6 +21,16 @@ tags:
 - 'Agriculture'
 - 'Biodiversity'
 - 'Ecology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Seimandi_Corda_etal_metaanalysis_dataset.csv`.'
+  files:
+  - name: 'Seimandi_Corda_etal_metaanalysis_dataset.csv'
+    about: 'Arthropod results for each cropping treatment'
+  - name: 'read.me.csv'
+    about: 'Explains every column in the data'
+  - name: 'Table S1 (list of studies).xlsx'
+    about: 'List of the published studies used'
 ---
 
 **SUMMARY:** Field studies comparing diversified and simplified cropping on arthropod abundance, predation, parasitism, pollination, and herbivory.

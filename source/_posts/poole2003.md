@@ -15,6 +15,16 @@ tags:
 - Medicine
 - Pulmonology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.poole2003", package = "metadat")
+    View(dat.poole2003)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.poole2003, "dat.poole2003.csv")`.'
 ---
 
 **SUMMARY:** Trials of mucolytic drugs for chronic bronchitis or chronic obstructive pulmonary disease, with flare-ups per month.

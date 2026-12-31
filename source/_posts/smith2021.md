@@ -21,6 +21,15 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `RCT data AGGs Intervention MA 2021.xlsx`.'
+  files:
+  - name: 'RCT data AGGs Intervention MA 2021.xlsx'
+    about: 'Data from the included randomized trials'
+  - name: 'Coding Sheet for Psychsocial Interventions Meta-Analysis.docx'
+    about: 'Explains how the studies were coded'
 ---
 
 **SUMMARY:** Randomized trials of psychosocial support added to medical care for patients, measuring survival.

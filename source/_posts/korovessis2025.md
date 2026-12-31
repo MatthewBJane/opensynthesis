@@ -16,6 +16,10 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Table 1 Common characteristics on (1).XLSX`.'
 ---
 
 **SUMMARY:** Retrospective cohort studies comparing surgical with conservative treatment of blood-borne spinal infection in adults, measuring death, infection recurrence and length of hospital stay.

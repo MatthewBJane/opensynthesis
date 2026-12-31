@@ -17,6 +17,16 @@ tags:
 - 'Depression'
 - 'Children'
 - 'Child-Parent Relationships'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psychmeta")
+    data("data_r_mcleod_2007", package = "psychmeta")
+    View(data_r_mcleod_2007)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(data_r_mcleod_2007, "data_r_mcleod_2007.csv")`.'
 ---
 
 **SUMMARY:** Studies of the association between parenting and depression in children.

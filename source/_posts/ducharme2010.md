@@ -16,6 +16,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Pulmonology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.ducharme", package = "altmeta")
+    View(dat.ducharme)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.ducharme, "dat.ducharme.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials adding long-acting beta2-agonists or placebo to inhaled corticosteroids for chronic asthma, with event counts per group.

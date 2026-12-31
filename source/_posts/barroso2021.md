@@ -19,6 +19,19 @@ tags:
 - 'Psychology'
 - 'Math'
 - 'Education'
+download:
+  steps:
+  - 'Under Files, open the `Data and Codebook` folder.'
+  - 'Click the file you need, then click Download.'
+  files:
+  - name: 'math_anxiety_achievement_data.csv'
+    about: 'Full dataset as a plain CSV'
+  - name: 'math_anxiety_achievement_data.xlsx'
+    about: 'Full dataset as an Excel file'
+  - name: 'math_anxiety_achievement_data.sav'
+    about: 'Full dataset in SPSS format'
+  - name: 'math_anxiety_achievement_codebook.docx'
+    about: 'Codebook explaining the data columns'
 ---
 
 **SUMMARY:** Studies of children, students and adults reporting the association between math anxiety and math achievement.

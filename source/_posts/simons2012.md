@@ -17,6 +17,10 @@ tags:
 - 'Animal Behavior'
 - 'Evolution'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of birds relating blood carotenoid levels and carotenoid-based coloration to measures of immune function and oxidative stress.

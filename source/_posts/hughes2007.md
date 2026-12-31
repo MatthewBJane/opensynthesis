@@ -18,6 +18,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.hughes", package = "altmeta")
+    View(dat.hughes)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.hughes, "dat.hughes.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of ovulation suppression drugs in subfertile women with endometriosis, measuring pregnancy.

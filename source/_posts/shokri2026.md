@@ -19,6 +19,15 @@ tags:
 - 'Ecology'
 - 'Climate Change'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Under Files, open the `data_supp` folder and click `df_table_final.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'df_table_final.csv'
+    about: 'Main data table with response ratios'
+  - name: 'pruned_tree.nwk'
+    about: 'Species tree for the models'
 ---
 
 **SUMMARY:** Experiments on aquatic and terrestrial invertebrates measuring how maintenance metabolic rate changes with temperature.

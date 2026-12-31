@@ -1,6 +1,6 @@
 ---
 title: 'López-Vázquez et al. (2024)'
-subtitle: 'The human touch: a meta-analysis of anthropogenic effects on plant-pollinator interaction networks'
+subtitle: 'The human touch: A meta-analysis of anthropogenic effects on plant-pollinator interaction networks'
 date: 2024/01/01
 authors:
 - 'López-Vázquez, K'
@@ -18,6 +18,10 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Under Supplemental Information, click `Download dataset.txt`.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies comparing plant and pollinator richness between preserved sites and sites disturbed by people, for example through farming or fragmentation.

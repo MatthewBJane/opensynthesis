@@ -1,6 +1,6 @@
 ---
 title: 'Schulte et al. (2024)'
-subtitle: 'Internet- and mobile-based psychological interventions for post-traumatic stress symptoms in youth: a systematic review and meta-analysis'
+subtitle: 'Internet- and mobile-based psychological interventions for post-traumatic stress symptoms in youth: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Schulte, C'
@@ -19,10 +19,17 @@ tags:
 - 'PTSD'
 - 'Children'
 - 'Intervention'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `MathiasHarrer/meta-ptsd-adol-v1.1.zip`.'
+  - 'Unzip it and open `data.xlsx` in the `data` folder.'
+  files:
+  - name: 'data.xlsx'
+    about: 'Means, SDs and sample sizes by trial'
+  - name: 'data_es.xlsx'
+    about: 'Same data plus calculated effect sizes'
 ---
 
 **SUMMARY:** Trials of internet and mobile psychological interventions for young people aged 25 or under exposed to traumatic events, measuring post-traumatic stress symptoms.
-
-**NOTE:** The data are in the "data" folder of a zip file.
 
 **DATA:** Data on Zenodo.

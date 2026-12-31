@@ -1,6 +1,6 @@
 ---
 title: 'Nugroho et al. (2021)'
-subtitle: 'Optimal use of tocilizumab for severe and critical COVID-19: a systematic review and meta-analysis'
+subtitle: 'Optimal use of tocilizumab for severe and critical COVID-19: A systematic review and meta-analysis'
 date: 2021/01/01
 authors:
 - 'Nugroho, C W'
@@ -23,10 +23,19 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'COVID-19'
+download:
+  steps:
+  - 'Click Download.'
+  - 'Unzip it and open `TCZ_for_COVID-19.csv`.'
+  files:
+  - name: 'TCZ_for_COVID-19.csv'
+    about: 'Main study data behind the analyses'
+  - name: 'TCZ_for_COVID-19__update_.rm5'
+    about: 'Updated RevMan file of the analyses'
 ---
 
 **SUMMARY:** Retrospective studies, one prospective study and two trials comparing tocilizumab with standard care in severe or critical COVID-19, measuring death and hospital stay.
 
-**NOTE:** Data are inside a zip file; mean differences were used for time outcomes.
+**NOTE:** Mean differences were used for time outcomes.
 
 **DATA:** Data on Figshare (CC BY 4.0).
