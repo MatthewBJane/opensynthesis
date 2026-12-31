@@ -1,0 +1,28 @@
+---
+title: 'Armour et al. (2019)'
+subtitle: 'Acupuncture for depression: A systematic review and meta-analysis'
+date: 2019/01/01
+authors:
+- 'Armour, M'
+- 'Smith, C'
+- 'Wang, L'
+- 'Naidoo, D'
+- 'Yang, G'
+- 'MacPherson, H'
+- 'Lee, M'
+- 'Hay, P'
+journal: 'Journal of Clinical Medicine'
+paper_url: 'https://doi.org/10.3390/jcm8081140'
+data_url: 'https://rdrr.io/cran/jarbes/man/acupuncture.html'
+effect_size: 'Standardized mean difference'
+count: 29
+count_type: studies
+tags:
+- 'Medicine'
+- 'Depression'
+- 'Alternative Medicine'
+---
+
+**SUMMARY:** Clinical trials of acupuncture for major depressive disorder compared with usual care, sham or medication, with severity of depression.
+
+**DATA:** `acupuncture` in the R package [jarbes](https://rdrr.io/cran/jarbes/man/acupuncture.html) (GPL).
