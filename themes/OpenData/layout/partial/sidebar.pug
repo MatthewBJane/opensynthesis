@@ -1,4 +1,5 @@
-aside
+//- On phones, only the home page keeps the description, so that other pages start higher up
+aside(class=is_home() ? false : 'inner')
   a.home(href=url_for('/'))
     img(src=url_for(theme.logo), alt="", width="168", height="176")
     span= config.title
