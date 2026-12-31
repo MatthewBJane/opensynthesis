@@ -1,0 +1,29 @@
+---
+title: 'Lundgren et al. (2026)'
+subtitle: 'Native and introduced megafauna have convergent effects on animals and ecosystems: a meta-analysis'
+date: 2026/01/01
+authors:
+- 'Lundgren, E J'
+- 'Nakagawa, S'
+- 'Trepel, J'
+- 'Raymond, S'
+- 'le Roux, E'
+- 'Wooster, E I F'
+- 'Svenning, J'
+journal: 'Nature Communications'
+paper_url: 'https://doi.org/10.1038/s41467-026-76981-8'
+data_url: 'https://doi.org/10.5281/zenodo.20261849'
+effect_size: 'Standardized mean difference'
+count: 235
+count_type: studies
+tags:
+- 'Ecology'
+- 'Biodiversity'
+- 'Invasive Species'
+---
+
+**SUMMARY:** Studies measuring how native, introduced and invasive large herbivores affect other animals, soils and ecosystem processes.
+
+**NOTE:** The download is a single 1.1 GB zip with data and code.
+
+**DATA:** Data on Zenodo (CC BY 4.0).
