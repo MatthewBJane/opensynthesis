@@ -1,0 +1,29 @@
+---
+title: 'Nowbar et al. (2014)'
+subtitle: 'Discrepancies in autologous bone marrow stem cell trials and enhancement of ejection fraction (DAMASCENE): weighted regression and meta-analysis'
+date: 2014/01/01
+authors:
+- 'Nowbar, A N'
+- 'Mielewczik, M'
+- 'Karavassilis, M'
+- 'Dehbi, H M'
+- 'Shun-Shin, M J'
+- 'Jones, S'
+- 'Howard, J P'
+- 'Cole, G D'
+- 'Francis, D P'
+- 'DAMASCENE writing group'
+journal: 'BMJ'
+paper_url: 'https://doi.org/10.1136/bmj.g2688'
+data_url: 'https://rdrr.io/cran/jarbes/man/stemcells.html'
+effect_size: 'Mean difference'
+count: 31
+count_type: studies
+tags:
+- 'Medicine'
+- 'Cardiology'
+---
+
+**SUMMARY:** Randomized trials of bone marrow stem cells for heart disease, recording change in left ventricular ejection fraction and discrepancies in the trial reports.
+
+**DATA:** `stemcells` in the R package [jarbes](https://rdrr.io/cran/jarbes/man/stemcells.html) (GPL).
