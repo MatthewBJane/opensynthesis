@@ -7,6 +7,17 @@ block content
   h1.hidden Datasets
   form#filter(hidden)
     input#q(type="search", enterkeyhint="search", aria-label="Search datasets", placeholder="Search by title, author or keyword")
+    - var categories = keyword_categories()
+    select#category(aria-label="Category")
+      option(value="") All categories
+      each c in categories
+        option(value=c.name)= c.name + ' (' + c.count + ')'
+    select#keyword(aria-label="Keyword")
+      option(value="") All keywords
+      each c in categories
+        optgroup(label=c.name)
+          each t in c.keywords
+            option(value=t.name)= t.name + ' (' + t.length + ')'
     select#type(aria-label="Effect size type")
       option(value="") All effect size types
       each t in types

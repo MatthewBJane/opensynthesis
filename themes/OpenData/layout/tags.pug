@@ -4,15 +4,24 @@ block site_title
   != 'Keywords · ' + config.title
 
 block content
-  .text
-    h1 Keywords
-    ul.tags
-      each t in site.tags.toArray().filter(t => t.length).sort((a, b) => a.name.localeCompare(b.name))
-        li
-          a(href=url_for(t.path))
-            each part, i in t.name.split('/')
-              if i
-                | /
-                wbr
-              = part
-          = ' ' + t.length
+  h1 Keywords
+  p.meta
+    | Each keyword sits under a larger category. You can also see them on the 
+    a(href=url_for('map/')) map
+    | .
+  each c in keyword_categories()
+    section.category
+      h2
+        a(href=url_for('/') + '?category=' + encodeURIComponent(c.name))= c.name
+        = ' '
+        span= c.count + (c.count === 1 ? ' dataset' : ' datasets')
+      ul.tags
+        each t in c.keywords
+          li
+            a(href=url_for(t.path))
+              each part, i in t.name.split('/')
+                if i
+                  | /
+                  wbr
+                = part
+            = ' ' + t.length
