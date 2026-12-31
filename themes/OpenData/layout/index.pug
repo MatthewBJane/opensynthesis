@@ -6,7 +6,7 @@ block content
   - var types = [...new Set(site.posts.map(p => p.effect_size).filter(Boolean))].sort()
   h1.hidden Datasets
   form#filter(hidden)
-    input#q(type="search", aria-label="Search datasets", placeholder="Search by title, author or keyword")
+    input#q(type="search", enterkeyhint="search", aria-label="Search datasets", placeholder="Search by title, author or keyword")
     select#type(aria-label="Effect size type")
       option(value="") All effect size types
       each t in types

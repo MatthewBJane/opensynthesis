@@ -39,7 +39,8 @@
   $('filter').hidden = false;
   q.addEventListener('input', change);
   type.addEventListener('change', change);
-  $('filter').addEventListener('submit', e => e.preventDefault());
+  // The list is already filtered, so submitting only puts a phone's keyboard away
+  $('filter').addEventListener('submit', e => { e.preventDefault(); q.blur(); });
   more.addEventListener('click', () => { limit += STEP; draw(); });
   draw();
 }
