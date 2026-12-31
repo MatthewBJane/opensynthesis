@@ -1,0 +1,24 @@
+---
+title: 'Stadler et al. (2015)'
+subtitle: 'Complex problem solving and intelligence: A meta-analysis'
+date: 2015/01/01
+authors:
+- 'Stadler, M'
+- 'Becker, N'
+- 'Gödker, M'
+- 'Leutner, D'
+- 'Greiff, S'
+journal: 'Intelligence'
+paper_url: 'https://doi.org/10.1016/j.intell.2015.09.005'
+data_url: 'https://rdrr.io/cran/metaSEM/man/Stadler15.html'
+effect_size: 'Correlation'
+count: 47
+count_type: studies
+tags:
+- 'Psychology'
+- 'Intelligence'
+---
+
+**SUMMARY:** Studies correlating performance on complex problem solving tasks with measures of intelligence.
+
+**DATA:** `Stadler15` in the R package [metaSEM](https://rdrr.io/cran/metaSEM/man/Stadler15.html) (GPL).

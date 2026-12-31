@@ -1,0 +1,27 @@
+---
+title: 'Roberts et al. (2007)'
+subtitle: 'A systematic review and meta-analysis of set-shifting ability in eating disorders'
+date: 2007/01/01
+authors:
+- 'Roberts, M E'
+- 'Tchanturia, K'
+- 'Stahl, D'
+- 'Southgate, L'
+- 'Treasure, J'
+journal: 'Psychological Medicine'
+paper_url: 'https://doi.org/10.1017/s0033291707009877'
+data_url: 'https://rdrr.io/cran/metamisc/man/Roberts.html'
+effect_size: 'Standardized mean difference'
+count: 14
+count_type: studies
+tags:
+- 'Psychology'
+- 'Mental Health'
+- 'Executive Functions'
+---
+
+**SUMMARY:** Studies comparing people with eating disorders and healthy controls on set-shifting tasks.
+
+**NOTE:** The file holds only effect sizes and standard errors.
+
+**DATA:** `Roberts` in the R package [metamisc](https://rdrr.io/cran/metamisc/man/Roberts.html) (GPL).
