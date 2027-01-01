@@ -22,7 +22,9 @@ block content
       option(value="") All effect size types
       each t in types
         option= t
-  p#count(role="status")= site.posts.length + ' datasets'
+  .results
+    p#count(role="status")= site.posts.length + ' datasets'
+    button#csv(type="button", hidden) Download CSV
   #entries
     +entries(page.posts)
   button#more(type="button", hidden) Show more
