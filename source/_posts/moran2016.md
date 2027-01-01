@@ -26,4 +26,4 @@ download:
 
 **NOTE:** Effect sizes are log odds ratios with men as the reference. Study details are in a separate file, S2 Table (https://doi.org/10.1371/journal.pone.0164541.s005).
 
-**DATA:** Data in the journal's supporting files (CC BY).
+**DATA:** Data in the journal's supporting files (CC0).

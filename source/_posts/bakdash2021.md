@@ -1,7 +1,8 @@
 ---
-title: 'Bakdash et al. (2021)'
+title: 'Bakdash et al. (2022)'
 subtitle: 'The validity of situation awareness for performance: A meta-analysis'
-date: 2021/01/01
+permalink: bakdash-et-al-2021/
+date: 2022/01/01
 authors:
 - 'Bakdash, J Z'
 - 'Marusich, L R'
@@ -34,6 +35,6 @@ download:
 
 **SUMMARY:** Associations between situation awareness and task performance, for example in simulated driving and air traffic control. The effects come from 77 papers.
 
-**NOTE:** A preprint abstract of the paper mentions 241 effects; the count here is the one in the dataset.
+**NOTE:** The 77 papers report 79 studies.
 
 **DATA:** `dat.bakdash2021` in the R package [metadat](https://wviechtb.github.io/metadat/).

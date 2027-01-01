@@ -9,7 +9,7 @@ journal: 'British Journal of Dermatology'
 paper_url: 'https://doi.org/10.1111/bjd.12343'
 data_url: 'https://rdrr.io/cran/NMAoutlier/man/Gupta2013.html'
 effect_size: 'Odds ratio'
-count: 32
+count: 35
 count_type: studies
 tags:
 - 'Medicine'
@@ -28,6 +28,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing treatments for actinic keratosis by the number of participants with complete clearance.
 
-**NOTE:** Data are treatment contrasts, not arm-level counts.
+**NOTE:** Data are treatment contrasts, not arm-level counts. The file has 35 studies; the paper counts 32 publications.
 
 **DATA:** `Gupta2013` in the R package [NMAoutlier](https://rdrr.io/cran/NMAoutlier/man/Gupta2013.html) (GPL).

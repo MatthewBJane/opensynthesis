@@ -25,4 +25,6 @@ download:
 
 **SUMMARY:** Studies of ischemic stroke patients relating blood levels of NT-proBNP to death, functional outcome, and neurological outcome.
 
+**NOTE:** 24 is the number of studies in the review; the number pooled differs by analysis.
+
 **DATA:** Data in the journal's supporting files (CC BY).

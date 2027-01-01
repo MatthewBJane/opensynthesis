@@ -30,6 +30,6 @@ download:
 
 **SUMMARY:** Studies correlating general mental ability with organizational citizenship behavior at work.
 
-**NOTE:** The dataset is an updated version covering citizenship behavior, obtained from the first author, so its row count may differ from the paper.
+**NOTE:** The dataset is an updated version obtained from the first author. It covers citizenship behavior only.
 
 **DATA:** `data_r_gonzalezmule_2014` in the R package [psychmeta](https://rdrr.io/cran/psychmeta/man/data_r_gonzalezmule_2014.html) (GPL).

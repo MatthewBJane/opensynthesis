@@ -13,7 +13,7 @@ journal: 'Hepatology'
 paper_url: 'https://doi.org/10.1002/hep.23485'
 data_url: 'https://rdrr.io/cran/metaSurvival/man/exampleData.html'
 effect_size: 'Proportion'
-count: 30
+count: 27
 count_type: studies
 tags:
 - 'Medicine'
@@ -33,6 +33,6 @@ download:
 
 **SUMMARY:** Placebo or no-treatment arms of randomized trials in hepatocellular carcinoma, with survival rates over time.
 
-**NOTE:** Survival rates were read from published curves at many time points per study; the documentation does not state how many studies the file holds.
+**NOTE:** Survival rates were read from published curves at many time points per study; the file covers 27 of the paper's 30 studies.
 
 **DATA:** `exampleData` in the R package [metaSurvival](https://rdrr.io/cran/metaSurvival/man/exampleData.html) (MIT + file LICENSE).

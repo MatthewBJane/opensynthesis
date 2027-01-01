@@ -67,6 +67,6 @@ download:
 
 **SUMMARY:** Randomized trials in people and experiments in animals testing TAAR1 agonist drugs, measuring psychosis symptoms, hyperlocomotion, and adverse events.
 
-**NOTE:** This link has the human trials; the animal data are at https://doi.org/10.5281/zenodo.24124403. The counts are for version 1; version 2, published in December 2026, covers 14 trials and 23 animal studies.
+**NOTE:** This link has the human trials; the animal data are at https://doi.org/10.5281/zenodo.24124403. The count is for version 1; version 2, published in December 2026, covers 14 trials and 23 animal studies.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

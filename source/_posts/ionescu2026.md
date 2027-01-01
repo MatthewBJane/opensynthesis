@@ -35,4 +35,6 @@ download:
 
 **SUMMARY:** Studies of social interventions in low- and middle-income countries, measuring depressive symptoms in intervention and control groups.
 
-**NOTE:** The full review covers 83 studies.**DATA:** Data in the journal's supporting files (CC BY).
+**NOTE:** The full review covers 83 studies.
+
+**DATA:** Data in the journal's supporting files (CC BY).

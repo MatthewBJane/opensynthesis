@@ -12,7 +12,7 @@ journal: 'Neuroscience and Biobehavioral Reviews'
 paper_url: 'https://doi.org/10.1016/j.neubiorev.2015.09.017'
 data_url: 'https://rdrr.io/cran/metaviz/man/brainvol.html'
 effect_size: 'Correlation'
-count: 83
+count: 60
 count_type: studies
 tags:
 - 'Psychology'
@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Studies correlating brain volume with full-scale IQ in healthy participants.
 
-**NOTE:** The dataset covers only healthy samples with full-scale IQ.
+**NOTE:** The dataset covers only healthy samples with full-scale IQ. It has 83 samples from 60 of the paper's 88 studies.
 
 **DATA:** `brainvol` in the R package [metaviz](https://rdrr.io/cran/metaviz/man/brainvol.html) (GPL).

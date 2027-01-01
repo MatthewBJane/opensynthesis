@@ -13,7 +13,7 @@ authors:
 - 'Wilson, S J'
 journal: 'AERA Open'
 paper_url: 'https://doi.org/10.1177/2332858418791991'
-data_url: 'https://www.openicpsr.org/openicpsr/project/109061/version/V1/view'
+data_url: 'https://doi.org/10.3886/E109061V1'
 effect_size: Standardized mean difference
 count: 96
 count_type: studies
@@ -23,11 +23,11 @@ tags:
 - Intervention
 download:
   steps:
-  - 'Log in to openICPSR (free account).'
-  - 'Click Download this project.'
+  - 'Log in to ICPSR (free account).'
+  - 'Download the project.'
   - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies of science education programs, with features such as the type of program, who developed the test and the students' ages.
 
-**DATA:** Data and syntax on openICPSR.
+**DATA:** Data and syntax on ICPSR.

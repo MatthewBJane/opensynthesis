@@ -25,6 +25,6 @@ download:
 
 **SUMMARY:** Studies of cooperatively breeding birds comparing how much female and male helpers contribute to feeding young.
 
-**NOTE:** Effect sizes are in Table S2 of the workbook; species demographic data are in Table S3.
+**NOTE:** Table S2 of the workbook gives means, variances and sample sizes for female and male helpers, not computed effect sizes. Species demographic data are in Table S3.
 
 **DATA:** Data on Dryad (CC0).

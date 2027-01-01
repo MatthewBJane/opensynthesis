@@ -41,4 +41,4 @@ download:
 
 **SUMMARY:** Randomized trials comparing drug treatments for severe melioidosis or eradication therapy, measuring hospital mortality, recurrence, drug discontinuation, and adverse events.
 
-**DATA:** Data in the journal's supporting files (CC BY).
+**DATA:** Data in the journal's supporting files (CC0).

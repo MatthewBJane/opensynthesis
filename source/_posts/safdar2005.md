@@ -30,6 +30,6 @@ download:
 
 **SUMMARY:** Studies of how accurately eight laboratory methods diagnose bloodstream infection caused by intravascular devices such as catheters.
 
-**NOTE:** 78 rows, one per study result. A correction to the paper was published in 2005.
+**NOTE:** 78 rows, one per study result. The file labels seven methods and has no separate label for quantitative catheter culture. A correction to the paper was published in 2005.
 
 **DATA:** `safdar05` in the R package [bamdit](https://rdrr.io/cran/bamdit/man/safdar05.html) (GPL).

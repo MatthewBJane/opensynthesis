@@ -9,7 +9,7 @@ authors:
 - 'Raymond, S'
 - 'le Roux, E'
 - 'Wooster, E I F'
-- 'Svenning, J'
+- 'Svenning, J C'
 journal: 'Nature Communications'
 paper_url: 'https://doi.org/10.1038/s41467-026-76981-8'
 data_url: 'https://doi.org/10.5281/zenodo.20261849'

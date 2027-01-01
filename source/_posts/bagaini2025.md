@@ -23,14 +23,14 @@ tags:
 - 'Individual Participant Data'
 download:
   steps:
-  - 'Under Files, open the GitHub storage, then `analysis` and `output`.'
-  - 'Open `convergent_val` or `temp_stability` and download the file you need.'
-  - 'Open `.rds` files in R with `readRDS()`.'
+  - 'Under Files, open the GitHub storage, then `processing` and `output`.'
+  - 'Open `temp_stability` or `convergent_val` and click the file you need.'
+  - 'Click Download.'
   files:
-  - name: '`convergent_val` files starting `cor_mat_`'
+  - name: '`complete_intercor.csv` in `convergent_val`'
     about: 'Correlations between different risk preference measures'
-  - name: '`temp_stability` files ending `.rds`'
-    about: 'Fitted R models of temporal stability'
+  - name: '`complete_retest.csv` in `temp_stability`'
+    about: 'Test-retest correlations for each measure'
   - name: '`main_data_files_codebook.xlsx`'
     about: 'Codebook for the main data files'
 ---

@@ -27,7 +27,7 @@ download:
   - name: 'Files with `unadjusted effect`'
     about: 'Unadjusted effects, one file per outcome'
   - name: 'Files with `_adjusted`'
-    about: 'Adjusted effects, one file per outcome'
+    about: 'Adjusted effects, one or two files per outcome'
 ---
 
 **SUMMARY:** Longitudinal studies relating bullying perpetration in childhood and adolescence to later popularity, acceptance, rejection and social preference among peers.

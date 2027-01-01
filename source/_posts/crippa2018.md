@@ -33,6 +33,6 @@ download:
 
 **SUMMARY:** Cohort and case-control studies of red meat intake and the risk of bladder cancer.
 
-**NOTE:** 74 rows, one per intake level; red meat only, not processed meat.
+**NOTE:** 51 rows, one per intake level, from 12 of the paper's 13 studies; red meat only, not processed meat.
 
 **DATA:** `red_bc` in the R package [dosresmeta](https://rdrr.io/cran/dosresmeta/man/red_bc.html) (GPL).

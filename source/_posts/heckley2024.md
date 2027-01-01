@@ -25,4 +25,6 @@ download:
 
 **SUMMARY:** Studies of 64 Neotropical bat species reporting virus prevalence or seroprevalence, combined with satellite measures of habitat degradation.
 
+**NOTE:** The file has 508 of the 588 records, from 15 of the 16 studies, because one author asked that their data not be shared.
+
 **DATA:** Data on Dryad (CC0).

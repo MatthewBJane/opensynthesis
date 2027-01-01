@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Randomized trials of ovulation suppression drugs in subfertile women with endometriosis, measuring pregnancy.
 
-**NOTE:** The dataset has only log odds ratios and variances, without study names.
+**NOTE:** The dataset has 11 of the review's 24 trials, with only log odds ratios and variances and no study names.
 
 **DATA:** `dat.hughes` in the R package [altmeta](https://rdrr.io/cran/altmeta/man/dat.hughes.html) (GPL).

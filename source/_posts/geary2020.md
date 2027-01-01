@@ -24,7 +24,7 @@ download:
   - 'Under Data files, click each file you need.'
   files:
   - name: 'metaanalysisdata_Geary_etal_JournalofAnimalEcology.csv'
-    about: 'Main data used in the meta-analysis'
+    about: 'Data from all 160 reviewed studies'
   - name: 'firedetailsdata_Geary_etal_JournalofAnimalEcology.csv'
     about: 'Details about the fires in studies'
 ---

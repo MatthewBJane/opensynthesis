@@ -1,7 +1,8 @@
 ---
-title: Burnette et al. (2022)
+title: 'Burnette et al. (2023)'
 subtitle: 'A systematic review and meta-analysis of growth mindset interventions: For whom, how, and why might such interventions work?'
-date: 2022/01/01
+permalink: burnette-et-al-2022/
+date: 2023/01/01
 authors:
 - Burnette, Jeni L
 - Billingsley, Joseph
@@ -14,7 +15,7 @@ journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000368
 data_url: https://osf.io/2fgey/
 effect_size: Standardized mean difference
-count: 55
+count: 53
 count_type: studies
 tags:
 - Growth Mindset

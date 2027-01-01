@@ -12,7 +12,7 @@ journal: 'JAMA'
 paper_url: 'https://doi.org/10.1001/jama.281.3.261'
 data_url: 'https://rdrr.io/cran/rmeta/man/catheter.html'
 effect_size: 'Odds ratio'
-count: 12
+count: 15
 count_type: studies
 tags:
 - 'Medicine'
@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing antiseptic-impregnated with standard central venous catheters on catheter colonization and bloodstream infection.
 
-**NOTE:** The dataset lists 16 trials; the paper pooled 12 for colonization and 11 for bloodstream infection.
+**NOTE:** The dataset lists 15 trials (the documentation says 16); the paper pooled 12 for colonization and 11 for bloodstream infection.
 
 **DATA:** `catheter` in the R package [rmeta](https://rdrr.io/cran/rmeta/man/catheter.html) (GPL).

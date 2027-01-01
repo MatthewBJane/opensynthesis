@@ -13,7 +13,7 @@ journal: 'Hepatology'
 paper_url: 'https://doi.org/10.1002/hep.24385'
 data_url: 'https://rdrr.io/cran/bayesmeta/man/GoralczykEtAl2011.html'
 effect_size: 'Risk ratio'
-count: 18
+count: 19
 count_type: studies
 tags:
 - 'Medicine'
@@ -30,7 +30,7 @@ download:
   - 'To save it as a spreadsheet, run `write.csv(GoralczykEtAl2011, "GoralczykEtAl2011.csv")`.'
 ---
 
-**SUMMARY:** Controlled studies of adult liver transplant recipients with or without interleukin-2 receptor antagonists, measuring rejection, graft loss, death and side effects.
+**SUMMARY:** Controlled studies of adult liver transplant recipients with or without interleukin-2 receptor antagonists, measuring acute rejection, steroid-resistant rejection and death.
 
 **NOTE:** The dataset has event counts per group for 19 studies, while the paper's abstract reports 18.
 

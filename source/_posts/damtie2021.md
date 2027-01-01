@@ -26,6 +26,6 @@ download:
 
 **SUMMARY:** Studies of women of reproductive age in Ethiopia measuring the share with short birth spacing and associated factors.
 
-**NOTE:** Associated factors were analyzed as odds ratios.
+**NOTE:** In 2025 the journal's editors published a note of concern about this article's authorship and publication criteria. Associated factors were analyzed as odds ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

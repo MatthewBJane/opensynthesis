@@ -33,6 +33,6 @@ download:
 
 **SUMMARY:** Studies of people with SARS-CoV-2 infection giving the share of RT-PCR tests positive by day since symptom onset.
 
-**NOTE:** The file has 410 rows by study and day, not one row per study.
+**NOTE:** The file has 409 rows by study, test, and day. It adds one study to the 7 pooled in the paper.
 
 **DATA:** `fnrpcr` in the R package [jarbes](https://rdrr.io/cran/jarbes/man/fnrpcr.html) (GPL).

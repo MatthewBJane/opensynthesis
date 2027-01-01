@@ -29,6 +29,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing cognitive behavioral or acceptance- and mindfulness-based treatments with control conditions in adults with bodily distress, measuring somatic symptoms.
 
-**NOTE:** The authors' original data are at https://osf.io/zhk3s/.
+**NOTE:** The database lists 72 of the 74 studies in the paper. The authors' original data are at https://osf.io/zhk3s/.
 
 **DATA:** Data on Metapsy (ODC-By 1.0).

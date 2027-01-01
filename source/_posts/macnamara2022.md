@@ -1,7 +1,8 @@
 ---
-title: Macnamara and Burgoyne (2022)
+title: 'Macnamara and Burgoyne (2023)'
 subtitle: 'Do growth mindset interventions impact students’ academic achievement? A systematic review and meta-analysis with recommendations for best practices'
-date: 2022/01/01
+permalink: macnamara-and-burgoyne-2022/
+date: 2023/01/01
 authors:
 - Macnamara, Brooke N
 - Burgoyne, Alexander P

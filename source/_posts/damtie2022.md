@@ -37,6 +37,6 @@ download:
 
 **SUMMARY:** Cross-sectional studies in Ethiopia measuring the share of people living with HIV who report HIV risk behavior, and associated factors.
 
-**NOTE:** Associated factors were analyzed as odds ratios.
+**NOTE:** In 2025 the journal's editors published a note of concern about this article's authorship and publication criteria. Associated factors were analyzed as odds ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

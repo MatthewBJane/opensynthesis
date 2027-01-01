@@ -12,7 +12,7 @@ journal: 'Multiple Sclerosis Journal'
 paper_url: 'https://doi.org/10.1177/1352458518794063'
 data_url: 'https://rdrr.io/cran/bayesmeta/man/NicholasEtAl2019.html'
 effect_size: 'Proportion'
-count: 43
+count: 28
 count_type: studies
 tags:
 - 'Medicine'
@@ -31,6 +31,6 @@ download:
 
 **SUMMARY:** Randomized trials in progressive multiple sclerosis, with the proportion of placebo patients whose disability progressed within 24 months.
 
-**NOTE:** The dataset covers the 28 of 43 studies with disability progression percentages.
+**NOTE:** The paper includes 43 studies; the dataset covers the 28 with disability progression percentages.
 
 **DATA:** `NicholasEtAl2019` in the R package [bayesmeta](https://rdrr.io/cran/bayesmeta/man/NicholasEtAl2019.html) (GPL).

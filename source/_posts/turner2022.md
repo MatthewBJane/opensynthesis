@@ -34,4 +34,4 @@ download:
 
 **SUMMARY:** Placebo-controlled trials of four newer antidepressants, with effects taken from both FDA reviews and the matching journal articles.
 
-**DATA:** Data in the journal's supporting files (CC BY).
+**DATA:** Data in the journal's supporting files (CC0).

@@ -36,4 +36,4 @@ download:
 
 **NOTE:** The package data cover 52 studies, only part of the paper's data.
 
-**DATA:** Data at the linked page (GPL).
+**DATA:** `personality` in the R package [jarbes](https://www.rdocumentation.org/packages/jarbes/versions/2.5.0/topics/personality) (GPL).

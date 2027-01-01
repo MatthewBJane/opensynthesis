@@ -29,6 +29,6 @@ download:
   - 'To save it as a spreadsheet, run `write.csv(dat.laopaiboon2015, "dat.laopaiboon2015.csv")`.'
 ---
 
-**SUMMARY:** Trials of azithromycin versus amoxycillin for acute lower respiratory tract infections, with treatment failures.
+**SUMMARY:** Trials of azithromycin versus amoxicillin, with or without clavulanic acid, for acute lower respiratory tract infections, with treatment failures.
 
 **DATA:** `dat.laopaiboon2015` in the R package [metadat](https://wviechtb.github.io/metadat/).

@@ -11,7 +11,7 @@ journal: 'The Journals of Gerontology: Series B'
 paper_url: 'https://doi.org/10.1093/geronb/gbaa005'
 data_url: 'https://rdrr.io/cran/psymetadata/man/maldonado2020.html'
 effect_size: 'Standardized mean difference'
-count: 401
+count: 431
 count_type: studies
 tags:
 - 'Psychology'

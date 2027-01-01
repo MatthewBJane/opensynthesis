@@ -15,7 +15,7 @@ journal: 'eBioMedicine'
 paper_url: 'https://doi.org/10.1016/j.ebiom.2026.106307'
 data_url: 'https://doi.org/10.6084/m9.figshare.32145175'
 effect_size: 'Prevalence ratio'
-count: 11
+count: 10
 count_type: studies
 tags:
 - 'Medicine'
@@ -27,6 +27,6 @@ download:
 
 **SUMMARY:** Trials and observational studies comparing menstrual cup users with users of other menstrual products on laboratory-confirmed infections and the vaginal microbiome.
 
-**NOTE:** One of the 11 studies lacked enough quantitative data for meta-analysis.
+**NOTE:** The review included 11 studies; one lacked enough quantitative data for meta-analysis.
 
 **DATA:** Data on Figshare (CC BY 4.0).

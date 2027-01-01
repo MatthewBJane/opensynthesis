@@ -1,7 +1,8 @@
 ---
-title: Sparacio et al. (2023)
+title: 'Sparacio et al. (2021)'
 subtitle: 'Stress regulation via self-administered mindfulness and biofeedback interventions in adults: A pre-registered meta-analysis'
-date: 2023/01/01
+permalink: sparacio-et-al-2023/
+date: 2021/01/01
 authors:
 - Sparacio, Alessandro
 - Ropovik, Ivan

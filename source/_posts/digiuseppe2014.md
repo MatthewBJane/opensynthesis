@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Case-control and cohort studies reporting the risk of rheumatoid arthritis at different levels of fish consumption.
 
-**NOTE:** The file has 22 rows, one per exposure level.
+**NOTE:** The file has 22 rows, one per exposure level, from 6 of the paper's 7 studies.
 
 **DATA:** `fish_ra` in the R package [dosresmeta](https://rdrr.io/cran/dosresmeta/man/fish_ra.html) (GPL).

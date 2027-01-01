@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Deaths in trials of treatments for chronic obstructive pulmonary disease.
 
-**NOTE:** The paper is a tutorial on network meta-analysis that uses these data as an example.
+**NOTE:** The paper is a tutorial on network meta-analysis. Its example uses five trials; the dataset has death counts from the three that report them, without hazard ratios.
 
 **DATA:** `dat.woods2010` in the R package [metadat](https://wviechtb.github.io/metadat/).

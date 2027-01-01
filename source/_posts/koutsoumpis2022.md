@@ -13,7 +13,7 @@ journal: Psychological Bulletin
 paper_url: https://doi.org/10.1037/bul0000381
 data_url: https://osf.io/7vszn/
 effect_size: Correlation
-count: 26
+count: 31
 count_type: studies
 tags:
 - Personality

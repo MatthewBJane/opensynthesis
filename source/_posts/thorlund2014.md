@@ -35,6 +35,6 @@ download:
 
 **SUMMARY:** Randomized trials of seven triptans for acute migraine, measuring freedom from headache two hours after treatment.
 
-**NOTE:** 181 rows, one per trial arm, with counts rather than computed odds ratios.
+**NOTE:** The dataset holds 70 of the paper's 74 trials. It has 182 rows, one per trial arm, with counts rather than computed odds ratios.
 
 **DATA:** `triptans` in the R package [MBNMAdose](https://rdrr.io/cran/MBNMAdose/man/triptans.html) (GPL).

@@ -31,6 +31,6 @@ download:
 
 **SUMMARY:** Studies of high-intensity interval training in schools, measuring body composition, fitness, and cardiometabolic health in children and adolescents.
 
-**NOTE:** Waist circumference, body fat, resting heart rate, and insulin resistance are pooled as mean differences.
+**NOTE:** Waist circumference, body fat, resting heart rate, and insulin resistance are pooled as mean differences. The review covers 42 studies, but not all of them were pooled.
 
 **DATA:** Data in the journal's supporting files (CC BY).

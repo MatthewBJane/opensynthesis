@@ -16,7 +16,7 @@ journal: 'Cochrane Database of Systematic Reviews'
 paper_url: 'https://doi.org/10.1002/14651858.cd002137'
 data_url: 'https://rdrr.io/cran/pcnetmeta/man/dietaryfat.html'
 effect_size: 'Rate ratio'
-count: 27
+count: 10
 count_type: studies
 tags:
 - 'Medicine'

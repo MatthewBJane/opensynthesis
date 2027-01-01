@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Prospective studies of milk intake and death from any cause.
 
-**NOTE:** 50 rows, one per intake level; all-cause mortality only.
+**NOTE:** 56 rows, one per intake level, from 11 of the paper's 12 studies; all-cause mortality only.
 
 **DATA:** `milk_mort` in the R package [dosresmeta](https://rdrr.io/cran/dosresmeta/man/milk_mort.html) (GPL).

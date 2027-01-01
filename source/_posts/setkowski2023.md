@@ -39,6 +39,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing psychotherapies for borderline personality disorder with control conditions, measuring symptom severity and suicidal behavior after treatment.
 
-**NOTE:** The database covers comparisons with control groups only; suicidal behavior is analyzed as risk ratios.
+**NOTE:** The database has 34 of the 43 studies in the paper because it covers only comparisons with control groups; suicidal behavior is analyzed as risk ratios.
 
 **DATA:** Data on Metapsy (ODC-By v1.0).

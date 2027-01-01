@@ -29,4 +29,6 @@ download:
 
 **SUMMARY:** Experiments in which participants listed few or many examples and then made a judgment, with subjective ease measured as a mediator.
 
+**NOTE:** The file has 582 rows from 142 papers and does not number the 263 studies.
+
 **DATA:** `Weingarten2018` in the R package [RoBMA](https://rdrr.io/cran/RoBMA/man/Weingarten2018.html) (GPL).
