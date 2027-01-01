@@ -1,6 +1,6 @@
 ---
 title: 'Schafft et al. (2021)'
-subtitle: 'Ecological impacts of water-based recreational activities on freshwater ecosystems: a global meta-analysis'
+subtitle: 'Ecological impacts of water-based recreational activities on freshwater ecosystems: A global meta-analysis'
 date: 2021/01/01
 authors:
 - 'Schafft, M'

@@ -1,6 +1,6 @@
 ---
 title: 'Zhang et al. (2019)'
-subtitle: 'Invasive plants differentially affect soil biota through litter and rhizosphere pathways: a meta-analysis'
+subtitle: 'Invasive plants differentially affect soil biota through litter and rhizosphere pathways: A meta-analysis'
 permalink: zhang2019-invasive/
 date: 2019/01/01
 authors:

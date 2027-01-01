@@ -1,6 +1,6 @@
 ---
 title: 'Dochtermann et al. (2019)'
-subtitle: 'The heritability of behavior: a meta-analysis'
+subtitle: 'The heritability of behavior: A meta-analysis'
 date: 2019/01/01
 authors:
 - 'Dochtermann, N A'

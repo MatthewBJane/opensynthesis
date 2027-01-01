@@ -1,6 +1,6 @@
 ---
 title: 'Teder and Kaasik (2023)'
-subtitle: 'Early-life food stress hits females harder than males in insects: a meta-analysis of sex differences in environmental sensitivity'
+subtitle: 'Early-life food stress hits females harder than males in insects: A meta-analysis of sex differences in environmental sensitivity'
 date: 2023/01/01
 authors:
 - 'Teder, T'

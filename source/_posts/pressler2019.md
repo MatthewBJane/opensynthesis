@@ -1,6 +1,6 @@
 ---
 title: 'Pressler et al. (2019)'
-subtitle: 'Belowground community responses to fire: meta-analysis reveals contrasting responses of soil microorganisms and mesofauna'
+subtitle: 'Belowground community responses to fire: Meta-analysis reveals contrasting responses of soil microorganisms and mesofauna'
 date: 2019/01/01
 authors:
 - 'Pressler, Y'

@@ -26,7 +26,7 @@ download:
   - name: 'Data_S1_Czarnecka_et_al..xlsx'
     about: 'Study data and effect sizes'
   - name: 'README.md'
-    about: 'Explains the columns'
+    about: 'Explains what each column means'
 ---
 
 **SUMMARY:** Laboratory and field studies compared organisms kept under artificial night light of different colors and brightness with those in dark nights.

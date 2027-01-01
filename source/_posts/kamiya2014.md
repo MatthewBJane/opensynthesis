@@ -1,6 +1,6 @@
 ---
 title: 'Kamiya et al. (2014)'
-subtitle: 'A quantitative review of MHC-based mating preference: the role of diversity and dissimilarity'
+subtitle: 'A quantitative review of MHC-based mating preference: The role of diversity and dissimilarity'
 date: 2014/01/01
 authors:
 - 'Kamiya, T'

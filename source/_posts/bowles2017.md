@@ -1,6 +1,6 @@
 ---
 title: 'Bowles et al. (2017)'
-subtitle: 'Ecological intensification and arbuscular mycorrhizas: a meta-analysis of tillage and cover crop effects'
+subtitle: 'Ecological intensification and arbuscular mycorrhizas: A meta-analysis of tillage and cover crop effects'
 date: 2017/01/01
 authors:
 - 'Bowles, T M'

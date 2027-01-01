@@ -1,6 +1,6 @@
 ---
 title: 'Slodowicz et al. (2023)'
-subtitle: 'The relative effectiveness of different grassland restoration methods: a systematic literature search and meta-analysis'
+subtitle: 'The relative effectiveness of different grassland restoration methods: A systematic literature search and meta-analysis'
 date: 2023/01/01
 authors:
 - 'Slodowicz, D'

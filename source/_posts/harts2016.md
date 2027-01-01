@@ -1,6 +1,6 @@
 ---
 title: 'Harts et al. (2016)'
-subtitle: 'Mate guarding and frequent copulation in birds: a meta-analysis of their relationship to paternity and male phenotype'
+subtitle: 'Mate guarding and frequent copulation in birds: A meta-analysis of their relationship to paternity and male phenotype'
 date: 2016/01/01
 authors:
 - 'Harts, A M F'

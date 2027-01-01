@@ -1,6 +1,6 @@
 ---
 title: 'Spring and Williams (2023)'
-subtitle: 'Influence of upwelling on coral reef benthic communities: a systematic review and meta-analysis'
+subtitle: 'Influence of upwelling on coral reef benthic communities: A systematic review and meta-analysis'
 date: 2023/01/01
 authors:
 - 'Spring, D L'

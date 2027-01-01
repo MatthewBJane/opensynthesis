@@ -1,6 +1,6 @@
 ---
 title: 'Stotz et al. (2022)'
-subtitle: 'Phenotypic plasticity and the leaf economics spectrum: plasticity is positively associated with specific leaf area'
+subtitle: 'Phenotypic plasticity and the leaf economics spectrum: Plasticity is positively associated with specific leaf area'
 date: 2022/01/01
 authors:
 - 'Stotz, G C'
@@ -26,7 +26,7 @@ download:
   - name: 'Stotz_et_al._Oikos_10.1111_oik.09342.xlsx'
     about: 'Effect sizes and traits by species'
   - name: 'README.rtf'
-    about: 'Explains the columns'
+    about: 'Explains what each column means'
 ---
 
 **SUMMARY:** Experiments grew plant species under contrasting conditions and measured how much their size, biomass allocation, leaf form and physiology changed.

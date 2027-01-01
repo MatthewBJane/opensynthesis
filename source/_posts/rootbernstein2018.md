@@ -1,6 +1,6 @@
 ---
 title: 'Root-Bernstein and Svenning (2018)'
-subtitle: 'Human paths have positive impacts on plant richness and diversity: a meta-analysis'
+subtitle: 'Human paths have positive impacts on plant richness and diversity: A meta-analysis'
 date: 2018/01/01
 authors:
 - 'Root-Bernstein, M'

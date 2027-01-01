@@ -1,6 +1,6 @@
 ---
 title: 'Moore et al. (2016)'
-subtitle: 'The predictability and magnitude of life-history divergence to ecological agents of selection: a meta-analysis in livebearing fishes'
+subtitle: 'The predictability and magnitude of life-history divergence to ecological agents of selection: A meta-analysis in livebearing fishes'
 date: 2016/01/01
 authors:
 - 'Moore, M P'

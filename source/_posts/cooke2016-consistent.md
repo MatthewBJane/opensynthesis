@@ -1,6 +1,6 @@
 ---
 title: 'Cooke and Leishman (2016)'
-subtitle: 'Consistent alleviation of abiotic stress with silicon addition: a meta-analysis'
+subtitle: 'Consistent alleviation of abiotic stress with silicon addition: A meta-analysis'
 date: 2016/01/01
 authors:
 - 'Cooke, J'

@@ -1,6 +1,6 @@
 ---
 title: 'Green (2019)'
-subtitle: 'Rarity of size-assortative mating in animals: assessing the evidence with anuran amphibians'
+subtitle: 'Rarity of size-assortative mating in animals: Assessing the evidence with anuran amphibians'
 date: 2019/01/01
 authors:
 - 'Green, D M'

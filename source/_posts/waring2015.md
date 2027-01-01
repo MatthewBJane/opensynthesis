@@ -1,6 +1,6 @@
 ---
 title: 'Waring et al. (2015)'
-subtitle: 'Pervasive and strong effects of plants on soil chemistry: a meta-analysis of individual plant ''Zinke'' effects'
+subtitle: 'Pervasive and strong effects of plants on soil chemistry: A meta-analysis of individual plant ''Zinke'' effects'
 date: 2015/01/01
 authors:
 - 'Waring, B G'

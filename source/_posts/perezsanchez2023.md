@@ -1,6 +1,6 @@
 ---
 title: 'Pérez-Sánchez et al. (2023)'
-subtitle: 'Flower strip effectiveness for pollinating insects in agricultural landscapes depends on established contrast in habitat quality: a meta-analysis'
+subtitle: 'Flower strip effectiveness for pollinating insects in agricultural landscapes depends on established contrast in habitat quality: A meta-analysis'
 date: 2023/01/01
 authors:
 - 'Pérez-Sánchez, A J'

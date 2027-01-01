@@ -1,6 +1,6 @@
 ---
 title: 'Werner and Nunn (2020)'
-subtitle: 'Effect of urban habitat use on parasitism in mammals: a meta-analysis'
+subtitle: 'Effect of urban habitat use on parasitism in mammals: A meta-analysis'
 date: 2020/01/01
 authors:
 - 'Werner, C S'

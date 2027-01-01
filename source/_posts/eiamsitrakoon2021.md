@@ -1,6 +1,6 @@
 ---
 title: 'Eiamsitrakoon et al. (2021)'
-subtitle: 'Influence of polymorphisms in the vascular endothelial growth factor gene on allograft rejection after kidney transplantation: a meta-analysis'
+subtitle: 'Influence of polymorphisms in the vascular endothelial growth factor gene on allograft rejection after kidney transplantation: A meta-analysis'
 date: 2021/01/01
 authors:
 - 'Eiamsitrakoon, T'

@@ -1,6 +1,6 @@
 ---
 title: 'Derry et al. (2019)'
-subtitle: 'Conservation through the lens of (mal)adaptation: concepts and meta-analysis'
+subtitle: 'Conservation through the lens of (mal)adaptation: Concepts and meta-analysis'
 date: 2019/01/01
 authors:
 - 'Derry, A M'

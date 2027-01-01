@@ -1,6 +1,6 @@
 ---
 title: 'Worsley et al. (2025)'
-subtitle: 'How animals discriminate between stimulus magnitudes: a meta-analysis'
+subtitle: 'How animals discriminate between stimulus magnitudes: A meta-analysis'
 date: 2025/01/01
 authors:
 - 'Worsley, M Z'

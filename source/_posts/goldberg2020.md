@@ -1,6 +1,6 @@
 ---
 title: 'Goldberg et al. (2020)'
-subtitle: 'The costs and benefits of paternal care in fish: a meta-analysis'
+subtitle: 'The costs and benefits of paternal care in fish: A meta-analysis'
 date: 2020/01/01
 authors:
 - 'Goldberg, R L'

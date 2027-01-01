@@ -1,6 +1,6 @@
 ---
 title: 'Briscoe Runquist et al. (2020)'
-subtitle: 'Context dependence of local adaptation to abiotic and biotic environments: a quantitative and qualitative synthesis'
+subtitle: 'Context dependence of local adaptation to abiotic and biotic environments: A quantitative and qualitative synthesis'
 date: 2020/01/01
 authors:
 - 'Briscoe Runquist, R D'

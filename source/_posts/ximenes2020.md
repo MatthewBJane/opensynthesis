@@ -1,6 +1,6 @@
 ---
 title: 'Ximenes et al. (2020)'
-subtitle: 'Color lures in orb-weaving spiders: a meta-analysis'
+subtitle: 'Color lures in orb-weaving spiders: A meta-analysis'
 date: 2020/01/01
 authors:
 - 'Ximenes, N G'

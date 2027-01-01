@@ -1,6 +1,6 @@
 ---
 title: 'Ruckman et al. (2024)'
-subtitle: 'Assessing the association between animal color and behavior: a meta-analysis of experimental studies'
+subtitle: 'Assessing the association between animal color and behavior: A meta-analysis of experimental studies'
 date: 2024/01/01
 authors:
 - 'Ruckman, S N'

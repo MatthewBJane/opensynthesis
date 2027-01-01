@@ -1,6 +1,6 @@
 ---
 title: 'Davis et al. (2024)'
-subtitle: 'Tamm review: a meta-analysis of thinning, prescribed fire, and wildfire effects on subsequent wildfire severity in conifer dominated forests of the Western US'
+subtitle: 'Tamm review: A meta-analysis of thinning, prescribed fire, and wildfire effects on subsequent wildfire severity in conifer dominated forests of the Western US'
 date: 2024/01/01
 authors:
 - 'Davis, K T'
