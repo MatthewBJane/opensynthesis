@@ -10,7 +10,7 @@ favicon: /images/favicon.svg
 favicon_fallback: /images/favicon.ico
 touch_icon: /images/apple-touch-icon.png
 logo: /images/logo.svg
-social_banner: /images/social-banner.png
+social_banner: /images/social-preview.png
 
 # Menu
 menu:
