@@ -36,4 +36,6 @@ download:
 
 **SUMMARY:** Randomized trials of bone marrow stem cells for heart disease, recording change in left ventricular ejection fraction and discrepancies in the trial reports.
 
+**NOTE:** The dataset holds the 31 trials in the paper's formal meta-analysis; the paper reviewed 49.
+
 **DATA:** `stemcells` in the R package [jarbes](https://rdrr.io/cran/jarbes/man/stemcells.html) (GPL).

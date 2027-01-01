@@ -31,6 +31,6 @@ download:
 
 **SUMMARY:** Trends in the abundance of fish species at 35 sampling stations on French rivers, with distances between stations.
 
-**NOTE:** Each effect is one sampling station, not a separate published study.
+**NOTE:** The count is the number of sampling stations, not published studies. Each station has three trends: for non-local, northern and non-native species.
 
 **DATA:** `dat.maire2019` in the R package [metadat](https://wviechtb.github.io/metadat/).

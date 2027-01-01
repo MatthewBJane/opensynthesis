@@ -29,6 +29,6 @@ download:
 
 **SUMMARY:** Randomized trials of drugs expected to change blood pressure soon after stroke, recording blood pressure, death, and death or disability.
 
-**NOTE:** Blood pressure outcomes are mean differences; death and disability outcomes are odds ratios.
+**NOTE:** The dataset covers only part of the review, which had data for 43 trials. Blood pressure outcomes are mean differences; death and disability outcomes are odds ratios.
 
 **DATA:** `Geeganage2010` in the R package [metavcov](https://rdrr.io/cran/metavcov/man/Geeganage2010.html) (GPL).

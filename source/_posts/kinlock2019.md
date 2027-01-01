@@ -19,7 +19,7 @@ download:
   - 'Under Data files, click `Data_PlantInteractionNetworks.csv`.'
 ---
 
-**SUMMARY:** Published experiments that grew plant species in pairs and alone, recast as networks of competitive and facilitative interactions for each community.
+**SUMMARY:** Published experiments comparing plant species grown in pairs with plants grown alone or with their own species, recast as networks of competitive and facilitative interactions for each community.
 
 **NOTE:** The count is the number of plant interaction networks, not source studies.
 

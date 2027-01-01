@@ -31,4 +31,6 @@ download:
 
 **SUMMARY:** Studies correlating performance on complex problem solving tasks with measures of intelligence.
 
+**NOTE:** The file has 60 rows, one per independent sample.
+
 **DATA:** `Stadler15` in the R package [metaSEM](https://rdrr.io/cran/metaSEM/man/Stadler15.html) (GPL).

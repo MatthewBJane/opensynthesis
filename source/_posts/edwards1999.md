@@ -34,6 +34,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing a single oral dose of aspirin with placebo for acute pain, recording at least 50% pain relief.
 
-**NOTE:** The dataset holds log odds ratios; the review reports relative benefit. An updated review was published in 2012.
+**NOTE:** The dataset holds 63 of the review's 72 trials, as log odds ratios; the review reports relative benefit. An updated review was published in 2012.
 
 **DATA:** `aspirin` in the R package [MetaAnalyser](https://rdrr.io/cran/MetaAnalyser/man/aspirin.html) (GPL).

@@ -39,4 +39,6 @@ download:
 
 **SUMMARY:** Studies of eight taxonomic groups that measured species density in plots along with habitat amount, patch size, and patch isolation.
 
+**NOTE:** The abstract reports 35 studies; the authors' code pools correlations from 33 of them.
+
 **DATA:** Data on Dryad (CC0).

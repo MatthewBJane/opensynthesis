@@ -37,6 +37,6 @@ download:
 
 **SUMMARY:** Prospective studies of treatments for achalasia, including laparoscopic Heller myotomy and endoscopic balloon dilation, measuring treatment success at 12 months.
 
-**NOTE:** The dataset covers the 12-month outcome only; its number of studies is not documented.
+**NOTE:** The dataset covers the 12-month outcome only, with one row for each of 16 studies.
 
 **DATA:** `Schoenberg2013` in the R package [NMAoutlier](https://rdrr.io/cran/NMAoutlier/man/Schoenberg2013.html) (GPL).

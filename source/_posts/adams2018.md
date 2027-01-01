@@ -28,7 +28,7 @@ download:
   - 'To save it as a spreadsheet, run `write.csv(dat.adams, "dat.adams.csv")`.'
 ---
 
-**SUMMARY:** Trials of fluvastatin 20 mg per day measuring change in blood lipids.
+**SUMMARY:** Trials of fluvastatin 20 mg per day measuring change in HDL cholesterol.
 
 **NOTE:** The dataset covers one 20 mg/day analysis from the review and has only effect sizes and variances, without study names.
 

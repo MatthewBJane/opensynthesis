@@ -19,14 +19,14 @@ tags:
 - 'Infectious Disease'
 download:
   steps:
-  - 'Under Files, click the download icon next to `Partial_complete_dose.csv` and choose a format.'
+  - 'Under Files, click the download icon next to `Partial_complete_dose.tab` and choose a format.'
   - 'If a short form appears, fill it in to get the file.'
   files:
-  - name: 'Partial_complete_dose.csv'
+  - name: 'Partial_complete_dose.tab'
     about: 'Effectiveness estimates by full or partial dose'
-  - name: 'age_categories.csv'
+  - name: 'age_categories.tab'
     about: 'Effectiveness estimates by age group'
-  - name: 'Supplementary file Two.xlsx'
+  - name: 'Supplementary file Two.tab'
     about: 'Included studies with vaccination counts, effectiveness'
   - name: 'NMurunga_Rotarix_MetaAnalysis_Codebook.pdf'
     about: 'Data dictionary for the deposit files'

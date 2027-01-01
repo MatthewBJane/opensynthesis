@@ -18,7 +18,7 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Climate Change'
-- 'Animal Behavior'
+- 'Biology'
 download:
   steps:
   - 'Under Files, open the `data_supp` folder and click `df_table_final.csv`.'

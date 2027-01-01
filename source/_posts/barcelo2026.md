@@ -19,7 +19,7 @@ download:
   - 'Under Files, open the `Datasets` folder and click the download icon next to the outcome you want.'
   - 'Choose the original format.'
   files:
-  - name: 'meta.altruism_biv.tab'
+  - name: 'meta.altruism.tab'
     about: 'Study estimates for the altruism outcome'
   - name: 'codebook_datasets.xlsx'
     about: 'Codebook for the files in Datasets'
@@ -27,6 +27,6 @@ download:
 
 **SUMMARY:** Studies of how exposure to wartime violence relates to later political engagement, trust, prosociality and attitudes toward enemies and in-groups.
 
-**NOTE:** Coefficients are standardized. Data are split into separate files by outcome.
+**NOTE:** Coefficients are standardized. Data are split by outcome; plain file names hold the full models, names ending in `_biv` the bivariate models and `_random` the quasi-experimental studies.
 
 **DATA:** Data on Harvard Dataverse (CC0).

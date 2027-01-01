@@ -12,7 +12,7 @@ journal: 'American Journal of Epidemiology'
 paper_url: 'https://doi.org/10.1093/aje/kwu194'
 data_url: 'https://rdrr.io/cran/dosresmeta/man/coffee_mort.html'
 effect_size: 'Risk ratio'
-count: 21
+count: 15
 count_type: studies
 tags:
 - 'Medicine'
@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Prospective studies of daily coffee intake and death from any cause.
 
-**NOTE:** 109 rows, one per intake level; all-cause mortality only.
+**NOTE:** The dataset covers all-cause mortality only, with 15 of the paper's 21 studies. It has 101 rows, one per intake level.
 
 **DATA:** `coffee_mort` in the R package [dosresmeta](https://rdrr.io/cran/dosresmeta/man/coffee_mort.html) (GPL).

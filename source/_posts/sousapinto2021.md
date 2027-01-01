@@ -14,7 +14,7 @@ journal: 'Journal of Allergy and Clinical Immunology'
 paper_url: 'https://doi.org/10.1016/j.jaci.2020.04.058'
 data_url: 'https://rdrr.io/cran/mada/man/mada-data.html'
 effect_size: 'Sensitivity and specificity'
-count: 20
+count: 10
 count_type: studies
 tags:
 - 'Medicine'
@@ -33,6 +33,6 @@ download:
 
 **SUMMARY:** Diagnostic studies comparing skin tests with drug challenge results in patients reporting a penicillin allergy.
 
-**NOTE:** The data cover skin tests only; the count is the paper's, as the package does not state the number of rows.
+**NOTE:** The dataset has 10 rows, without study names, and covers skin tests only. The paper's skin test analysis has 20 studies.
 
 **DATA:** `skin_tests` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).

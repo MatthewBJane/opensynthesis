@@ -19,7 +19,7 @@ count: 14
 count_type: studies
 tags:
 - 'Medicine'
-- 'Infectious Disease'
+- 'Environmental Health'
 - 'Epidemiology'
 download:
   steps:

@@ -49,6 +49,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing antidepressants with psychotherapy for major depression, measuring depression scale totals and individual symptoms.
 
-**NOTE:** The count is for the HAM-D sum score. Patient-level validation data are not included.
+**NOTE:** The count is for the HAM-D sum score. Individual symptoms were analyzed with proportional odds ratios. Patient-level validation data are not included.
 
 **DATA:** Data on OSF.

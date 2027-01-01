@@ -8,7 +8,7 @@ journal: 'Journal of Psychiatric Research'
 paper_url: 'https://doi.org/10.1016/j.jpsychires.2008.04.014'
 data_url: 'https://rdrr.io/cran/mada/man/mada-data.html'
 effect_size: 'Sensitivity and specificity'
-count: 34
+count: 33
 count_type: studies
 tags:
 - 'Medicine'
@@ -29,6 +29,6 @@ download:
 
 **SUMMARY:** Diagnostic studies of how accurately the Mini-Mental State Examination detects dementia in clinical, community, and primary care settings.
 
-**NOTE:** The count is the paper's; the package does not state the number of rows.
+**NOTE:** The dataset has 33 rows without study names; the paper reports 34 dementia studies.
 
 **DATA:** `Dementia` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).

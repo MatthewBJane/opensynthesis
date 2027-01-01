@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Validation studies of the EuroSCORE II risk model, measuring how well it predicts death after cardiac surgery.
 
-**NOTE:** The data also hold observed and expected mortality, the paper's second metric. The file has 23 rows.
+**NOTE:** The data also hold observed and expected mortality, the paper's second metric. The file has 23 rows: the original development study and 22 validations.
 
 **DATA:** `EuroSCORE` in the R package [metamisc](https://rdrr.io/cran/metamisc/man/EuroSCORE.html) (GPL).

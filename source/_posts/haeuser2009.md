@@ -11,7 +11,7 @@ journal: 'JAMA'
 paper_url: 'https://doi.org/10.1001/jama.2008.944'
 data_url: https://wviechtb.github.io/metadat/reference/dat.haeuser2009.html
 effect_size: 'Standardized mean difference'
-count: 14
+count: 18
 count_type: studies
 tags:
 - Medicine
@@ -32,7 +32,5 @@ download:
 ---
 
 **SUMMARY:** Trials of antidepressants for fibromyalgia, covering pain, fatigue, sleep, mood and quality of life.
-
-**NOTE:** The paper's abstract reports 18 trials. The dataset holds 14 studies.
 
 **DATA:** `dat.haeuser2009` in the R package [metadat](https://wviechtb.github.io/metadat/).

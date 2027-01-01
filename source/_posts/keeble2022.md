@@ -9,7 +9,7 @@ authors:
 journal: 'Royal Society Open Science'
 paper_url: 'https://doi.org/10.1098/rsos.201728'
 data_url: 'https://osf.io/hr6ma/'
-effect_size: 'Risk ratio'
+effect_size: 'Correlation'
 count: 6
 count_type: studies
 tags:
@@ -30,6 +30,6 @@ download:
 
 **SUMMARY:** Studies of animals solving cooperative string-pulling and similar tasks, measuring success in coordinating with a partner.
 
-**NOTE:** The review covers 17 studies, but no single analysis pooled more than six.
+**NOTE:** The review covers 17 studies, but no single analysis pooled more than six. Success in the delay version of the task was pooled as risk ratios.
 
 **DATA:** Data on OSF.

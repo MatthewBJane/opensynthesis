@@ -14,7 +14,7 @@ journal: 'Advances in Therapy'
 paper_url: 'https://doi.org/10.1007/s12325-022-02326-8'
 data_url: 'https://rdrr.io/cran/jarbes/man/macula_rwe.html'
 effect_size: 'Mean change'
-count: 83
+count: 55
 count_type: studies
 tags:
 - 'Medicine'
@@ -34,6 +34,6 @@ download:
 
 **SUMMARY:** Observational studies of routine treatment for diabetic macular edema, measuring mean change in visual acuity 12 months after starting treatment.
 
-**NOTE:** Effects are changes from baseline within a group. The package calls its 83 rows studies, but some may share a study.
+**NOTE:** Effects are changes from baseline within a group. The file has 82 rows, one per patient group, from 55 of the paper's 138 studies (the package page says 83 studies).
 
 **DATA:** `macula_rwe` in the R package [jarbes](https://rdrr.io/cran/jarbes/man/macula_rwe.html) (GPL).

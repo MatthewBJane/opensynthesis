@@ -33,6 +33,6 @@ download:
 
 **SUMMARY:** Experiments comparing prey attraction between conspicuously colored orb-web spiders and painted spiders or empty webs.
 
-**NOTE:** Study and effect counts were taken from the data file.
+**NOTE:** The study count was taken from the data file.
 
 **DATA:** Data on Dryad (CC0).

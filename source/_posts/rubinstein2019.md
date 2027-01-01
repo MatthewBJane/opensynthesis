@@ -13,7 +13,7 @@ journal: 'BMJ'
 paper_url: 'https://doi.org/10.1136/bmj.l689'
 data_url: 'https://rdrr.io/cran/boutliers/man/SMT.html'
 effect_size: 'Mean difference'
-count: 23
+count: 17
 count_type: studies
 tags:
 - 'Medicine'
@@ -33,6 +33,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing spinal manipulative therapy with control treatments in adults with chronic low back pain.
 
-**NOTE:** The dataset covers part of the trials; the documentation does not name the outcome or time point.
+**NOTE:** The dataset has 23 comparisons from 17 of the paper's 47 trials; the documentation does not name the outcome or time point.
 
 **DATA:** `SMT` in the R package [boutliers](https://rdrr.io/cran/boutliers/man/SMT.html) (GPL).

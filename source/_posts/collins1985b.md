@@ -31,6 +31,6 @@ download:
 
 **SUMMARY:** Randomized trials of diuretics in pregnancy, covering pre-eclampsia, stillbirth and newborn deaths.
 
-**NOTE:** The paper's abstract reports at least 11 trials. The dataset holds 9 studies.
+**NOTE:** The paper found at least 11 trials but had reliable data for only 9, and the dataset holds those 9.
 
 **DATA:** `dat.collins1985b` in the R package [metadat](https://wviechtb.github.io/metadat/).

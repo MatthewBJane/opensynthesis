@@ -11,7 +11,7 @@ journal: 'Developmental Review'
 paper_url: 'https://doi.org/10.1016/j.dr.2010.10.001'
 data_url: 'https://langcog.github.io/metalab/explorer.html?dataset=pointing_longitudinal'
 effect_size: 'Correlation'
-count: 18
+count: 25
 count_type: studies
 tags:
 - 'Psychology'
@@ -30,6 +30,6 @@ download:
 
 **SUMMARY:** Studies measured how infants' pointing gestures relate to their vocabulary at the same age or later.
 
-**NOTE:** The data are in two MetaLab sets: later vocabulary (18 papers) and vocabulary at the same age (12 papers).
+**NOTE:** The data are in two MetaLab sets: later vocabulary (18 papers) and vocabulary at the same age (12 papers). Five papers are in both, so there are 25 in all.
 
 **DATA:** Data on MetaLab (CC BY 4.0).

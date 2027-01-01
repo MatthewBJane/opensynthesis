@@ -27,6 +27,6 @@ download:
 
 **SUMMARY:** Studies of adults with HIV in Ethiopia, measuring how many told their sexual partner their status and which factors were associated with telling.
 
-**NOTE:** Odds ratios are pooled for the factors associated with disclosure.
+**NOTE:** In 2025 the journal's editors published a note of concern about this article's authorship and publication criteria. Odds ratios are pooled for the factors associated with disclosure.
 
 **DATA:** Data in the journal's supporting files (CC BY).

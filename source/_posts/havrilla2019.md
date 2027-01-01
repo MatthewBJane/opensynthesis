@@ -21,7 +21,7 @@ paper_url: 'https://doi.org/10.1111/1365-2745.13269'
 data_url: 'https://doi.org/10.5061/dryad.sr83ph7'
 effect_size: 'Log response ratio'
 count: 1004
-count_type: studies
+count_type: effect sizes
 tags:
 - 'Ecology'
 - 'Plants'
@@ -33,6 +33,6 @@ download:
 
 **SUMMARY:** Studies comparing plant germination, survival, growth and cover with and without biological soil crusts.
 
-**NOTE:** The data file treats each row as one study, so a publication may count more than once.
+**NOTE:** The paper calls these 1,004 studies, but the number matches the effect sizes in the data file, which come from 75 publications.
 
 **DATA:** Data on Dryad (CC0).

@@ -46,6 +46,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing fluoxetine with placebo in children and adolescents with major depressive disorder, with change in depressive symptoms.
 
-**NOTE:** The dataset covers fluoxetine versus placebo only and also holds binary response data for odds ratios.
+**NOTE:** The dataset covers fluoxetine versus placebo only. One of the 6 trials has mean change scores; the other 5 have only response counts.
 
 **DATA:** `dat.dep` in the R package [altmeta](https://rdrr.io/cran/altmeta/man/dat.dep.html) (GPL).

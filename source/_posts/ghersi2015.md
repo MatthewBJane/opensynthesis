@@ -30,8 +30,8 @@ download:
   - 'To save it as a spreadsheet, run `write.csv(CD003366_CMP005, "CD003366_CMP005.csv")`.'
 ---
 
-**SUMMARY:** Randomized trials comparing chemotherapy with and without taxanes for metastatic breast cancer, with leukopaenia cases in each group.
+**SUMMARY:** Randomized trials comparing chemotherapy with and without taxanes for metastatic breast cancer, with leukopenia cases in each group.
 
-**NOTE:** The dataset covers leukopaenia only; the review's survival outcomes use hazard ratios and are not in the file.
+**NOTE:** The dataset covers leukopenia only; the review's survival outcomes use hazard ratios and are not in the file.
 
 **DATA:** `CD003366_CMP005` in the R package [metarep](https://rdrr.io/cran/metarep/man/CD003366_CMP005.html) (GPL).

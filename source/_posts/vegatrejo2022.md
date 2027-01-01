@@ -17,7 +17,6 @@ tags:
 - 'Biology'
 - 'Evolution'
 - 'Genetics'
-- 'Animal Behavior'
 download:
   steps:
   - 'Under Files, open the `Data + code` folder and click `ID.sex.Jul2021.csv`.'

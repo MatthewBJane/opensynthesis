@@ -10,7 +10,7 @@ authors:
 journal: 'Applied Economics'
 paper_url: 'https://doi.org/10.1080/00036846.2020.1726864'
 data_url: 'https://meta-analysis.cz/fdi/'
-effect_size: 'Elasticity'
+effect_size: 'Semi-elasticity'
 count: 332
 count_type: effect sizes
 tags:

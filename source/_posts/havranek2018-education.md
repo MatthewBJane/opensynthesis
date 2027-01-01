@@ -22,7 +22,7 @@ download:
   - 'On the page, click "Data" to download `education.xlsx`.'
 ---
 
-**SUMMARY:** Estimates of how tuition fees affect university enrolment, collected from 43 studies.
+**SUMMARY:** Estimates of how tuition fees affect university enrollment, collected from 43 studies.
 
 **NOTE:** The data file has 442 rows, one fewer than the paper reports.
 

@@ -35,4 +35,6 @@ download:
 
 **SUMMARY:** Clinical trials of acupuncture for major depressive disorder compared with usual care, sham or medication, with severity of depression.
 
+**NOTE:** The file has 32 rows because three trials have two comparisons each.
+
 **DATA:** `acupuncture` in the R package [jarbes](https://rdrr.io/cran/jarbes/man/acupuncture.html) (GPL).

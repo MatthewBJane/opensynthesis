@@ -18,7 +18,7 @@ tags:
 download:
   steps:
   - 'Scroll to Files and click Download next to `3-replication-package.zip`.'
-  - 'Unzip it and look for the data files.'
+  - 'Unzip it and open `raw_dataset.csv` in the `data` folder (`raw_am2002dataset.csv` has the altruism estimates).'
 ---
 
 **SUMMARY:** Studies that estimated how sensitive people are to being worse off or better off than others, using the Fehr and Schmidt model.

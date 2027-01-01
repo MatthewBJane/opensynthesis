@@ -18,13 +18,13 @@ tags:
 - Motivation
 download:
   steps:
-  - 'Under Files, click `Dataset_MotReview.csv`.'
+  - 'Under Files, click `Dataset_MotReview_round2.csv`.'
   - 'Click Download.'
   files:
   - name: 'Dataset_MotReview.csv'
-    about: 'Main data set for the review'
+    about: 'Earlier version, April 2021'
   - name: 'Dataset_MotReview_round2.csv'
-    about: 'Second-round version of the data set'
+    about: 'Later version, September 2021'
   - name: 'Catalog Moderators .xlsx'
     about: 'Catalog of the moderator variables'
   - name: 'Overlap Primary Studies.xlsx'

@@ -28,7 +28,7 @@ download:
   - name: '`Final files work.xlsx`'
     about: 'Data for the work related outcomes'
   - name: '`Moderatorvariabler_wcbt_220503.xlsx`'
-    about: 'Moderator variables, file name in Norwegian'
+    about: 'Moderator variables for the studies'
 ---
 
 **SUMMARY:** Studies of cognitive behavioral therapy with a work focus for people with common mental disorders, measuring psychiatric symptoms, work functioning and return to work.

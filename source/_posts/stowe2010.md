@@ -7,7 +7,7 @@ authors:
 - 'Ives, N'
 - 'Clarke, C E'
 - 'Deane, K'
-- 'Hilten, V'
+- 'van Hilten, J J'
 - 'Wheatley, K'
 - 'Gray, R'
 - 'Handley, K'

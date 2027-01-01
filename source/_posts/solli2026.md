@@ -37,6 +37,6 @@ download:
 
 **SUMMARY:** Trials and non-randomized studies of decision support tools for clinicians caring for older adults, measuring fall risk, fall rates and fall injuries.
 
-**NOTE:** Fall rates and fall injury rates are rate ratios.
+**NOTE:** 25 is the number of studies in the review; 10 were pooled for fall risk, 13 for fall rates, and 6 for fall injury rates. Fall rates and fall injury rates are rate ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

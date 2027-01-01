@@ -34,4 +34,4 @@ download:
 
 **NOTE:** Cardiac events were pooled as risk ratios and odds ratios.
 
-**DATA:** Data in the journal's supporting files (CC BY).
+**DATA:** Data in the journal's supporting files (CC0).

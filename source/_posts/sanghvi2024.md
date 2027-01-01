@@ -20,7 +20,6 @@ count_type: studies
 tags:
 - 'Biology'
 - 'Evolution'
-- 'Animal Behavior'
 download:
   steps:
   - 'Under Files, click `g. raw_data.csv`.'

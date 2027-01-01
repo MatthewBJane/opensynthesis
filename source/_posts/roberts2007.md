@@ -32,6 +32,6 @@ download:
 
 **SUMMARY:** Studies comparing people with eating disorders and healthy controls on set-shifting tasks.
 
-**NOTE:** The file holds only effect sizes and standard errors.
+**NOTE:** The file has 14 of the paper's 15 studies, with only effect sizes and standard errors.
 
 **DATA:** `Roberts` in the R package [metamisc](https://rdrr.io/cran/metamisc/man/Roberts.html) (GPL).

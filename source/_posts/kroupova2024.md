@@ -25,6 +25,6 @@ download:
 
 **SUMMARY:** Estimates of how working while studying affects educational outcomes, collected from 69 studies.
 
-**NOTE:** The CSV copy of the data on meta-analysis.cz has 892 rows, more than the 861 estimates the paper reports.
+**NOTE:** The data file has 892 rows, more than the 861 estimates the paper reports.
 
 **DATA:** Data, codebook and paper on [meta-analysis.cz](https://meta-analysis.cz/datasets/) (CC BY 4.0).

@@ -36,6 +36,6 @@ download:
 
 **SUMMARY:** Randomized trials comparing drug and non-drug ways to prevent pain from propofol injection in adults.
 
-**NOTE:** The dataset has one row per treatment arm.
+**NOTE:** The dataset holds 102 of the paper's 177 trials, with one row per treatment arm.
 
 **DATA:** `Jalota2011` in the R package [metabook](https://rdrr.io/cran/metabook/man/Jalota2011.html) (GPL).
