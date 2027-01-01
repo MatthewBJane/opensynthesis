@@ -16,6 +16,15 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Geriatrics'
+download:
+  steps:
+  - 'Under Files, open the `data` folder and click `markov_dat.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'markov_dat.xlsx'
+    about: 'Data extracted from the included studies'
+  - name: 'README_data.txt'
+    about: 'Explains the data file'
 ---
 
 **SUMMARY:** Randomized trials of combined strength and endurance training versus passive controls in adults aged 50 to 73, measuring strength, power, balance, and cardiorespiratory endurance.

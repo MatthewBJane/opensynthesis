@@ -15,6 +15,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Controlled studies in healthy adults comparing strength training alone with combined strength and endurance training, measuring strength, power, muscle size and maximal oxygen uptake.

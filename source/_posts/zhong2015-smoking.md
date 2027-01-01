@@ -20,6 +20,10 @@ tags:
 - 'Smoking'
 - 'Neurology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Prospective cohort studies comparing current, former, and never smokers on the incidence of all-cause dementia, Alzheimer's disease, and vascular dementia.

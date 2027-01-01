@@ -18,6 +18,10 @@ tags:
 - 'Evolution'
 - 'Genetics'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Under Files, open the `Data + code` folder and click `ID.sex.Jul2021.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Experimental studies across 47 animal species comparing the fitness effects of inbreeding in males and females.

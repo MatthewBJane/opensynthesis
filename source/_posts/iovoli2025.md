@@ -17,6 +17,10 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Personality'
+download:
+  steps:
+  - 'Under Files, open the `Dataset` folder and click `IIP_mental health_final.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies using the Inventory of Interpersonal Problems and correlating its scores with distress, depression, anxiety, emotions and well-being.

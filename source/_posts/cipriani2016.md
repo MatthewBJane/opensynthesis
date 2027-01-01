@@ -32,6 +32,16 @@ tags:
 - 'Medicine'
 - 'Depression'
 - 'Children'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.dep", package = "altmeta")
+    View(dat.dep)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.dep, "dat.dep.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing fluoxetine with placebo in children and adolescents with major depressive disorder, with change in depressive symptoms.

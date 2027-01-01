@@ -1,6 +1,6 @@
 ---
 title: 'Abebe et al. (2025)'
-subtitle: 'Prevalence and associated factors of depression among adult patients with epilepsy in Ethiopia: a systematic review and meta-analysis, 2025'
+subtitle: 'Prevalence and associated factors of depression among adult patients with epilepsy in Ethiopia: A systematic review and meta-analysis, 2025'
 date: 2025/01/01
 authors:
 - 'Abebe, G K'
@@ -25,6 +25,9 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Depression'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Data Excteraction Chceklist for the study of prevalances of depression among adult pateints with epilepsy.xlsx`.'
 ---
 
 **SUMMARY:** Studies of adults with epilepsy in Ethiopia reporting how many have depression and which factors are associated with it.

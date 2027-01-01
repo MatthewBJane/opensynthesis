@@ -18,6 +18,16 @@ tags:
 - 'Children'
 - 'Mental Health'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("RoBMA")
+    data("Johnides2025", package = "RoBMA")
+    View(Johnides2025)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Johnides2025, "Johnides2025.csv")`.'
 ---
 
 **SUMMARY:** Studies of family-based treatments for childhood disorders, measuring mental health benefits for participating caregivers and siblings.

@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Psychiatry'
 - 'Economics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of hospital inpatients with and without medical-psychiatric comorbidity, measuring length of stay, medical costs, and rehospitalization.

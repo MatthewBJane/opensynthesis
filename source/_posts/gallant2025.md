@@ -18,10 +18,18 @@ tags:
 - 'Children'
 - 'Diabetes'
 - 'Oncology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S4 Dataset'
+    about: 'Statistical data needed for meta-analyses'
+  - name: 'S3 Data'
+    about: 'Data extracted from the included studies'
 ---
 
 **SUMMARY:** Studies comparing gut microbiome diversity (Shannon index) between controls and children with acute lymphoblastic leukemia, type 1 diabetes or allergic conditions.
-
-**NOTE:** Extracted study details are in a separate file, S3 Data.
 
 **DATA:** Data in the journal's supporting files (CC BY).

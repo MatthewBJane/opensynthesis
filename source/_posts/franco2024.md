@@ -1,6 +1,6 @@
 ---
 title: 'Franco et al. (2024)'
-subtitle: 'Post-covid-19 conditions in adults: systematic review and meta-analysis of health outcomes in controlled studies'
+subtitle: 'Post-covid-19 conditions in adults: Systematic review and meta-analysis of health outcomes in controlled studies'
 date: 2024/01/01
 authors:
 - 'Franco, J V A'
@@ -19,6 +19,16 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("longcovid", package = "jarbes")
+    View(longcovid)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(longcovid, "longcovid.csv")`.'
 ---
 
 **SUMMARY:** Controlled cohort studies comparing new medical diagnoses in adults with and without earlier SARS-CoV-2 infection.

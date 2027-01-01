@@ -18,6 +18,15 @@ tags:
 - 'Psychiatry'
 - 'Mental Health'
 - 'Cognitive Behavioral Therapy'
+download:
+  steps:
+  - 'Under Files, open the `Analysis` folder and click `data_complete.csv`.'
+  - 'Click Download.'
+  files:
+  - name: '`data_complete.csv`'
+    about: 'Complete data for the meta-analysis'
+  - name: '`dcs_data.Rda`'
+    about: 'Study data saved in R format'
 ---
 
 **SUMMARY:** Studies testing D-cycloserine added to behavior therapy in patients with anxiety or obsessive-compulsive disorders, measuring symptom severity.

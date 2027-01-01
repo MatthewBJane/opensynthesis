@@ -36,6 +36,16 @@ tags:
 - 'Cardiology'
 - 'Rheumatology'
 - 'Observational'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `03_CORRECTED_principal_inputs_and_source_checks.csv`.'
+  files:
+  - name: '03_CORRECTED_principal_inputs_and_source_checks.csv'
+    about: 'Study data for the main analyses'
+  - name: 'Canonical_Outcomes_With_Calculated_Effects(2).csv'
+    about: 'All extracted outcomes with calculated effects'
+  - name: 'Supplementary_Study_Selection_and_Characteristics.xlsx'
+    about: 'Study characteristics and reasons for exclusion'
 ---
 
 **SUMMARY:** Studies comparing patients with autoimmune rheumatic diseases and controls on left ventricular strain measured by cardiovascular magnetic resonance.

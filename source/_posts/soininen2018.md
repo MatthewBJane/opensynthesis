@@ -15,10 +15,17 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'pairwise.txt'
+    about: 'Data for pairwise site beta diversity'
+  - name: 'multiple.txt'
+    about: 'Data for multiple site beta diversity'
 ---
 
 **SUMMARY:** Studies worldwide that split total beta diversity of biological communities into turnover and nestedness components.
-
-**NOTE:** Pairwise and multiple-site measures are in separate files.
 
 **DATA:** Data on Dryad (CC0).

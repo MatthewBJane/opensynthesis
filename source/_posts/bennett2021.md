@@ -1,6 +1,6 @@
 ---
 title: 'Bennett et al. (2021)'
-subtitle: 'Response of chlorophyll a to total nitrogen and total phosphorus concentrations in lotic ecosystems: a systematic review'
+subtitle: 'Response of chlorophyll a to total nitrogen and total phosphorus concentrations in lotic ecosystems: A systematic review'
 date: 2021/01/01
 authors:
 - 'Bennett, M G'
@@ -18,10 +18,17 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Environment'
+download:
+  steps:
+  - 'Scroll to Supplementary Information.'
+  - 'Click Additional file 8 to download the Excel file.'
+  files:
+  - name: 'Additional file 8'
+    about: 'Final extracted data from included studies'
+  - name: 'Additional file 6'
+    about: 'Guide to the data extraction spreadsheet'
 ---
 
 **SUMMARY:** Studies of streams and rivers relating total nitrogen and phosphorus in the water to sestonic and benthic chlorophyll a.
-
-**NOTE:** The effect sizes are in Additional file 9.
 
 **DATA:** Data at the linked page (CC BY 4.0).

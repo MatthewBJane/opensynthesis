@@ -19,9 +19,19 @@ tags:
 - Pulmonology
 - Children
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.bassler2004", package = "metadat")
+    View(dat.bassler2004)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bassler2004, "dat.bassler2004.csv")`.'
 ---
 
-**SUMMARY:** Trials of ketotifen for long-term control of asthma and wheeze in children, using physicians' overall judgement of efficacy.
+**SUMMARY:** Trials of ketotifen for long-term control of asthma and wheeze in children, using physicians' overall judgment of efficacy.
 
 **NOTE:** The paper's abstract reports 26 studies. The dataset holds 10 studies.
 

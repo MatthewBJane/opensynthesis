@@ -20,6 +20,16 @@ tags:
 - 'Medicine'
 - 'Psychiatry'
 - 'Mental Health'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.williams", package = "altmeta")
+    View(dat.williams)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.williams, "dat.williams.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing medication with placebo in adults with social anxiety disorder, with event counts for one outcome.

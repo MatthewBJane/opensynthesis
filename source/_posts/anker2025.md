@@ -28,6 +28,16 @@ tags:
 - Medicine
 - Cardiology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.anker2025", package = "metadat")
+    View(dat.anker2025)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.anker2025, "dat.anker2025.csv")`.'
 ---
 
 **SUMMARY:** Placebo-controlled trials of intravenous iron for heart failure with iron deficiency, with effects overall and separately for women and men.

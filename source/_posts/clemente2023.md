@@ -15,6 +15,10 @@ tags:
 - 'Ecology'
 - 'Climate Change'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `main_dataset.xlsx`.'
 ---
 
 **SUMMARY:** Experiments that measured how aquatic flowering plants, seaweeds, and bivalves affect each other's abundance, growth, or survival.

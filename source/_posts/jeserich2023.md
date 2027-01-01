@@ -17,6 +17,10 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, click `S9 Table - Coding matrix.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Mostly cross-sectional studies correlating sense of coherence with measures of religion or spirituality.

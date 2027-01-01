@@ -1,6 +1,6 @@
 ---
 title: 'Crossland et al. (2023)'
-subtitle: 'Comparing body image dissatisfaction between pregnant women and non-pregnant women: a systematic review and meta-analysis'
+subtitle: 'Comparing body image dissatisfaction between pregnant women and non-pregnant women: A systematic review and meta-analysis'
 date: 2023/01/01
 authors:
 - 'Crossland, A E'
@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Under Files, click `Crossland_MA_data.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing body image dissatisfaction scores in pregnant and non-pregnant women.

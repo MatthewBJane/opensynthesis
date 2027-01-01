@@ -21,10 +21,22 @@ tags:
 - 'Decision Making'
 - 'Longitudinal'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Under Files, open the GitHub storage, then `analysis` and `output`.'
+  - 'Open `convergent_val` or `temp_stability` and download the file you need.'
+  - 'Open `.rds` files in R with `readRDS()`.'
+  files:
+  - name: '`convergent_val` files starting `cor_mat_`'
+    about: 'Correlations between different risk preference measures'
+  - name: '`temp_stability` files ending `.rds`'
+    about: 'Fitted R models of temporal stability'
+  - name: '`main_data_files_codebook.xlsx`'
+    about: 'Codebook for the main data files'
 ---
 
 **SUMMARY:** Longitudinal panels with repeated measures of risk preference, giving test-retest correlations and correlations between different measures.
 
-**NOTE:** Count is longitudinal panels. The files hold computed correlations, not the raw panel responses.
+**NOTE:** The count is longitudinal panels. The files hold computed correlations, not the raw panel responses.
 
 **DATA:** Data on OSF (CC BY 4.0).

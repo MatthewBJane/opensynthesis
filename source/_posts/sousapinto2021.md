@@ -19,10 +19,20 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("mada")
+    data("skin_tests", package = "mada")
+    View(skin_tests)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(skin_tests, "skin_tests.csv")`.'
 ---
 
 **SUMMARY:** Diagnostic studies comparing skin tests with drug challenge results in patients reporting a penicillin allergy.
 
-**NOTE:** Dataset name: skin_tests. It covers skin tests only; the count is the paper's, as the package does not state the number of rows.
+**NOTE:** The data cover skin tests only; the count is the paper's, as the package does not state the number of rows.
 
-**DATA:** `mada-data` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).
+**DATA:** `skin_tests` in the R package [mada](https://rdrr.io/cran/mada/man/mada-data.html) (GPL).

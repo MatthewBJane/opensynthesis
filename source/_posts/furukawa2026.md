@@ -1,6 +1,6 @@
 ---
 title: 'Furukawa et al. (2026)'
-subtitle: 'Comparative efficacy and acceptability of treatment strategies for antipsychotic-induced akathisia: a systematic review and network meta-analysis'
+subtitle: 'Comparative efficacy and acceptability of treatment strategies for antipsychotic-induced akathisia: A systematic review and network meta-analysis'
 date: 2026/01/01
 authors:
 - 'Furukawa, Y'
@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Psychiatry'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `AIA_DE.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials comparing treatments for antipsychotic-induced akathisia in adults with psychiatric disorders, with akathisia severity after treatment as the main outcome.

@@ -1,6 +1,7 @@
 ---
-title: 'Havranek, Irsova, and Zeynalova (2018)'
-subtitle: 'Tuition Fees and University Enrolment: A Meta-Regression Analysis'
+title: 'Havranek et al. (2018)'
+subtitle: 'Tuition fees and university enrolment: A meta-regression analysis'
+permalink: havranek-irsova-and-zeynalova-2018/
 date: 2018/01/01
 authors:
 - 'Havranek, T'
@@ -16,10 +17,13 @@ tags:
 - Economics
 - Education
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `education.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of how tuition fees affect university enrolment, collected from 43 studies.
 
-**NOTE:** The converted data file has 442 rows, one fewer than the paper reports.
+**NOTE:** The data file has 442 rows, one fewer than the paper reports.
 
 **DATA:** Data, codebook and paper on [meta-analysis.cz](https://meta-analysis.cz/datasets/) (CC BY 4.0).

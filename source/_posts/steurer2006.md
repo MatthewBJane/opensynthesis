@@ -19,9 +19,19 @@ tags:
 - Medicine
 - Oncology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.steurer2006", package = "metadat")
+    View(dat.steurer2006)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.steurer2006, "dat.steurer2006.csv")`.'
 ---
 
-**SUMMARY:** Overall survival in trials of purine analogues for chronic lymphocytic leukaemia.
+**SUMMARY:** Overall survival in trials of purine analogues for chronic lymphocytic leukemia.
 
 **NOTE:** The review covers five trials. Four of them report overall survival.
 

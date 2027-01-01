@@ -1,6 +1,7 @@
 ---
-title: 'Havranek, Herman, and Irsova (2018)'
-subtitle: 'Does Daylight Saving Save Electricity? A Meta-Analysis'
+title: 'Havranek et al. (2018)'
+subtitle: 'Does daylight saving save electricity? A meta-analysis'
+permalink: havranek-herman-and-irsova-2018/
 date: 2018/01/01
 authors:
 - 'Havranek, T'
@@ -16,6 +17,9 @@ tags:
 - Economics
 - Energy
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `dst.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of how much electricity daylight saving time saves, collected from 44 studies.

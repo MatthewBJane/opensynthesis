@@ -18,6 +18,17 @@ tags:
 - 'Ecology'
 - 'Climate Change'
 - 'Biology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `TEMP_with_EffectSizes.csv`.'
+  files:
+  - name: 'TEMP_with_EffectSizes.csv'
+    about: 'Extracted data plus calculated effect sizes'
+  - name: 'TEMP.csv'
+    about: 'Extracted study data without effect sizes'
+  - name: 'Phylo_Data.csv'
+    about: 'Phylum and habitat of each species'
 ---
 
 **SUMMARY:** Studies that measured reproductive traits of aquatic animals at two or more temperatures.

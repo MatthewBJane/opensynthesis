@@ -17,6 +17,15 @@ tags:
 - 'Psychology'
 - 'Children'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `BI_Autism_data.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'BI_Autism_data.csv'
+    about: 'Data for the original analysis'
+  - name: 'BI_Autism_data_Re-analysis.csv'
+    about: 'Data used for the re-analysis'
 ---
 
 **SUMMARY:** Controlled studies of comprehensive applied behavior analysis programs for autistic children, measuring intellectual functioning, adaptive behavior, language, symptoms, and parental stress.

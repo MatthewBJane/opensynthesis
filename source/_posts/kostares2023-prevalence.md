@@ -1,6 +1,6 @@
 ---
 title: 'Kostares et al. (2023)'
-subtitle: 'Prevalence of carpal tunnel syndrome among dentists: a systematic review and meta-analysis'
+subtitle: 'Prevalence of carpal tunnel syndrome among dentists: A systematic review and meta-analysis'
 permalink: kostares2023-prevalence/
 date: 2023/01/01
 authors:
@@ -18,6 +18,9 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Observational studies of dentists, measuring the prevalence of carpal tunnel syndrome.

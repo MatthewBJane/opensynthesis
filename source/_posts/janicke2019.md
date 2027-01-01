@@ -18,10 +18,21 @@ tags:
 - 'Evolution'
 - 'Animal Behavior'
 - 'Phylogenetic'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Janicke_et_al_DATA_raw.xlsx`.'
+  files:
+  - name: 'Janicke_et_al_DATA_raw.xlsx'
+    about: 'All raw effect sizes from studies'
+  - name: 'Janicke_et_al_DATA_byFamily.xlsx'
+    about: 'Family averages, species richness and crown age'
+  - name: 'Janicke_et_al_RefPrimaryStudies.docx'
+    about: 'Full list of the primary studies'
+  - name: 'Janicke_et_al_PHYLOGENY.txt'
+    about: 'Family tree used in the analysis'
 ---
 
 **SUMMARY:** Studies of animals that correlated the traits of females and males in mated pairs within populations.
-
-**NOTE:** A second file gives family means with species richness and crown age.
 
 **DATA:** Data on Dryad (CC0).

@@ -19,10 +19,12 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Cardiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Observational studies of endovascular aortic aneurysm repair in patients with and without severe infrarenal neck angulation, measuring endoleak, migration, reintervention, rupture, and mortality.
-
-**NOTE:** The data are in a Word document.
 
 **DATA:** Data in the journal's supporting files (CC BY).

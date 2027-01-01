@@ -1,6 +1,6 @@
 ---
 title: 'Panidi et al. (2023)'
-subtitle: 'Muscle architecture adaptations to static stretching training: a systematic review with meta-analysis'
+subtitle: 'Muscle architecture adaptations to static stretching training: A systematic review with meta-analysis'
 date: 2023/01/01
 authors:
 - 'Panidi, I'
@@ -21,6 +21,9 @@ count_type: studies
 tags:
 - 'Sport'
 - 'Experimental'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Controlled trials of static stretching training in healthy people, measuring muscle fascicle length, fascicle angle and muscle thickness.

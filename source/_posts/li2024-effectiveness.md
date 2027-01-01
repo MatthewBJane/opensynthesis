@@ -19,6 +19,10 @@ tags:
 - 'Sport'
 - 'Mental Health'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of exercise programs for people with alcohol use disorder, measuring drinking, aerobic fitness, resting heart rate, anxiety, depression, and stress.

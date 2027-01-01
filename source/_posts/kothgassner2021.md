@@ -1,6 +1,6 @@
 ---
 title: 'Kothgassner et al. (2021)'
-subtitle: 'Efficacy of dialectical behavior therapy for adolescent self-harm and suicidal ideation: a systematic review and meta-analysis'
+subtitle: 'Efficacy of dialectical behavior therapy for adolescent self-harm and suicidal ideation: A systematic review and meta-analysis'
 date: 2021/01/01
 authors:
 - 'Kothgassner, O D'
@@ -20,6 +20,10 @@ tags:
 - 'Children'
 - 'Mental Health'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `data.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Controlled trials and pre-post evaluations of dialectical behavior therapy for adolescents, measuring self-harm, suicidal ideation, and borderline symptoms.

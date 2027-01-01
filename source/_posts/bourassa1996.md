@@ -1,6 +1,7 @@
 ---
-title: 'Bourassa, McManus, and Bryden (1996)'
+title: 'Bourassa et al. (1996)'
 subtitle: 'Handedness and eye-dominance: A meta-analysis of their relationship'
+permalink: bourassa-mcmanus-and-bryden-1996/
 date: 1996/01/01
 authors:
 - 'Bourassa, D C'
@@ -16,6 +17,16 @@ tags:
 - Psychology
 - Laterality
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.bourassa1996", package = "metadat")
+    View(dat.bourassa1996)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bourassa1996, "dat.bourassa1996.csv")`.'
 ---
 
 **SUMMARY:** Associations between handedness and eye-dominance.

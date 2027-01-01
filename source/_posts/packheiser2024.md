@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Psychology'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `Data final.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Controlled studies of touch interventions in adults and newborns, measuring physical and mental health outcomes.

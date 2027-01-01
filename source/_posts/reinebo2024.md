@@ -18,6 +18,9 @@ tags:
 - 'Psychology'
 - 'Sport'
 - 'Intervention'
+download:
+  steps:
+  - 'Click Download on `meta analytic datasets.xlsx`.'
 ---
 
 **SUMMARY:** Studies of psychological skills training, mindfulness, imagery, attentional focus and regulatory focus instructions in competitive athletes, measuring sport performance.

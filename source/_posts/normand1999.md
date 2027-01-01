@@ -14,6 +14,16 @@ tags:
 - Medicine
 - Neurology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.normand1999", package = "metadat")
+    View(dat.normand1999)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.normand1999, "dat.normand1999.csv")`.'
 ---
 
 **SUMMARY:** Length of hospital stay for stroke patients under specialist versus routine care.

@@ -1,6 +1,7 @@
 ---
-title: 'Grau-Andrés, Moreira, and Pausas (2024)'
+title: 'Grau-Andrés et al. (2024)'
 subtitle: 'Global plant responses to intensified fire regimes'
+permalink: grau-andres-moreira-and-pausas-2024/
 date: 2024/01/01
 authors:
 - 'Grau-Andrés, R'
@@ -16,6 +17,10 @@ tags:
 - Ecology
 - Plants
 - Fire
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `global_fire_DB_240325.csv`.'
 ---
 
 **SUMMARY:** Effects of more severe or more frequent fires on plant abundance, diversity and fitness, collected from 394 studies.

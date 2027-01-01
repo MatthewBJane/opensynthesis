@@ -16,6 +16,16 @@ tags:
 - 'Epidemiology'
 - 'Dose-Response'
 - 'Neurology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dosresmeta")
+    data("coffee_stroke", package = "dosresmeta")
+    View(coffee_stroke)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(coffee_stroke, "coffee_stroke.csv")`.'
 ---
 
 **SUMMARY:** Prospective studies reporting the relative risk of stroke at different levels of coffee consumption.

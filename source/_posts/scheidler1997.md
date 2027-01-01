@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metamisc")
+    data("Scheidler", package = "metamisc")
+    View(Scheidler)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Scheidler, "Scheidler.csv")`.'
 ---
 
 **SUMMARY:** Studies of how accurately lymphangiography, computed tomography and magnetic resonance imaging detect lymph node metastasis in women with cervical cancer.

@@ -15,6 +15,18 @@ tags:
 - Psychiatry
 - Diagnostic Accuracy
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("remotes")
+    remotes::install_github("wviechtb/metadat")
+    data("dat.mcclish1992", package = "metadat")
+    View(dat.mcclish1992)
+  after:
+  - 'This dataset is only in the newest version of `metadat`, which these lines install.'
+  - 'To save it as a spreadsheet, run `write.csv(dat.mcclish1992, "dat.mcclish1992.csv")`.'
 ---
 
 **SUMMARY:** Accuracy of the dexamethasone suppression test, which is linked to several psychiatric disorders.

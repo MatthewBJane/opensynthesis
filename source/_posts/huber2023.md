@@ -108,6 +108,24 @@ tags:
 - 'Economics'
 - 'Behavioral Economics'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the `data/proc` folder.'
+  - 'Open the `.dta` files in Stata, or in R with `haven::read_dta()`.'
+  files:
+  - name: 'team_results.dta'
+    about: 'Results for each experimental design'
+  - name: 'participants.dta'
+    about: 'Data for individual participants'
+  - name: 'design_choices.dta'
+    about: 'Design choices made for the experiments'
+  - name: 'peer_assessments.dta'
+    about: 'Peer ratings of the experimental designs'
+  - name: 'attrition.dta'
+    about: 'Data on participants who dropped out'
+  - name: 'Files in `data/raw`'
+    about: 'Unprocessed data as CSV files'
 ---
 
 **SUMMARY:** Crowd-sourced online experiments, each with its own design, testing whether competition affects moral behavior.

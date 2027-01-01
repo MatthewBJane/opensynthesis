@@ -1,6 +1,6 @@
 ---
 title: 'Gechert et al. (2022)'
-subtitle: 'Measuring Capital-Labor Substitution: The Importance of Method Choices and Publication Bias'
+subtitle: 'Measuring capital-labor substitution: The importance of method choices and publication bias'
 date: 2022/01/01
 authors:
 - 'Gechert, S'
@@ -17,6 +17,10 @@ tags:
 - Economics
 - Labor
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `sigma.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("sigma.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how easily firms can replace labor with capital, collected from 121 studies and coded for 71 study features.

@@ -18,6 +18,16 @@ tags:
 - Dentistry
 - Diagnostic Accuracy
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.rivera2025", package = "metadat")
+    View(dat.rivera2025)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.rivera2025, "dat.rivera2025.csv")`.'
 ---
 
 **SUMMARY:** Accuracy of two short questionnaires for detecting temporomandibular (jaw joint) disorders.

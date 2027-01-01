@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open the `Meta_Ana_` file for the outcome you want.'
 ---
 
 **SUMMARY:** Randomized trials comparing high-intensity interval training with continuous aerobic training in adults with overweight or obesity, measuring body fat by X-ray absorptiometry.

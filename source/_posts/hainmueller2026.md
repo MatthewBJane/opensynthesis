@@ -15,6 +15,17 @@ tags:
 - 'Economics'
 - 'Migration'
 - 'Labor'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `replication_package.zip`.'
+  - 'Unzip it and open `data/earnings_meta_dataset.csv`.'
+  files:
+  - name: 'data/earnings_meta_dataset.csv'
+    about: 'Earnings estimates used in the meta-analysis'
+  - name: 'data/study_characteristics.csv'
+    about: 'Characteristics of each included study'
+  - name: 'docs/codebook.md'
+    about: 'Explains every variable in the data'
 ---
 
 **SUMMARY:** Studies estimating how gaining citizenship changes the earnings of immigrants.

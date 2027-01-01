@@ -15,6 +15,10 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Environment'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Modeling studies comparing controlled with free drainage of farmland, measuring drainage outflow and nitrate loss.

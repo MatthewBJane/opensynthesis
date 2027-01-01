@@ -19,10 +19,27 @@ tags:
 - 'Evolution'
 - 'Animal Behavior'
 - 'Biology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `all_files.zip` (1.5 GB).'
+  - 'Unzip it and open `data_extracted.csv`.'
+  files:
+  - name: 'data_extracted.csv'
+    about: 'Data extracted again from primary studies'
+  - name: 'data_reported.csv'
+    about: 'Data as reported by earlier meta-analyses'
+  - name: 'matched_attractiveness.csv'
+    about: 'Signal and trait relationships matched to data'
+  - name: 'attractiveness_ids.csv'
+    about: 'Identifiers for each signal and trait'
+  - name: 'details_meta_studies.csv'
+    about: 'Details of the source meta-analyses'
+  - name: 'koch_alternative.csv'
+    about: 'Alternative version of the Koch data'
 ---
 
 **SUMMARY:** Animal studies relating how conspicuous sexual signals are to attractiveness, fitness benefits, condition and other traits of their bearers.
 
-**NOTE:** Effect sizes are Fisher's z. The data are inside one 1.5 GB zip shared with a companion paper.
+**NOTE:** Effect sizes are Fisher's z.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

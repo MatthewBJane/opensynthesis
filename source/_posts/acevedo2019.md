@@ -18,6 +18,23 @@ tags:
 - 'Ecology'
 - 'Evolution'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'replication_transmission_extracted_data.csv'
+    about: 'Raw data on replication and transmission'
+  - name: 'replication_transmission_studies_info.csv'
+    about: 'Study details for replication and transmission'
+  - name: 'replication_virulence_extracted_data2.csv'
+    about: 'Raw data on replication and virulence'
+  - name: 'replication_virulence_studies_info2.csv'
+    about: 'Study details for replication and virulence'
+  - name: 'virulence_transmission_extracted_data.csv'
+    about: 'Raw data on virulence and transmission'
+  - name: 'virulence_transmission_studies_info.csv'
+    about: 'Study details for virulence and transmission'
 ---
 
 **SUMMARY:** Empirical host-parasite studies measuring how parasite replication, virulence and transmission relate to each other.

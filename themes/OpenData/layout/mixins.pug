@@ -15,6 +15,24 @@ mixin keywords(item)
           | , 
         a(href=url_for(t.path))= t.name
 
+//- What to do after pressing Data. Text between backticks shows as code.
+mixin download(how)
+  - const ticks = s => s.split('`').map((t, i) => i % 2 ? '<code>' + escape_html(t) + '</code>' : escape_html(t)).join('')
+  .how
+    ol
+      each step, i in how.steps
+        li
+          != ticks(step)
+          if how.code && i === how.steps.length - 1
+            pre: code= how.code.trim()
+      each step in how.after || []
+        li!= ticks(step)
+    if how.files
+      p What each file holds:
+      ul
+        each file in how.files
+          li!= ticks(file.name.includes('`') ? file.name : '`' + file.name + '`') + ': ' + ticks(file.about)
+
 mixin links(item)
   if item.data_url
     a.primary(href=item.data_url) Data
@@ -34,6 +52,10 @@ mixin entry(item)
     +keywords(item)
     .links
       +links(item)
+      if item.download
+        details.get
+          summary How to get the data
+          +download(item.download)
       details
         summary= /<strong>SUMMARY:/.test(item.content) ? 'Summary' : 'Abstract'
         .abstract!= item.content.replace(/<strong>(ABSTRACT|SUMMARY):<\/strong>\s*/, '')

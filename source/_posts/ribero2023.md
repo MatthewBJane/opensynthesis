@@ -1,6 +1,6 @@
 ---
 title: 'Ribero and Filloy (2023)'
-subtitle: 'Geographical trends of soil-associated biodiversity changes due to tree plantations in South America: biome and climate constraints revealed through meta-analysis'
+subtitle: 'Geographical trends of soil-associated biodiversity changes due to tree plantations in South America: Biome and climate constraints revealed through meta-analysis'
 date: 2023/01/01
 authors:
 - 'Ribero, M N'

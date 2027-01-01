@@ -1,6 +1,6 @@
 ---
 title: 'Elliott and Meyer (2007)'
-subtitle: 'Incident diabetes in clinical trials of antihypertensive drugs: a network meta-analysis'
+subtitle: 'Incident diabetes in clinical trials of antihypertensive drugs: A network meta-analysis'
 date: 2007/01/01
 authors:
 - 'Elliott, W J'
@@ -16,6 +16,16 @@ tags:
 - 'Diabetes'
 - 'Cardiology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("multinma")
+    data("diabetes", package = "multinma")
+    View(diabetes)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(diabetes, "diabetes.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of blood pressure drugs, with new diabetes cases in each treatment group.

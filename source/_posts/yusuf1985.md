@@ -18,6 +18,16 @@ tags:
 - Medicine
 - Cardiology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.yusuf1985", package = "metadat")
+    View(dat.yusuf1985)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.yusuf1985, "dat.yusuf1985.csv")`.'
 ---
 
 **SUMMARY:** Trials of beta blockers during and after a heart attack, covering deaths and further heart attacks.

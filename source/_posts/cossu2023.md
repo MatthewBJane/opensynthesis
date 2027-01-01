@@ -1,6 +1,6 @@
 ---
 title: 'Cossu et al. (2023)'
-subtitle: 'Distribution and prevalence of Anaplasmataceae, Rickettsiaceae and Coxiellaceae in African ticks: a systematic review and meta-analysis'
+subtitle: 'Distribution and prevalence of Anaplasmataceae, Rickettsiaceae and Coxiellaceae in African ticks: A systematic review and meta-analysis'
 date: 2023/01/01
 authors:
 - 'Cossu, C A'
@@ -23,6 +23,10 @@ tags:
 - 'Epidemiology'
 - 'Infectious Disease'
 - 'Animals'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `AnaRickCox_ticks_230214.xlsx`.'
 ---
 
 **SUMMARY:** Studies that tested African hard ticks with molecular methods, measuring the prevalence of Anaplasma, Ehrlichia, Rickettsia and Coxiella bacteria.

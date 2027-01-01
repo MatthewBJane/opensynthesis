@@ -20,6 +20,14 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Surgery'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `study_level_final_34study_dataset.csv`.'
+  files:
+  - name: 'study_level_final_34study_dataset.csv'
+    about: 'Patients treated and resected per study'
+  - name: 'data_dictionary.csv'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Cohorts of patients with initially unresectable liver cancer given conversion therapy, recording how many went on to complete liver resection.

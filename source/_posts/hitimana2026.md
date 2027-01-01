@@ -21,6 +21,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Population-based studies in East Africa measuring the share of people with podoconiosis, a lower limb swelling disease.

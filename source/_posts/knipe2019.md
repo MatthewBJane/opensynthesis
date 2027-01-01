@@ -22,6 +22,10 @@ tags:
 - 'Psychiatry'
 - 'Mental Health'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from low- and middle-income countries reporting how many people with fatal or nonfatal suicidal behavior had a psychiatric disorder.

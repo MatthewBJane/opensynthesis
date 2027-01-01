@@ -18,6 +18,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Click Download All.'
+  - 'Unzip it and open the `Datasets` folder. It holds one spreadsheet for each outcome.'
 ---
 
 **SUMMARY:** Randomized trials comparing atosiban with nifedipine in women with preterm labor, measuring delay of delivery, maternal side effects, and newborn outcomes.

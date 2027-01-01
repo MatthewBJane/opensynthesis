@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from Asia reporting the share of patients with diarrhea who had confirmed Clostridium difficile infection.

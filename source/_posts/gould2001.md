@@ -19,6 +19,16 @@ tags:
 - 'Diagnostic Accuracy'
 - 'Oncology'
 - 'Pulmonology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("bamdit")
+    data("gould", package = "bamdit")
+    View(gould)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(gould, "gould.csv")`.'
 ---
 
 **SUMMARY:** Diagnostic studies of FDG-PET for detecting cancer in pulmonary nodules and masses.

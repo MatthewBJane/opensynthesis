@@ -20,6 +20,16 @@ tags:
 - 'Medicine'
 - 'Geriatrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.hipfrac", package = "altmeta")
+    View(dat.hipfrac)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.hipfrac, "dat.hipfrac.csv")`.'
 ---
 
 **SUMMARY:** Prospective cohort studies comparing mortality in older men with hip fracture against age- and sex-matched controls.

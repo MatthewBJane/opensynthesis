@@ -1,6 +1,6 @@
 ---
 title: 'Garcia et al. (2023)'
-subtitle: 'Non-occupational physical activity and risk of cardiovascular disease, cancer and mortality outcomes: a dose–response meta-analysis of large prospective studies'
+subtitle: 'Non-occupational physical activity and risk of cardiovascular disease, cancer and mortality outcomes: A dose–response meta-analysis of large prospective studies'
 date: 2023/01/01
 authors:
 - 'Garcia, L'
@@ -23,7 +23,7 @@ authors:
 - 'Brage, S'
 journal: 'British Journal of Sports Medicine'
 paper_url: 'https://doi.org/10.1136/bjsports-2022-105669'
-data_url: 'https://shiny.mrc-epid.cam.ac.uk/meta-analyses-physical-activity'
+data_url: 'https://shiny.epi.ims.cam.ac.uk/meta-analyses-physical-activity/'
 effect_size: 'Risk ratio'
 count: 196
 count_type: studies
@@ -32,6 +32,10 @@ tags:
 - 'Epidemiology'
 - 'Dose-Response'
 - 'Cardiology'
+download:
+  steps:
+  - 'Choose an outcome category, outcome and population.'
+  - 'Click Download data.'
 ---
 
 **SUMMARY:** Prospective cohort studies of adults relating non-occupational physical activity to cardiovascular disease, cancer, and mortality.

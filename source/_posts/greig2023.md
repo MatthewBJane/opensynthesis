@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Under Files, click `Meta-analysis data aggregate OSF.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing measured one-repetition maximums with those predicted from load-velocity relationships in barbell lifts, measuring prediction error.

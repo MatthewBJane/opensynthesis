@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Surgery'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Anatomical studies of human hearts reporting the number, origin and course of the sinoatrial nodal artery.

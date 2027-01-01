@@ -19,6 +19,16 @@ tags:
 - Medicine
 - Intensive Care
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.damico2009", package = "metadat")
+    View(dat.damico2009)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.damico2009, "dat.damico2009.csv")`.'
 ---
 
 **SUMMARY:** Trials of topical plus systemic antibiotics for preventing respiratory infections in intensive care.

@@ -1,6 +1,6 @@
 ---
 title: 'Thomas et al. (2022)'
-subtitle: 'Elemental and biochemical nutrient limitation of zooplankton: a meta-analysis'
+subtitle: 'Elemental and biochemical nutrient limitation of zooplankton: A meta-analysis'
 date: 2022/01/01
 authors:
 - 'Thomas, P K'

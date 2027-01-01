@@ -1,6 +1,6 @@
 ---
 title: 'Azarbad and Junker (2024)'
-subtitle: 'Biological and experimental factors that define the effectiveness of microbial inoculation on plant traits: a meta-analysis'
+subtitle: 'Biological and experimental factors that define the effectiveness of microbial inoculation on plant traits: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Azarbad, H'
@@ -15,10 +15,12 @@ tags:
 - 'Biology'
 - 'Plants'
 - 'Agriculture'
+download:
+  steps:
+  - 'Scroll to Supplementary data and download the Excel file.'
+  - 'Open it and find Supplementary Table S1.'
 ---
 
 **SUMMARY:** Experiments inoculating plants with bacteria or fungi, measuring plant traits against uninoculated controls.
-
-**NOTE:** The data are in Supplementary Table S1.
 
 **DATA:** Data at the linked page.

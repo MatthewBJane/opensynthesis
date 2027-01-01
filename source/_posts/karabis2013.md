@@ -1,6 +1,6 @@
 ---
 title: 'Karabis et al. (2013)'
-subtitle: 'Comparative efficacy of aclidinium versus glycopyrronium and tiotropium, as maintenance treatment of moderate to severe COPD patients: a systematic review and network meta-analysis'
+subtitle: 'Comparative efficacy of aclidinium versus glycopyrronium and tiotropium, as maintenance treatment of moderate to severe COPD patients: A systematic review and network meta-analysis'
 date: 2013/01/01
 authors:
 - 'Karabis, A'
@@ -18,10 +18,20 @@ tags:
 - 'Medicine'
 - 'Pulmonology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("MBNMAtime")
+    data("copd", package = "MBNMAtime")
+    View(copd)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(copd, "copd.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing tiotropium, aclidinium and placebo in moderate to severe chronic obstructive pulmonary disease, with change in lung function over time.
 
-**NOTE:** Covers tiotropium, aclidinium and placebo only, with 80 rows. Standard errors were imputed for three studies and sample sizes for one.
+**NOTE:** The dataset covers tiotropium, aclidinium and placebo only, with 80 rows. Standard errors were imputed for three studies and sample sizes for one.
 
 **DATA:** `copd` in the R package [MBNMAtime](https://rdrr.io/cran/MBNMAtime/man/copd.html) (GPL).

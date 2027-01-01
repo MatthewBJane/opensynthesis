@@ -1,6 +1,6 @@
 ---
 title: 'Stanyer et al. (2021)'
-subtitle: 'Subjective sleep quality and sleep architecture in patients with migraine: a meta-analysis'
+subtitle: 'Subjective sleep quality and sleep architecture in patients with migraine: A meta-analysis'
 date: 2021/01/01
 authors:
 - 'Stanyer, E C'
@@ -18,6 +18,11 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Sleep'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `data.zip`.'
+  - 'Unzip it and open the `.csv` files, one per sleep measure.'
 ---
 
 **SUMMARY:** Studies comparing sleep questionnaire scores and polysomnography measures between adults or children with migraine and healthy controls.

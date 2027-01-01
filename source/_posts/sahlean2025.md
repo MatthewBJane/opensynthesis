@@ -1,6 +1,6 @@
 ---
 title: 'Sahlean et al. (2025)'
-subtitle: 'Melanism in polymorphic terrestrial snakes: a meta-analysis and systematic review'
+subtitle: 'Melanism in polymorphic terrestrial snakes: A meta-analysis and systematic review'
 date: 2025/01/01
 authors:
 - 'Sahlean, T C'
@@ -18,6 +18,11 @@ tags:
 - 'Ecology'
 - 'Evolution'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `data_and_script.zip`.'
+  - 'Unzip it and open the Excel file.'
 ---
 
 **SUMMARY:** Field studies of snake species with dark and normal color forms, recording how common dark individuals are, by sex and body size.

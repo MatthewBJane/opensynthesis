@@ -16,6 +16,10 @@ tags:
 - 'Psychology'
 - 'Decision Making'
 - 'Cognitive Bias'
+download:
+  steps:
+  - 'Under Files, open the `Coding and analyses` folder and click `Omission-Bias-Coding-Sheet-Meta-v6-G.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing moral judgments, blame and decisions for harm caused by action and by inaction.

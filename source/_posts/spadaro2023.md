@@ -16,10 +16,19 @@ tags:
 - 'Psychology'
 - 'Prosocial Behavior'
 - 'Behavioral Economics'
+download:
+  steps:
+  - 'Under Components, open "Data", then "analyses_v1_OSF".'
+  - 'Under Files, click Download As Zip to get everything.'
+  files:
+  - name: 'gender_ES_indicators.csv'
+    about: 'Gender difference effect sizes and indicators'
+  - name: 'merged_gender_MR_dat_all.csv'
+    about: 'Study-level data for meta-regression'
 ---
 
 **SUMMARY:** Social dilemma experiments from 1961 to 2017 in 20 industrialized societies comparing cooperation between men and women.
 
-**NOTE:** Data files are in the "Data" component of the project; a second analysis uses 972 study-level cooperation rates.
+**NOTE:** A second analysis uses 972 study-level cooperation rates.
 
 **DATA:** Data on OSF.

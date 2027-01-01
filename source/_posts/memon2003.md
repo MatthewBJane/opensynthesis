@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("bayesmeta")
+    data("SidikJonkman2007", package = "bayesmeta")
+    View(SidikJonkman2007)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(SidikJonkman2007, "SidikJonkman2007.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing laparoscopic with open inguinal hernia repair, with counts of postoperative complications.

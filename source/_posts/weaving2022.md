@@ -17,6 +17,10 @@ tags:
 - 'Biology'
 - 'Ecology'
 - 'Climate Change'
+download:
+  steps:
+  - 'Under Files, click `Supplementary Data 1.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of 102 insect species measuring how upper and lower critical temperatures change with acclimation temperature.

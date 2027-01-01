@@ -1,6 +1,6 @@
 ---
 title: 'Schuetz et al. (2012)'
-subtitle: 'Use of 3x2 tables with an intention to diagnose approach to assess clinical performance of diagnostic tests: meta-analytical evaluation of coronary CT angiography studies'
+subtitle: 'Use of 3x2 tables with an intention to diagnose approach to assess clinical performance of diagnostic tests: Meta-analytical evaluation of coronary CT angiography studies'
 date: 2012/01/01
 authors:
 - 'Schuetz, G M'
@@ -16,6 +16,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("CopulaREMADA")
+    data("coronary", package = "CopulaREMADA")
+    View(coronary)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(coronary, "coronary.csv")`.'
 ---
 
 **SUMMARY:** Studies of how accurately coronary CT angiography detects coronary artery disease, with counts of non-evaluable results.

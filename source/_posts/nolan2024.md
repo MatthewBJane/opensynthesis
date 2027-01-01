@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, click `HC_Meta_Data_OSFready.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing gains in muscle size, power, and strength after resistance training between oral contraceptive users and non-users.

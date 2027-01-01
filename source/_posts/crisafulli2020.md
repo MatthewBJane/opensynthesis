@@ -1,6 +1,6 @@
 ---
 title: 'Crisafulli et al. (2020)'
-subtitle: 'Global epidemiology of Duchenne muscular dystrophy: an updated systematic review and meta-analysis'
+subtitle: 'Global epidemiology of Duchenne muscular dystrophy: An updated systematic review and meta-analysis'
 date: 2020/01/01
 authors:
 - 'Crisafulli, S'
@@ -19,6 +19,16 @@ tags:
 - Medicine
 - Epidemiology
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.crisafulli2020", package = "metadat")
+    View(dat.crisafulli2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.crisafulli2020, "dat.crisafulli2020.csv")`.'
 ---
 
 **SUMMARY:** Estimates of how many children are born with Duchenne muscular dystrophy, from several countries.

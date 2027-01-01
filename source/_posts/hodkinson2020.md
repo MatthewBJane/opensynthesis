@@ -1,6 +1,6 @@
 ---
 title: 'Hodkinson et al. (2020)'
-subtitle: 'Self-management interventions to reduce healthcare use and improve quality of life among patients with asthma: systematic review and network meta-analysis'
+subtitle: 'Self-management interventions to reduce healthcare use and improve quality of life among patients with asthma: Systematic review and network meta-analysis'
 date: 2020/01/01
 authors:
 - 'Hodkinson, A'
@@ -20,6 +20,15 @@ tags:
 - 'Medicine'
 - 'Pulmonology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open the `.xlsx` file for the outcome you want.'
+  files:
+  - name: 'Healthcare utilisation.xlsx'
+    about: 'Data for the healthcare use outcome'
+  - name: 'Quality of life.xlsx'
+    about: 'Data for the quality of life outcome'
 ---
 
 **SUMMARY:** Randomized trials of self-management support for people with asthma, measuring hospital admissions or emergency visits and quality of life.

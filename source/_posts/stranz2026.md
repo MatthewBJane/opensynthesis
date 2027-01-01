@@ -1,6 +1,6 @@
 ---
 title: 'Stranz et al. (2026)'
-subtitle: 'The cross-sectional relationship between body dysmorphic disorder and perfectionism: a meta-analysis'
+subtitle: 'The cross-sectional relationship between body dysmorphic disorder and perfectionism: A meta-analysis'
 date: 2026/01/01
 authors:
 - 'Stranz, R'
@@ -19,6 +19,10 @@ tags:
 - 'Psychology'
 - 'Psychiatry'
 - 'Personality'
+download:
+  steps:
+  - 'Under Files, click `Meta-analysis_BDD_perfectionism_coding.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Cross-sectional studies relating the severity of body dysmorphic disorder symptoms to perfectionism in clinical and general samples.

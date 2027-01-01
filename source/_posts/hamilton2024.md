@@ -17,6 +17,10 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Education'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of university students in the United Kingdom reporting the share who experienced childhood abuse, neglect, or household dysfunction.

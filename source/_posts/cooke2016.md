@@ -17,6 +17,16 @@ tags:
 - 'Psychology'
 - 'Behavior'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Cooke16", package = "metaSEM")
+    str(Cooke16)
+  after:
+  - '`Cooke16` is a list with several parts. Type `Cooke16$` and pick one to open it.'
 ---
 
 **SUMMARY:** Studies correlating theory of planned behavior variables (attitudes, norms, perceived control, intentions) with each other and with alcohol consumption.

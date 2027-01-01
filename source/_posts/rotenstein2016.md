@@ -21,6 +21,16 @@ tags:
 - 'Medicine'
 - 'Depression'
 - 'Education'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.beck17", package = "altmeta")
+    View(dat.beck17)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.beck17, "dat.beck17.csv")`.'
 ---
 
 **SUMMARY:** Studies of medical students screened with the Beck Depression Inventory, with the share scoring 17 or higher.

@@ -17,6 +17,16 @@ tags:
 - 'Psychology'
 - 'Executive Functions'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaselection")
+    data("self_control", package = "metaselection")
+    View(self_control)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(self_control, "self_control.csv")`.'
 ---
 
 **SUMMARY:** Studies of whether repeatedly practicing self-control improves later self-control, measured with laboratory tasks and everyday outcomes.

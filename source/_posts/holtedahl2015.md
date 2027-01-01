@@ -1,6 +1,6 @@
 ---
 title: 'Holtedahl et al. (2015)'
-subtitle: 'Placebo effects in trials evaluating 12 selected minimally invasive interventions: a systematic review and meta-analysis'
+subtitle: 'Placebo effects in trials evaluating 12 selected minimally invasive interventions: A systematic review and meta-analysis'
 date: 2015/01/01
 authors:
 - 'Holtedahl, R'
@@ -16,6 +16,10 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Pain'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `ES.xls`.'
 ---
 
 **SUMMARY:** Sham-controlled trials of minimally invasive procedures, measuring change from baseline to last follow-up in the active and sham groups.

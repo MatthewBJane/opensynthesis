@@ -1,6 +1,6 @@
 ---
 title: 'Ssentongo et al. (2022)'
-subtitle: 'Birth prevalence of neural tube defects in eastern Africa: a systematic review and meta-analysis'
+subtitle: 'Birth prevalence of neural tube defects in eastern Africa: A systematic review and meta-analysis'
 permalink: ssentongo2022-birth/
 date: 2022/01/01
 authors:
@@ -20,6 +20,10 @@ tags:
 - 'Infants'
 - 'Neurology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies counting neural tube defects among live births and stillbirths in eastern African countries.

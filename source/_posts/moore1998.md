@@ -18,6 +18,16 @@ tags:
 - Medicine
 - Pain
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.moore1998", package = "metadat")
+    View(dat.moore1998)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.moore1998, "dat.moore1998.csv")`.'
 ---
 
 **SUMMARY:** Placebo-controlled trials of topical anti-inflammatory drugs for acute pain, with successful pain relief.

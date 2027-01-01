@@ -16,10 +16,12 @@ tags:
 - 'Medicine'
 - 'HIV'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Studies of adults with HIV receiving antiretroviral therapy, comparing food insecurity between women and men.
-
-**NOTE:** Stata file.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -1,6 +1,6 @@
 ---
 title: 'Benmassaoud et al. (2020)'
-subtitle: 'Treatment for ascites in adults with decompensated liver cirrhosis: a network meta-analysis'
+subtitle: 'Treatment for ascites in adults with decompensated liver cirrhosis: A network meta-analysis'
 date: 2020/01/01
 authors:
 - 'Benmassaoud, A'
@@ -28,6 +28,18 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Ascites.zip`.'
+  - 'Unzip it and read `Instructions for people who want to reproduce the results.docx`.'
+  - 'Open the `Stata` folder for spreadsheets of effects by outcome.'
+  files:
+  - name: '`Stata` folder'
+    about: 'Effects and standard errors by outcome'
+  - name: '`OpenFiles` folder'
+    about: 'OpenBUGS data and output for each outcome'
+  - name: 'Abbreviations Ascites.xlsx'
+    about: 'Explains the abbreviations used in files'
 ---
 
 **SUMMARY:** Randomized trials comparing treatments for ascites in adults with cirrhosis, with mortality, adverse events and resolution of ascites measured.

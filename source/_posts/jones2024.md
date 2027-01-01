@@ -1,6 +1,6 @@
 ---
 title: 'Jones et al. (2024)'
-subtitle: 'HIV incidence among women engaging in sex work in sub-Saharan Africa: a systematic review and meta-analysis'
+subtitle: 'HIV incidence among women engaging in sex work in sub-Saharan Africa: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Jones, H S'
@@ -27,6 +27,10 @@ tags:
 - 'Medicine'
 - 'HIV'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `inputs/study_data.csv`.'
 ---
 
 **SUMMARY:** Studies of new HIV infections among women who engage in sex work in sub-Saharan Africa, compared with matched estimates for all women.

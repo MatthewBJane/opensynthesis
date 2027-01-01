@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** North American studies evaluating the accuracy of laboratory tests for Lyme disease at different disease stages.

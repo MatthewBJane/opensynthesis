@@ -1,6 +1,6 @@
 ---
 title: 'Bourke et al. (2025)'
-subtitle: 'Children''s and adolescents'' actual motor competence, perceived physical competence and physical activity: a structural equation modelling meta-analysis'
+subtitle: 'Children''s and adolescents'' actual motor competence, perceived physical competence and physical activity: A structural equation modelling meta-analysis'
 date: 2025/01/01
 authors:
 - 'Bourke, M'
@@ -19,6 +19,10 @@ tags:
 - 'Psychology'
 - 'Sport'
 - 'Children'
+download:
+  steps:
+  - 'Under Files, click `FMSSEMMETA.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of children and adolescents correlating actual motor competence, perceived physical competence and physical activity.

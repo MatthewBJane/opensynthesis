@@ -20,10 +20,22 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Infants'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S4 File'
+    about: 'Summary of the data from studies'
+  - name: 'S1 Table'
+    about: 'Clinical signs reported in each study'
+  - name: 'S2 Table'
+    about: 'Infant death details from each study'
+  - name: 'S1 Dataset'
+    about: 'Data extraction form as a spreadsheet'
 ---
 
 **SUMMARY:** Studies of infants with congenital Chagas disease reporting how many showed clinical signs or died.
-
-**NOTE:** The data are in a Word document; the data extraction form (XLSX) is S1 Dataset (s007).
 
 **DATA:** Data in the journal's supporting files (CC BY).

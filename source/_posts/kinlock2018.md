@@ -22,6 +22,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `LDGMetaAnalysis_CompleteData.csv`.'
 ---
 
 **SUMMARY:** Studies that related species richness to latitude in bacteria, protists, plants, fungi, and animals.

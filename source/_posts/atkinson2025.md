@@ -21,10 +21,22 @@ tags:
 - 'Obstetrics'
 - 'Children'
 - 'Neurology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S2 Appendix'
+    about: 'Data for the unadjusted analyses'
+  - name: 'S3 Appendix'
+    about: 'Data for the adjusted analyses'
+  - name: 'S1 Text'
+    about: 'References for the included studies'
 ---
 
 **SUMMARY:** Observational studies comparing children born after hypertensive and unaffected pregnancies on neurodevelopmental disabilities, intelligence, and educational outcomes.
 
-**NOTE:** Mean differences are used for IQ. The adjusted data are in a second file (s003), and the study references are in s005.
+**NOTE:** Mean differences are used for IQ.
 
 **DATA:** Data in the journal's supporting files (CC BY).

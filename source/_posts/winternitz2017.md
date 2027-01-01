@@ -1,6 +1,6 @@
 ---
 title: 'Winternitz et al. (2017)'
-subtitle: 'Patterns of MHC-dependent mate selection in humans and nonhuman primates: a meta-analysis'
+subtitle: 'Patterns of MHC-dependent mate selection in humans and nonhuman primates: A meta-analysis'
 date: 2017/01/01
 authors:
 - 'Winternitz, J'
@@ -18,6 +18,10 @@ tags:
 - 'Evolution'
 - 'Genetics'
 - 'Attraction'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `human.primate.matechoice.csv`.'
 ---
 
 **SUMMARY:** Studies of humans and other primates that related MHC gene similarity or diversity to mate choice.

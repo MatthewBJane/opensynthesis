@@ -23,6 +23,16 @@ tags:
 - Neurology
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.stowe2010", package = "metadat")
+    View(dat.stowe2010)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.stowe2010, "dat.stowe2010.csv")`.'
 ---
 
 **SUMMARY:** Trials of three drug classes added to levodopa for Parkinson's disease, with hours of off-time per day.

@@ -21,6 +21,10 @@ tags:
 - 'Obstetrics'
 - 'Urology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Case-control and cohort studies relating maternal smoking, diabetes, alcohol use and body mass index to undescended testes in newborn boys.

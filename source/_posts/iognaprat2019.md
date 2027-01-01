@@ -1,6 +1,6 @@
 ---
 title: 'Iogna Prat et al. (2019)'
-subtitle: 'Antibiotic treatment for spontaneous bacterial peritonitis in people with decompensated liver cirrhosis: a network meta-analysis'
+subtitle: 'Antibiotic treatment for spontaneous bacterial peritonitis in people with decompensated liver cirrhosis: A network meta-analysis'
 date: 2019/01/01
 authors:
 - 'Iogna Prat, L'
@@ -30,6 +30,16 @@ tags:
 - 'Gastroenterology'
 - 'Network Meta-Analysis'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `SBPTreatment.zip`.'
+  - 'Unzip it and read `Instructions for people who want to reproduce the results.docx`.'
+  - 'Open the `OpenFiles` folder, pick an outcome, and open a `Data.txt` file.'
+  files:
+  - name: 'Files named `Data.txt` in `OpenFiles`'
+    about: 'Model input data for each outcome'
+  - name: 'Abbreviations SBP treatment.xlsx'
+    about: 'Explains abbreviations used in the files'
 ---
 
 **SUMMARY:** Randomized trials comparing antibiotics in adults with cirrhosis and spontaneous bacterial peritonitis, with mortality, adverse events and resolution of infection measured.

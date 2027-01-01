@@ -21,6 +21,10 @@ tags:
 - 'Neurology'
 - 'Pulmonology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Observational studies of stroke patients in Ethiopia, measuring how many developed aspiration pneumonia.

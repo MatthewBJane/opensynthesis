@@ -1,6 +1,6 @@
 ---
 title: 'Shekhova et al. (2024)'
-subtitle: 'Age difference of patients with and without invasive aspergillosis: a systematic review and meta-analysis'
+subtitle: 'Age difference of patients with and without invasive aspergillosis: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Shekhova, E'
@@ -19,6 +19,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Under Files, click `age_IA_systematic_2023.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Retrospective observational studies comparing the age of patients with and without invasive aspergillosis, a serious fungal infection.

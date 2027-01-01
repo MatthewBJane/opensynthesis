@@ -1,6 +1,6 @@
 ---
 title: 'Petsch et al. (2022)'
-subtitle: 'Non-native species drive biotic homogenization, but it depends on the realm, beta diversity facet and study design: a meta-analytic systematic review'
+subtitle: 'Non-native species drive biotic homogenization, but it depends on the realm, beta diversity facet and study design: A meta-analytic systematic review'
 date: 2022/01/01
 authors:
 - 'Petsch, D K'

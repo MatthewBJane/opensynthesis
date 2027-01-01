@@ -1,6 +1,6 @@
 ---
 title: 'Abgrall et al. (2019)'
-subtitle: 'Soil fauna responses to invasive alien plants are determined by trophic groups and habitat structure: a global meta-analysis'
+subtitle: 'Soil fauna responses to invasive alien plants are determined by trophic groups and habitat structure: A global meta-analysis'
 date: 2019/01/01
 authors:
 - 'Abgrall, C'

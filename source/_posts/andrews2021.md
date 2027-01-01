@@ -17,6 +17,16 @@ tags:
 - 'Psychology'
 - 'Children'
 - 'Executive Functions'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("RoBMA")
+    data("Andrews2021", package = "RoBMA")
+    View(Andrews2021)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Andrews2021, "Andrews2021.csv")`.'
 ---
 
 **SUMMARY:** Studies relating household disorganization and instability to executive functions in children.

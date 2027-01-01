@@ -1,6 +1,6 @@
 ---
 title: 'Kunath et al. (2015)'
-subtitle: 'Gonadotropin-releasing hormone antagonists versus standard androgen suppression therapy for advanced prostate cancer: a systematic review with meta-analysis'
+subtitle: 'Gonadotropin-releasing hormone antagonists versus standard androgen suppression therapy for advanced prostate cancer: A systematic review with meta-analysis'
 date: 2015/01/01
 authors:
 - 'Kunath, F'
@@ -24,10 +24,15 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Urology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `GnRH antagonist versus standard AST_for Dryad.rm5`.'
+  - 'Open it in RevMan.'
 ---
 
 **SUMMARY:** Controlled studies of men with advanced prostate cancer comparing GnRH antagonists with standard androgen suppression on mortality, treatment failure, quality of life and adverse events.
 
-**NOTE:** RevMan (.rm5) file. Quality of life was pooled as mean differences.
+**NOTE:** Quality of life was pooled as mean differences.
 
 **DATA:** Data on Dryad (CC0).

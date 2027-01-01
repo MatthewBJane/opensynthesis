@@ -1,6 +1,6 @@
 ---
 title: 'Crocker et al. (2018)'
-subtitle: 'Impact of patient and public involvement on enrolment and retention in clinical trials: systematic review and meta-analysis'
+subtitle: 'Impact of patient and public involvement on enrolment and retention in clinical trials: Systematic review and meta-analysis'
 date: 2018/01/01
 authors:
 - 'Crocker, J C'
@@ -19,6 +19,16 @@ count: 19
 count_type: studies
 tags:
 - 'Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("boutliers")
+    data("PPI", package = "boutliers")
+    View(PPI)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(PPI, "PPI.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing trial enrollment with and without patient and public involvement in planning or running clinical trials.

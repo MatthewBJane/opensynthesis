@@ -16,6 +16,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.smith", package = "altmeta")
+    View(dat.smith)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.smith, "dat.smith.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing ultrasound with surgical findings for detecting partial thickness rotator cuff tears in adults.

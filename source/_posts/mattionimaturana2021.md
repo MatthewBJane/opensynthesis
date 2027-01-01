@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metabolic")
+    data("metabolic_meta", package = "metabolic")
+    View(metabolic_meta)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(metabolic_meta, "metabolic_meta.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing high-intensity interval exercise with moderate-intensity continuous training on fitness, body composition, blood pressure, blood lipids and glucose metabolism.

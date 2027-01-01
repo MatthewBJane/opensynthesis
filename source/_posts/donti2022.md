@@ -17,6 +17,9 @@ count_type: studies
 tags:
 - 'Sport'
 - 'Children'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Controlled trials of stretching training in children and adolescents, measuring joint range of motion.

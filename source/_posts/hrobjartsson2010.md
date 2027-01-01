@@ -13,6 +13,16 @@ count: 109
 count_type: studies
 tags:
 - 'Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.ha", package = "altmeta")
+    View(dat.ha)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.ha, "dat.ha.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing placebo with no treatment across clinical conditions, with patient-reported outcomes.

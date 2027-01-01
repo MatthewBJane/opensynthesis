@@ -1,6 +1,6 @@
 ---
 title: 'Someko et al. (2026)'
-subtitle: 'Diagnostic prediction model for bacteraemia: an updated systematic review and meta-analysis'
+subtitle: 'Diagnostic prediction model for bacteraemia: An updated systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Someko, H'
@@ -24,6 +24,10 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies developing or validating models that predict bloodstream infection in adults and children having blood cultures, with measures of discrimination and calibration.

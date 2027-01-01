@@ -1,6 +1,6 @@
 ---
 title: 'Amendolara et al. (2024)'
-subtitle: 'Effectiveness of osteopathic craniosacral techniques: a meta-analysis'
+subtitle: 'Effectiveness of osteopathic craniosacral techniques: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Amendolara, A'
@@ -18,10 +18,19 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `aamendolara/COMM-Meta-Analysis-V1.0.0.zip`.'
+  - 'Unzip it and open `Effect_Size_Data.csv`.'
+  files:
+  - name: 'Effect_Size_Data.csv'
+    about: 'Compiled effect sizes with outcome categories'
+  - name: 'Effect_size.xlsx'
+    about: 'Effect sizes plus per-study means, SDs'
+  - name: 'Summary Table complete.xlsx'
+    about: 'Interventions, outcomes and results by study'
 ---
 
 **SUMMARY:** Randomized trials of craniosacral therapy against standard care, sham, or no treatment in adults and children, measuring clinical outcomes such as pain and disability.
-
-**NOTE:** The data are inside a zip file.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

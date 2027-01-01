@@ -15,10 +15,17 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'FE genetic diversity database.xlsx'
+    about: 'Effect sizes for plant genetic diversity'
+  - name: 'Comparison of genetic vs species diversity effects.xlsx'
+    about: 'Genetic versus species diversity effect sizes'
 ---
 
 **SUMMARY:** Experiments that varied the genotypic richness of plant stands and measured arthropod abundance, diversity, and plant damage.
-
-**NOTE:** A second file compares genetic and species diversity effects within the same studies.
 
 **DATA:** Data on Dryad (CC0).

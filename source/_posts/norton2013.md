@@ -18,6 +18,16 @@ tags:
 - 'Psychology'
 - 'Mental Health'
 - 'Depression'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSEM")
+    data("Norton13", package = "metaSEM")
+    str(Norton13)
+  after:
+  - '`Norton13` is a list with several parts. Type `Norton13$` and pick one to open it.'
 ---
 
 **SUMMARY:** Samples that completed the Hospital Anxiety and Depression Scale, with correlations among its 14 items.

@@ -1,6 +1,6 @@
 ---
 title: 'Jiang et al. (2018)'
-subtitle: 'Diagnostic accuracy of point shear wave elastography and transient elastography for staging hepatic fibrosis in patients with non-alcoholic fatty liver disease: a meta-analysis'
+subtitle: 'Diagnostic accuracy of point shear wave elastography and transient elastography for staging hepatic fibrosis in patients with non-alcoholic fatty liver disease: A meta-analysis'
 permalink: jiang2018-diagnostic/
 date: 2018/01/01
 authors:

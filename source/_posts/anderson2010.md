@@ -21,6 +21,16 @@ tags:
 - 'Psychology'
 - 'Behavior'
 - 'Experimental'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("RoBMA")
+    data("Anderson2010", package = "RoBMA")
+    View(Anderson2010)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Anderson2010, "Anderson2010.csv")`.'
 ---
 
 **SUMMARY:** Experiments testing the effect of violent video games on aggressive behavior.

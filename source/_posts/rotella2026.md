@@ -17,6 +17,15 @@ tags:
 - 'Psychology'
 - 'Prosocial Behavior'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `mlma_data_update.csv`.'
+  files:
+  - name: 'mlma_data_update.csv'
+    about: 'Effect sizes and coded study features'
+  - name: 'mlma_data codebook.xlsx'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Experiments testing whether behaving morally first leads people to act less morally afterward, coded for whether participants were being observed.

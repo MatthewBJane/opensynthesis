@@ -1,6 +1,6 @@
 ---
 title: 'Mayo-Wilson et al. (2014)'
-subtitle: 'Psychological and pharmacological interventions for social anxiety disorder in adults: a systematic review and network meta-analysis'
+subtitle: 'Psychological and pharmacological interventions for social anxiety disorder in adults: A systematic review and network meta-analysis'
 permalink: mayowilson2014-psychological/
 date: 2014/01/01
 authors:
@@ -22,6 +22,16 @@ tags:
 - 'Psychiatry'
 - 'Mental Health'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("multinma")
+    data("social_anxiety", package = "multinma")
+    View(social_anxiety)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(social_anxiety, "social_anxiety.csv")`.'
 ---
 
 **SUMMARY:** Clinical trials of drug, psychological and self-help treatments for adults with social anxiety disorder, measuring social anxiety symptoms.

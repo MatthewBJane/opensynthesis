@@ -20,10 +20,12 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Cross-sectional studies of women screened or referred for cervical examination, measuring the association between bacterial vaginosis and precancerous cervical lesions.
-
-**NOTE:** The data file is a Word document.
 
 **DATA:** Data in the journal's supporting files (CC BY).

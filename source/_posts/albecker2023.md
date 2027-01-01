@@ -1,6 +1,6 @@
 ---
 title: 'Albecker et al. (2023)'
-subtitle: 'Developmental plasticity in anurans: meta-analysis reveals effects of larval environments on size at metamorphosis and timing of metamorphosis'
+subtitle: 'Developmental plasticity in anurans: Meta-analysis reveals effects of larval environments on size at metamorphosis and timing of metamorphosis'
 date: 2023/01/01
 authors:
 - 'Albecker, M A'

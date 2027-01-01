@@ -1,6 +1,6 @@
 ---
 title: 'Gallagher et al. (2022)'
-subtitle: 'Effects of climate on salmonid productivity: a global meta-analysis across freshwater ecosystems'
+subtitle: 'Effects of climate on salmonid productivity: A global meta-analysis across freshwater ecosystems'
 date: 2022/01/01
 authors:
 - 'Gallagher, B K'
@@ -15,6 +15,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Climate Change'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Gallagher_et_al_Meta-Analysis_Database_Updated_May_2022.csv`.'
 ---
 
 **SUMMARY:** Studies relating temperature, precipitation or other climate variables to the productivity of salmon, trout and related fish in fresh water.

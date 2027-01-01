@@ -16,6 +16,16 @@ tags:
 - 'Medicine'
 - 'Alternative Medicine'
 - 'Mental Health'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("ra4bayesmeta")
+    data("aa", package = "ra4bayesmeta")
+    View(aa)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(aa, "aa.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of ear acupuncture versus sham acupuncture for cocaine dependence, measuring failure to complete treatment.

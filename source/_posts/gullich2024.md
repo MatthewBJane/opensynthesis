@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, click `Güllich Barth Early talent promotion 141023 - ESM1.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies comparing the age at which higher- and lower-performing junior and senior athletes entered talent promotion programs.

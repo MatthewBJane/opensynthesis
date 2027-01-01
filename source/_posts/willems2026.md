@@ -1,6 +1,6 @@
 ---
 title: 'Willems et al. (2026)'
-subtitle: 'Social determinants of health and epigenetic clocks: a systematic review and meta-analysis of 140 studies'
+subtitle: 'Social determinants of health and epigenetic clocks: A systematic review and meta-analysis of 140 studies'
 date: 2026/01/01
 authors:
 - 'Willems, Y E'
@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Biology'
 - 'Sociology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies relating socioeconomic status or race and ethnicity to biological aging measured with epigenetic clocks.

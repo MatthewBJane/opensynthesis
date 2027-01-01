@@ -18,6 +18,10 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Macdonald_et_al._S2.csv`.'
 ---
 
 **SUMMARY:** Studies comparing the body condition of reptiles and amphibians between disturbed and undisturbed habitats.

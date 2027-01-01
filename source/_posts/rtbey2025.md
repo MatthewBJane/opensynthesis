@@ -24,6 +24,10 @@ tags:
 - 'Bullying'
 - 'Children'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Observational studies of school-aged adolescents in Africa measuring the prevalence of bullying victimization and factors associated with it.

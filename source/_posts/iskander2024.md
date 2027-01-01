@@ -1,6 +1,6 @@
 ---
 title: 'Iskander et al. (2024)'
-subtitle: 'The benefits and risks of receiving investigational solid tumor drugs in randomized trials: a systematic review and meta-analysis'
+subtitle: 'The benefits and risks of receiving investigational solid tumor drugs in randomized trials: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Iskander, R'
@@ -18,6 +18,16 @@ count_type: effect sizes
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metamedian")
+    data("dat.lung", package = "metamedian")
+    View(dat.lung)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.lung, "dat.lung.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of investigational drugs for non-small cell lung cancer, with median overall survival in experimental and comparator groups.

@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, click `28 Feb - Derma project (version 1).xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Trials of topical clascoterone and oral spironolactone for acne vulgaris, measuring lesion counts and treatment success.

@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Environmental Health'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies comparing bone mineral density or content between people living in urban and rural areas of high, middle, and low income countries.

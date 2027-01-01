@@ -19,10 +19,22 @@ tags:
 - 'Agriculture'
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S2 Data'
+    about: 'Data from the bird exclosure experiments'
+  - name: 'S3 Data'
+    about: 'Data from bird damage mitigation experiments'
+  - name: 'S4 Data'
+    about: 'Data from the attitude surveys'
 ---
 
 **SUMMARY:** Field experiments comparing crop production between plots open to birds and plots where birds were kept out.
 
-**NOTE:** Counts are for the exclosure experiments. Bird damage mitigation experiments are in S3 Data and attitude surveys in S4 Data.
+**NOTE:** Counts are for the exclosure experiments.
 
 **DATA:** Data in the journal's supporting files (CC BY).

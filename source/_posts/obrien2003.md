@@ -1,6 +1,7 @@
 ---
-title: 'O''Brien, Ray, and Chan (2003)'
+title: 'O''Brien et al. (2003)'
 subtitle: 'Maternal body mass index and the risk of preeclampsia: A systematic overview'
+permalink: o-brien-ray-and-chan-2003/
 date: 2003/01/01
 authors:
 - 'O''Brien, T E'
@@ -17,6 +18,16 @@ tags:
 - Obstetrics
 - Epidemiology
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.obrien2003", package = "metadat")
+    View(dat.obrien2003)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.obrien2003, "dat.obrien2003.csv")`.'
 ---
 
 **SUMMARY:** Cohort studies of a mother's body mass index and her risk of preeclampsia, with cases by weight group.

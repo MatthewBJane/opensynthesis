@@ -15,6 +15,16 @@ tags:
 - 'Cardiology'
 - 'Epidemiology'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("mixmeta")
+    data("fibrinogen", package = "mixmeta")
+    View(fibrinogen)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(fibrinogen, "fibrinogen.csv")`.'
 ---
 
 **SUMMARY:** Prospective cohort studies of blood fibrinogen level and later coronary heart disease.

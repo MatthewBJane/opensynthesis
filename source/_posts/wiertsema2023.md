@@ -19,10 +19,17 @@ tags:
 - 'Bullying'
 - 'Children'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the file for your outcome.'
+  files:
+  - name: 'Files with `unadjusted effect`'
+    about: 'Unadjusted effects, one file per outcome'
+  - name: 'Files with `_adjusted`'
+    about: 'Adjusted effects, one file per outcome'
 ---
 
 **SUMMARY:** Longitudinal studies relating bullying perpetration in childhood and adolescence to later popularity, acceptance, rejection and social preference among peers.
-
-**NOTE:** Data are split into one file per outcome, for adjusted and unadjusted effects.
 
 **DATA:** Data on OSF.

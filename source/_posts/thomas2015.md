@@ -1,6 +1,6 @@
 ---
 title: 'Thomas et al. (2015)'
-subtitle: 'Risk of neuropsychiatric adverse events associated with varenicline: systematic review and meta-analysis'
+subtitle: 'Risk of neuropsychiatric adverse events associated with varenicline: Systematic review and meta-analysis'
 date: 2015/01/01
 authors:
 - 'Thomas, K H'
@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Smoking'
 - 'Depression'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("robustmeta")
+    data("varenicline", package = "robustmeta")
+    View(varenicline)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(varenicline, "varenicline.csv")`.'
 ---
 
 **SUMMARY:** Randomized placebo-controlled trials of varenicline, measuring depression as an adverse event.

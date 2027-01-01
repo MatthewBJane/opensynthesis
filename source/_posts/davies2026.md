@@ -1,6 +1,6 @@
 ---
 title: 'Davies et al. (2026)'
-subtitle: 'Effectiveness of interventions to increase vaccine uptake: component network meta-analysis'
+subtitle: 'Effectiveness of interventions to increase vaccine uptake: Component network meta-analysis'
 date: 2026/01/01
 authors:
 - 'Davies, S R'
@@ -30,6 +30,10 @@ tags:
 - 'Vaccines'
 - 'Intervention'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Randomized trials of programs to increase vaccine uptake, coded by content and delivery components, measuring how many participants were vaccinated.

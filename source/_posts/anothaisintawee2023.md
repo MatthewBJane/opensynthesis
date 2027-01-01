@@ -23,10 +23,22 @@ tags:
 - 'Medicine'
 - 'Network Meta-Analysis'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Table'
+    about: 'Hospital mortality data, severe melioidosis'
+  - name: 'S2 Table'
+    about: 'Disease recurrence data, eradication therapy'
+  - name: 'S3 Table'
+    about: 'Drug discontinuation data, eradication therapy'
+  - name: 'S4 Table'
+    about: 'Adverse drug event data, eradication therapy'
 ---
 
 **SUMMARY:** Randomized trials comparing drug treatments for severe melioidosis or eradication therapy, measuring hospital mortality, recurrence, drug discontinuation, and adverse events.
-
-**NOTE:** This file covers hospital mortality in severe melioidosis; eradication therapy data are in S2 to S4 Tables (s002 to s004). All are Word documents.
 
 **DATA:** Data in the journal's supporting files (CC BY).

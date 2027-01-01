@@ -1,6 +1,6 @@
 ---
 title: 'Killin et al. (2014)'
-subtitle: 'The effect of funding sources on donepezil randomised controlled trial outcome: a meta-analysis'
+subtitle: 'The effect of funding sources on donepezil randomised controlled trial outcome: A meta-analysis'
 date: 2014/01/01
 authors:
 - 'Killin, L O J'
@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Research Funding'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Data for Dryad.xlsx`.'
 ---
 
 **SUMMARY:** Placebo-controlled trials of donepezil in Alzheimer disease, measuring cognitive test scores in industry-funded and independent trials.

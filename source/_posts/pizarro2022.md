@@ -21,10 +21,20 @@ tags:
 - 'Psychology'
 - 'Emotional Cognition'
 - 'Sociology'
+download:
+  steps:
+  - 'Under Components, open "Data and Syntax".'
+  - 'Under Files, click `data_main.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'data_main.xlsx'
+    about: 'Main data for the meta-analysis'
+  - name: 'world dimensions by country (2015).xlsx'
+    about: 'Country scores on world dimensions'
+  - name: 'cultural value orientations by country (1988-2007).xlsx'
+    about: 'Country scores on cultural value orientations'
 ---
 
 **SUMMARY:** Studies relating collective effervescence at demonstrations, celebrations and religious events to emotions, group identity, social integration and empowerment.
-
-**NOTE:** The data file is in the "Data and Syntax" component of the project.
 
 **DATA:** Data on OSF.

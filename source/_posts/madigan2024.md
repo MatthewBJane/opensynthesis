@@ -23,6 +23,17 @@ tags:
 - 'Psychology'
 - 'Attachment Styles'
 - 'Child-Parent Relationships'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Full Dataset - OSF.csv`.'
+  files:
+  - name: 'Full Dataset - OSF.csv'
+    about: 'Full data set of included studies'
+  - name: 'MotherFatherSamples - OSF.csv'
+    about: 'Samples with both mothers and fathers'
+  - name: 'ACD Comparison - OSF.csv'
+    about: 'Data for the ACD comparison analysis'
 ---
 
 **SUMMARY:** Studies relating mothers’ and fathers’ sensitive caregiving to the security of their child’s attachment.

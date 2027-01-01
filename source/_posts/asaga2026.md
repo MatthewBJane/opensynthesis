@@ -19,6 +19,16 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S3 Table'
+    about: 'Extracted data with field definitions'
+  - name: 'S1 Table'
+    about: 'Study characteristics and exclusion counts'
 ---
 
 **SUMMARY:** Studies of dengue, chikungunya, yellow fever, Rift Valley fever and Zika in African populations, measuring severe disease and death.

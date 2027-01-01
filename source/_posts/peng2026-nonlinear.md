@@ -19,10 +19,13 @@ tags:
 - 'Geriatrics'
 - 'Cognitive'
 - 'Dose-Response'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
+  - 'Find the extracted data table inside.'
 ---
 
 **SUMMARY:** Randomized trials of mind-body exercise in adults aged 60 or older with mild cognitive impairment, measuring global cognition and specific cognitive domains.
-
-**NOTE:** The extracted data are inside a Word document with other supplementary material.
 
 **DATA:** Data in the journal's supporting files (CC BY).

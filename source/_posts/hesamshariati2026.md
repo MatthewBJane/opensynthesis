@@ -1,6 +1,6 @@
 ---
 title: 'Hesam-Shariati et al. (2026)'
-subtitle: 'Psychosocial factors associated with pain in spinal cord injury: a systematic review and meta-analysis'
+subtitle: 'Psychosocial factors associated with pain in spinal cord injury: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Hesam-Shariati, N'
@@ -25,6 +25,10 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Psychology'
+download:
+  steps:
+  - 'Under Files, click `Data.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of adults with chronic spinal cord injury relating pain intensity to psychosocial factors such as depression, anxiety, and self-efficacy.

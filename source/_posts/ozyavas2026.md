@@ -14,6 +14,9 @@ tags:
 - 'Dentistry'
 - 'Reliability Generalization'
 - 'Psychology'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies using the Modified Dental Anxiety Scale, recording its internal consistency along with sample and study characteristics.

@@ -19,10 +19,18 @@ tags:
 - 'Psychology'
 - 'Emotional Cognition'
 - 'Observational'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S6 File'
+    about: 'Correlations for overall alexithymia'
+  - name: 'S7 to S9 Files'
+    about: 'Correlations for the three alexithymia facets'
 ---
 
 **SUMMARY:** Cross-sectional studies correlating self-reported interoception with alexithymia, overall and for its three facets.
-
-**NOTE:** S6 File covers global alexithymia; the three facets are in S7, S8 and S9 Files.
 
 **DATA:** Data in the journal's supporting files (CC BY).

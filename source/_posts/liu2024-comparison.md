@@ -19,6 +19,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Urology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials comparing tolterodine with alpha-blockers in patients with ureteral stents, measuring stent symptom questionnaire scores and side effects.

@@ -19,6 +19,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Cardiology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Whole_grain_effect_on_cardiovascular_outcomes.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials comparing whole grain with refined grain or placebo diets in adults, measuring blood lipids, glucose, inflammation, blood pressure and body composition.

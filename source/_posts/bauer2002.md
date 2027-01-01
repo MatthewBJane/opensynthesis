@@ -17,6 +17,16 @@ tags:
 - Medicine
 - Urology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.bauer2002", package = "metadat")
+    View(dat.bauer2002)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bauer2002, "dat.bauer2002.csv")`.'
 ---
 
 **SUMMARY:** Placebo-controlled trials of the bacterial extract OM-89 (Uro-Vaxom) for preventing repeat urinary tract infections.

@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `data_as_final_Dryad.txt`.'
 ---
 
 **SUMMARY:** Studies that correlated species abundance with environmental suitability predicted by ecological niche models for plants, vertebrates, and invertebrates.

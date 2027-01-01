@@ -1,6 +1,6 @@
 ---
 title: 'Plaz Torres et al. (2021)'
-subtitle: 'Secondary prevention of variceal bleeding in adults with previous oesophageal variceal bleeding due to decompensated liver cirrhosis: a network meta-analysis'
+subtitle: 'Secondary prevention of variceal bleeding in adults with previous oesophageal variceal bleeding due to decompensated liver cirrhosis: A network meta-analysis'
 date: 2021/01/01
 authors:
 - 'Plaz Torres, M C'
@@ -33,6 +33,9 @@ tags:
 - 'Gastroenterology'
 - 'Network Meta-Analysis'
 - 'Medicine'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Appendix 2 Raw data.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials in people with cirrhosis and earlier variceal bleeding, comparing treatments on death, rebleeding, and adverse events.

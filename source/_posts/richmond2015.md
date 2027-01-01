@@ -21,10 +21,22 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Cognitive Behavioral Therapy'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'The data are in a table in this PDF.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Dataset'
+    about: 'Outcome data for disability'
+  - name: 'S2 Dataset'
+    about: 'Outcome data for pain'
+  - name: 'S3 Dataset'
+    about: 'Outcome data for quality of life'
 ---
 
 **SUMMARY:** Randomized trials of cognitive behavioral treatment for low back pain measuring disability, pain and quality of life.
 
-**NOTE:** The link is the disability data; pain (S2 Dataset) and quality of life (S3 Dataset) are separate files. All are PDF. A few of the 23 studies were not pooled.
+**NOTE:** A few of the 23 studies were not pooled.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -13,6 +13,19 @@ count_type: studies
 tags:
 - 'Economics'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    url <- "https://cran.r-project.org/src/contrib/Archive/baggr/baggr_0.8.2.tar.gz"
+    download.file(url, "baggr.tar.gz", mode = "wb")
+    untar("baggr.tar.gz")
+    load("baggr/data/microcredit.rda")
+    View(microcredit)
+  after:
+  - 'CRAN no longer offers `baggr`, so this takes the data from its archive.'
+  - 'To save it as a spreadsheet, run `write.csv(microcredit, "microcredit.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of expanding access to microcredit, measuring household business outcomes and consumption spending.

@@ -20,6 +20,10 @@ tags:
 - 'Psychiatry'
 - 'Children'
 - 'Longitudinal'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Longitudinal studies of people with or at risk of autism, measuring change in Autism Diagnostic Observation Schedule scores and diagnostic status over at least 12 months.

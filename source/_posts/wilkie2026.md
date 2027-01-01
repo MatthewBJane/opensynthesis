@@ -21,6 +21,15 @@ tags:
 - 'Well-Being'
 - 'Network Meta-Analysis'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the data file you need.'
+  files:
+  - name: 'datav12.xls'
+    about: 'Version 12 of the data file'
+  - name: 'data_v13_greylit_090925.xlsx'
+    about: 'Version 13, name mentions grey literature'
 ---
 
 **SUMMARY:** Randomized trials in adults comparing mindfulness, compassion, positive psychology, exercise, yoga and other programs, measuring well-being.

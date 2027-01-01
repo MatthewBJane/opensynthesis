@@ -1,6 +1,6 @@
 ---
 title: 'Salanti et al. (2024)'
-subtitle: 'Changes in the prevalence of mental health problems during the first year of the pandemic: a systematic review and dose-response meta-analysis'
+subtitle: 'Changes in the prevalence of mental health problems during the first year of the pandemic: A systematic review and dose-response meta-analysis'
 date: 2024/01/01
 authors:
 - 'Salanti, G'
@@ -32,6 +32,14 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Mental Health'
+download:
+  steps:
+  - 'Click Files, then click Download next to `MHCOVID_dichotomous.csv`.'
+  files:
+  - name: 'MHCOVID_dichotomous.csv'
+    about: 'Study data on mental health prevalence'
+  - name: 'Codebook MHCOVID_dichotomous.pdf'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** General population studies reporting how common mental health problems were at two or more time points during the first year of the COVID-19 pandemic.

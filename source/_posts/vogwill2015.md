@@ -1,6 +1,6 @@
 ---
 title: 'Vogwill and MacLean (2015)'
-subtitle: 'The genetic basis of the fitness costs of antimicrobial resistance: a meta-analysis approach'
+subtitle: 'The genetic basis of the fitness costs of antimicrobial resistance: A meta-analysis approach'
 date: 2015/01/01
 authors:
 - 'Vogwill, T'

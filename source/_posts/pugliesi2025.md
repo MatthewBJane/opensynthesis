@@ -19,6 +19,9 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Gastroenterology'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of artificial intelligence applied to abdominal imaging for detecting liver fibrosis or steatotic liver disease, measuring diagnostic accuracy.

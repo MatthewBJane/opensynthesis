@@ -1,6 +1,6 @@
 ---
 title: 'Mogire et al. (2020)'
-subtitle: 'Prevalence of vitamin D deficiency in Africa: a systematic review and meta-analysis'
+subtitle: 'Prevalence of vitamin D deficiency in Africa: A systematic review and meta-analysis'
 date: 2020/01/01
 authors:
 - 'Mogire, R M'
@@ -21,6 +21,27 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click Access Dataset and choose the original format.'
+  - 'Unzip it and open the file for your analysis.'
+  files:
+  - name: 'prev30.csv'
+    about: 'Deficiency prevalence below 30 nmol/L'
+  - name: 'prev50.csv'
+    about: 'Deficiency prevalence below 50 nmol/L'
+  - name: 'prev75.csv'
+    about: 'Deficiency prevalence below 75 nmol/L'
+  - name: 'continousD.csv'
+    about: 'Mean vitamin D levels by subgroup'
+  - name: 'Gender_MD.csv'
+    about: 'Vitamin D in males and females'
+  - name: 'mother_infant_MD.csv'
+    about: 'Vitamin D in mothers and infants'
+  - name: 'setting_MD.csv'
+    about: 'Vitamin D in rural and urban groups'
+  - name: 'MOGIRER_VitaminD_Prevalence_Codebook.pdf'
+    about: 'Explains each file and its variables'
 ---
 
 **SUMMARY:** Studies measuring serum 25-hydroxyvitamin D in healthy people living in Africa, reporting deficiency prevalence and mean concentrations.

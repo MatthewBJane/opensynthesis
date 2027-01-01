@@ -17,6 +17,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Phase I and II trials of immune checkpoint inhibitors in cancer, recording response and survival for biomarker-positive and biomarker-negative patients.

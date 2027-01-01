@@ -1,6 +1,6 @@
 ---
 title: 'Iglesias-Carrasco et al. (2020)'
-subtitle: 'Stress in the city: meta-analysis indicates no overall evidence for stress in urban vertebrates'
+subtitle: 'Stress in the city: Meta-analysis indicates no overall evidence for stress in urban vertebrates'
 date: 2020/01/01
 authors:
 - 'Iglesias-Carrasco, M'

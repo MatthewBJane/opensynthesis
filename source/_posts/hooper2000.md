@@ -22,6 +22,16 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("pcnetmeta")
+    data("dietaryfat", package = "pcnetmeta")
+    View(dietaryfat)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dietaryfat, "dietaryfat.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of reduced or modified fat diets, with deaths and person-years in each group.

@@ -20,6 +20,16 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Click Download on `Supplementary Data 1.csv` and `Supplementary Data 2.csv`.'
+  files:
+  - name: 'Supplementary Data 1.csv'
+    about: 'Plant biomass data from the studies'
+  - name: 'Supplementary Data 2.csv'
+    about: 'Soil and leaf nutrient data'
+  - name: 'Supplementary Data 3.csv'
+    about: 'Reference list of the included studies'
 ---
 
 **SUMMARY:** Studies comparing plant biomass, soil nutrients and leaf nutrients between mixed-species and single-species tree plantations.

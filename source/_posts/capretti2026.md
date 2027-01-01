@@ -15,6 +15,15 @@ tags:
 - 'Economics'
 - 'Economic Growth'
 - 'Social Policy'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Replication_Package.zip`.'
+  - 'Unzip it and open `Data/data.dta` in Stata, or in R with `haven::read_dta()`.'
+  files:
+  - name: 'Data/data.dta'
+    about: 'Main dataset of estimates in Stata'
+  - name: 'robma_input.csv'
+    about: 'Effect sizes and standard errors by study'
 ---
 
 **SUMMARY:** Published studies estimating the effect of income inequality, measured by the Gini index, on later economic growth.

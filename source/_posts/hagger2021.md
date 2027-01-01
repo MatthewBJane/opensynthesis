@@ -15,10 +15,21 @@ tags:
 - 'Psychology'
 - 'Motivation'
 - 'Personality'
+download:
+  steps:
+  - 'Under Files, open the `Main data file` folder and click `GCOS_DATA_FILE_FINAL.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: '`GCOS_DATA_FILE_FINAL.xlsx`'
+    about: 'Main data file for the meta-analysis'
+  - name: 'CSV files in `Fixed- and random-effects meta-analysis/Data files`'
+    about: 'One file per pair of variables'
+  - name: '`.txt` files under `Meta-analytic structural equation modeling`'
+    about: 'Input data for the path models'
 ---
 
 **SUMMARY:** Studies relating autonomy, control and impersonal orientations to forms of motivation and to behavior.
 
-**NOTE:** Data are split into one CSV file per pair of variables.
+**NOTE:** There is a main data file, plus one CSV file per pair of variables.
 
 **DATA:** Data on OSF.

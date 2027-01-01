@@ -1,6 +1,6 @@
 ---
 title: 'Minias et al. (2026)'
-subtitle: 'Complex effects of ectoparasites on avian fitness: a meta-analysis'
+subtitle: 'Complex effects of ectoparasites on avian fitness: A meta-analysis'
 date: 2026/01/01
 authors:
 - 'Minias, P'

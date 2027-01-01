@@ -17,10 +17,12 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Surveys of blood donors and the general population in 31 highly developed countries, measuring how many people have hepatitis E IgG antibodies.
-
-**NOTE:** The data are in a Word document.
 
 **DATA:** Data in the journal's supporting files (CC BY).

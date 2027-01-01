@@ -20,10 +20,14 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Scroll to Supplementary Information and click `Additional file 7`.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies comparing small protected forest patches with production or natural forests, measuring species richness, abundance, and dead wood.
 
-**NOTE:** The data are in Additional file 7 (Excel); the 127 studies come from 28 articles.
+**NOTE:** The 127 studies come from 28 articles.
 
 **DATA:** Data at the linked page (CC BY 4.0).

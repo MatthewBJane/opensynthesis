@@ -18,6 +18,15 @@ tags:
 - 'Psychology'
 - 'Emotional Cognition'
 - 'Prosocial Behavior'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `finalmeta_coding.csv`.'
+  files:
+  - name: 'finalmeta_coding.csv'
+    about: 'Coded data for each study'
+  - name: 'rawData.zip'
+    about: 'Zipped raw data files'
 ---
 
 **SUMMARY:** Experiments testing how instructions to imagine a distressed person’s viewpoint, or to stay objective, change reported empathic concern.

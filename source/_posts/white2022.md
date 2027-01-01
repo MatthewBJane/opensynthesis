@@ -1,6 +1,6 @@
 ---
 title: 'White et al. (2022)'
-subtitle: 'The exploitation of sexual signals by predators: a meta-analysis'
+subtitle: 'The exploitation of sexual signals by predators: A meta-analysis'
 date: 2022/01/01
 authors:
 - 'White, T E'
@@ -16,6 +16,15 @@ tags:
 - 'Biology'
 - 'Animal Behavior'
 - 'Evolution'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `EaSElab-18/ms_metarisk-1.0.zip`.'
+  - 'Unzip it and open the `data` folder.'
+  files:
+  - name: 'dat_predrisk.csv'
+    about: 'Effects of signals on predation risk'
+  - name: 'dat_predpref.csv'
+    about: 'Effects of signals on predator preference'
 ---
 
 **SUMMARY:** Experiments testing whether predators and parasitoids prefer prey sexual signals and whether signaling raises predation risk.

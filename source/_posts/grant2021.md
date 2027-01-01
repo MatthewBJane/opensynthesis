@@ -21,6 +21,10 @@ tags:
 - 'Network Meta-Analysis'
 - 'Depression'
 - 'Psychiatry'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of drug and psychological treatments for adults with both alcohol use and depressive disorders, measuring remission, symptoms, and alcohol use.

@@ -1,6 +1,6 @@
 ---
 title: 'Mahindra et al. (2021)'
-subtitle: 'Maternal lipid levels in pregnant women without complications in developing risk of large for gestational age newborns: a study of meta-analysis'
+subtitle: 'Maternal lipid levels in pregnant women without complications in developing risk of large for gestational age newborns: A study of meta-analysis'
 date: 2021/01/01
 authors:
 - 'Mahindra, M P'
@@ -16,6 +16,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Case-control studies comparing blood lipid levels during pregnancy between healthy mothers of large for gestational age newborns and mothers of other newborns.

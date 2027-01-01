@@ -21,10 +21,13 @@ tags:
 - 'Agriculture'
 - 'Environment'
 - 'Climate Change'
+download:
+  steps:
+  - 'Under Files, click the download icon next to `Data_Base_C_Sol_DATAVERSE_2022-05-04.xlsx`.'
 ---
 
 **SUMMARY:** Meta-analyses of how land-use change, land management and climate change affect soil organic carbon, combined in a second-order meta-analysis.
 
 **NOTE:** Each unit is a published meta-analysis, not a primary study. The repository description lists 217 meta-analyses and 15,983 effect sizes.
 
-**DATA:** Data on Harvard Dataverse (CC BY 4.0).
+**DATA:** Data on CIRAD Dataverse (CC BY 4.0).

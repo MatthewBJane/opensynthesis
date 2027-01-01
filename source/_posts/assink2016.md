@@ -15,6 +15,16 @@ tags:
 - Criminology
 - Mental Health
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.assink2016", package = "metadat")
+    View(dat.assink2016)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.assink2016, "dat.assink2016.csv")`.'
 ---
 
 **SUMMARY:** Differences in reoffending between young offenders with and without a mental health disorder. There are 100 effect sizes nested in 17 studies.

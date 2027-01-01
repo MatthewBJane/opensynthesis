@@ -14,6 +14,16 @@ tags:
 - 'Psychology'
 - 'Performance Adaptation'
 - 'Motivation'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("stasielowicz2019a", package = "psymetadata")
+    View(stasielowicz2019a)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(stasielowicz2019a, "stasielowicz2019a.csv")`.'
 ---
 
 **SUMMARY:** Studies correlating learning goal orientation with how well people adapt their performance to change.

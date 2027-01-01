@@ -21,6 +21,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies from India reporting laboratory confirmed dengue among suspected patients, dengue seroprevalence in the general population, or dengue case fatality.

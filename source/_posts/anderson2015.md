@@ -20,10 +20,12 @@ tags:
 - 'Children'
 - 'Gastroenterology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Studies reporting the prevalence of non-alcoholic fatty liver disease in people aged 1 to 19 from general populations and obesity clinics.
-
-**NOTE:** The data are in Stata format.
 
 **DATA:** Data in the journal's supporting files (CC BY).

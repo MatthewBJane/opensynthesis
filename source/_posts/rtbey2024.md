@@ -20,10 +20,14 @@ tags:
 - 'Medicine'
 - 'Mental Health'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Cross-sectional studies of medical and surgical patients in Ethiopia measuring the share with anxiety and factors associated with it.
 
-**NOTE:** Associated factors were pooled as odds ratios. The data are in a Word file.
+**NOTE:** Associated factors were pooled as odds ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

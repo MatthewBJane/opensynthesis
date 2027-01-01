@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Longitudinal'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Studies of loneliness and all-cause mortality in adults, with hazard ratios overall and by gender.

@@ -19,6 +19,10 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, open the Dropbox storage, then the `Data extraction` folder.'
+  - 'Click `prepped_data.csv`, then click Download.'
 ---
 
 **SUMMARY:** Studies testing whether messages that mention or portray farm animals change meat consumption, purchase, or related intentions compared with a control condition.

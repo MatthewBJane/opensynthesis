@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("CopulaREMADA")
+    data("Down", package = "CopulaREMADA")
+    View(Down)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Down, "Down.csv")`.'
 ---
 
 **SUMMARY:** Studies of how accurately a short upper arm or thigh bone on second-trimester ultrasound detects Down syndrome.

@@ -16,6 +16,23 @@ tags:
 - 'Psychology'
 - 'Socio-emotional Cognition'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `5. Kurdi et al. (2022) Meta-Analytic Database.csv`.'
+  files:
+  - name: '5. Kurdi et al. (2022) Meta-Analytic Database.csv'
+    about: 'Final database used for the meta-analysis'
+  - name: '6. Kurdi et al. (2022) Meta-Analytic Database Codebook.xlsx'
+    about: 'Explains every column in the database'
+  - name: '1. Kurdi et al. (2022) Effect Size Coding.csv'
+    about: 'Coding of the effect sizes'
+  - name: '2. Kurdi et al. (2022) Effect Size Coding Codebook.xlsx'
+    about: 'Explains the effect size coding columns'
+  - name: '3. Kurdi et al. (2022) Moderator Variables.csv'
+    about: 'Coded moderator variables for the studies'
+  - name: '4. Kurdi et al. (2022) Moderator Variables Codebook.xlsx'
+    about: 'Explains the moderator variable columns'
 ---
 
 **SUMMARY:** Experiments testing how co-occurrence and relational information about stimuli change explicit and implicit evaluations in adults.

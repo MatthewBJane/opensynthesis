@@ -21,6 +21,10 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of tests for detecting cholera in stool or water samples, measuring sensitivity and specificity against reference tests.

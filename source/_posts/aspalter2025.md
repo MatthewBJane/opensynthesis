@@ -18,6 +18,10 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Genetics'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `S1_Data_extractions.xlsx`.'
 ---
 
 **SUMMARY:** Studies tested whether European tree populations of different geographic origin differ in traits such as growth, survival, and leaf timing.

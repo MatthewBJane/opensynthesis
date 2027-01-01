@@ -20,6 +20,10 @@ tags:
 - 'Decision Making'
 - 'Behavioral Economics'
 - 'Geriatrics'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies relating adult age to risk, time, social, and effort preferences measured with behavioral tasks.

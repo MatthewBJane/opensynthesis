@@ -1,6 +1,6 @@
 ---
 title: 'Ssentongo et al. (2022)'
-subtitle: 'SARS-CoV-2 vaccine effectiveness against infection, symptomatic and severe COVID-19: a systematic review and meta-analysis'
+subtitle: 'SARS-CoV-2 vaccine effectiveness against infection, symptomatic and severe COVID-19: A systematic review and meta-analysis'
 date: 2022/01/01
 authors:
 - 'Ssentongo, P'
@@ -23,6 +23,10 @@ tags:
 - 'Medicine'
 - 'Vaccines'
 - 'COVID-19'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Trials and observational studies of COVID-19 vaccine effectiveness against infection, symptomatic illness, and severe illness by month since vaccination.

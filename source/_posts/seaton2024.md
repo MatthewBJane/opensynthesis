@@ -1,6 +1,6 @@
 ---
 title: 'Seaton et al. (2024)'
-subtitle: 'Do interventions for mood improve inflammatory biomarkers in inflammatory bowel disease?: a systematic review and meta-analysis'
+subtitle: 'Do interventions for mood improve inflammatory biomarkers in inflammatory bowel disease?: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Seaton, N'
@@ -20,6 +20,10 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Mental Health'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `meta-analysis_interventions for mood and biomarkers in IBD_datafile.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials of interventions targeting mood in adults with inflammatory bowel disease, measuring inflammatory biomarkers before and after treatment.

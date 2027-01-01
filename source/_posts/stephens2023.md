@@ -15,6 +15,17 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `TDF_Data_03_13_2023.xlsx`.'
+  files:
+  - name: 'TDF_Data_03_13_2023.xlsx'
+    about: 'Workbook of trophic discrimination factor data'
+  - name: 'Select_data_new.csv'
+    about: 'Isotope differences by study, species and tissue'
+  - name: 'Studies_used_TDF.csv'
+    about: 'Review of which values other studies used'
 ---
 
 **SUMMARY:** Studies of birds, fish, reptiles, amphibians, and mammals that estimated carbon and nitrogen isotope differences between consumers and their diet.

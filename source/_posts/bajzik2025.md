@@ -1,6 +1,6 @@
 ---
 title: 'Bajzik et al. (2025)'
-subtitle: 'Does Shareholder Activism Create Value? A Meta-Analysis'
+subtitle: 'Does shareholder activism create value? A meta-analysis'
 date: 2025/01/01
 authors:
 - 'Bajzik, J'
@@ -17,6 +17,9 @@ tags:
 - Economics
 - Finance
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `activism.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of how stock prices respond when shareholders campaign for changes at a company, collected from 67 studies.

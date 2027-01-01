@@ -1,6 +1,6 @@
 ---
 title: 'Burke et al. (2024)'
-subtitle: 'Associations of cannabis use, tobacco use, and incident anxiety, mood, and psychotic disorders: a systematic review and meta-analysis'
+subtitle: 'Associations of cannabis use, tobacco use, and incident anxiety, mood, and psychotic disorders: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Burke, C'
@@ -23,6 +23,10 @@ tags:
 - 'Smoking'
 - 'Psychiatry'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Longitudinal studies of cannabis or tobacco use and later onset of anxiety, mood, or psychotic disorders.

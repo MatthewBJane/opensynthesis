@@ -34,6 +34,17 @@ tags:
 - 'Psychiatry'
 - 'Depression'
 - 'Mental Health'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Data/SumScoreData.csv`.'
+  files:
+  - name: 'SumScoreData.csv'
+    about: 'Depression sum score data by study'
+  - name: 'DataExtractionSheet.xlsx'
+    about: 'Extracted study data, in search folder'
+  - name: 'Files starting with `MetaAnalysisData`'
+    about: 'R data files for the analyses'
 ---
 
 **SUMMARY:** Randomized trials comparing antidepressants with psychotherapy for major depression, measuring depression scale totals and individual symptoms.

@@ -16,6 +16,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.adams", package = "altmeta")
+    View(dat.adams)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.adams, "dat.adams.csv")`.'
 ---
 
 **SUMMARY:** Trials of fluvastatin 20 mg per day measuring change in blood lipids.

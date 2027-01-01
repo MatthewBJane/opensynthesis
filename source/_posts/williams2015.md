@@ -19,6 +19,10 @@ tags:
 - 'Environmental Health'
 - 'Medicine'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies testing bottled, sachet and other packaged drinking water for fecal indicator bacteria or total coliforms.

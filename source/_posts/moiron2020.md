@@ -1,6 +1,6 @@
 ---
 title: 'Moiron et al. (2020)'
-subtitle: 'Individual differences in behaviour explain variation in survival: a meta-analysis'
+subtitle: 'Individual differences in behaviour explain variation in survival: A meta-analysis'
 date: 2020/01/01
 authors:
 - 'Moiron, M'

@@ -17,10 +17,18 @@ tags:
 - 'Psychology'
 - 'Attachment Styles'
 - 'Socio-emotional Cognition'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  files:
+  - name: 'combine - with subgroup.csv'
+    about: 'Combined insecure attachment data with subgroups'
+  - name: 'anxiety.csv'
+    about: 'Data for anxious attachment'
+  - name: 'avoidance.csv'
+    about: 'Data for avoidant attachment'
 ---
 
 **SUMMARY:** Studies of children and adults relating anxious, avoidant and overall insecure attachment to negative attribution bias.
-
-**NOTE:** Anxious, avoidant and combined insecure attachment are in separate CSV files.
 
 **DATA:** Data on OSF (CC BY 4.0).

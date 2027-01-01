@@ -20,10 +20,18 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Pain'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel or a text editor.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Dataset'
+    about: 'Data extracted from the single studies'
+  - name: 'S4 Table'
+    about: 'Explains the variable labels in data'
 ---
 
 **SUMMARY:** Randomized trials comparing metamizole with placebo or other pain medicines in adults, measuring adverse events and dropouts.
-
-**NOTE:** The data file is XML; its variable labels are in S4 Table of the paper.
 
 **DATA:** Data in the journal's supporting files (CC BY).

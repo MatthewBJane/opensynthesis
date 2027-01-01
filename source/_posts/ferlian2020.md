@@ -1,6 +1,6 @@
 ---
 title: 'Ferlian et al. (2020)'
-subtitle: 'Soil chemistry turned upside down: a meta-analysis of invasive earthworm effects on soil chemical properties'
+subtitle: 'Soil chemistry turned upside down: A meta-analysis of invasive earthworm effects on soil chemical properties'
 date: 2020/01/01
 authors:
 - 'Ferlian, O'

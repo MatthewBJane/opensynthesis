@@ -21,6 +21,16 @@ tags:
 - Infectious Disease
 - Vaccines
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.colditz1994", package = "metadat")
+    View(dat.colditz1994)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.colditz1994, "dat.colditz1994.csv")`.'
 ---
 
 **SUMMARY:** Trials of the BCG vaccine against tuberculosis, with each study's latitude and method of allocation. It is a widely used teaching example.

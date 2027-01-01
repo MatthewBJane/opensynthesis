@@ -15,6 +15,16 @@ tags:
 - Medicine
 - Gastroenterology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.collins1985a", package = "metadat")
+    View(dat.collins1985a)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.collins1985a, "dat.collins1985a.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of histamine H2 antagonists for acute upper gastrointestinal bleeding, covering rebleeding, surgery and death.

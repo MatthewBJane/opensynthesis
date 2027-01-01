@@ -20,10 +20,20 @@ tags:
 - 'Medicine'
 - 'Children'
 - 'Cognitive Development'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("preterm", package = "jarbes")
+    View(preterm)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(preterm, "preterm.csv")`.'
 ---
 
 **SUMMARY:** Cohort studies comparing IQ scores of children born very preterm with those of children born at term.
 
 **NOTE:** The package data have 61 rows, matching the main analysis of cohorts tested at age 4 to 7.
 
-**DATA:** Data at the linked page (GPL).
+**DATA:** `preterm` in the R package [jarbes](https://www.rdocumentation.org/packages/jarbes/versions/2.5.0/topics/preterm) (GPL).

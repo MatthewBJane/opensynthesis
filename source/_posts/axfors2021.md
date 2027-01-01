@@ -107,6 +107,16 @@ tags:
 - Medicine
 - COVID-19
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.axfors2021", package = "metadat")
+    View(dat.axfors2021)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.axfors2021, "dat.axfors2021.csv")`.'
 ---
 
 **SUMMARY:** Published and unpublished randomized trials of hydroxychloroquine or chloroquine for COVID-19, with deaths in each group.

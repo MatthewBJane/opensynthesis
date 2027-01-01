@@ -25,6 +25,16 @@ tags:
 - 'Mental Health'
 - 'Psychiatry'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Download, click the `.zip` link for version 23.0.1.'
+  - 'On Zenodo, click Download next to `metapsy-project/data-borderline-psyctr-23.0.1.zip`.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Study information and effect size data'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Randomized trials comparing psychotherapies for borderline personality disorder with control conditions, measuring symptom severity and suicidal behavior after treatment.

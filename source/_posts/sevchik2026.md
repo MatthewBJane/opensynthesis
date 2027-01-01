@@ -26,6 +26,16 @@ tags:
 - 'Medicine'
 - 'Psychiatry'
 - 'PTSD'
+download:
+  steps:
+  - 'Under Download, click the `.zip` link for version 26.0.1.'
+  - 'On Zenodo, click Download next to `metapsy-project/data-ptsd-mdmactr-26.0.1.zip`.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Study information and effect size data'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Randomized controlled trials of MDMA-assisted therapy versus control conditions in adults with PTSD, with PTSD symptom severity, response and remission measured.

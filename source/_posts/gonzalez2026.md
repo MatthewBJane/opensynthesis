@@ -1,6 +1,6 @@
 ---
 title: 'González et al. (2026)'
-subtitle: 'Programmed intermittent epidural bolus versus continuous epidural infusion combined with patient-controlled epidural analgesia for postoperative analgesia: a meta-analysis of randomized controlled trials'
+subtitle: 'Programmed intermittent epidural bolus versus continuous epidural infusion combined with patient-controlled epidural analgesia for postoperative analgesia: A meta-analysis of randomized controlled trials'
 date: 2026/01/01
 authors:
 - 'González, G L'
@@ -20,9 +20,12 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Surgery'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Epidural.xlsx`.'
 ---
 
-**SUMMARY:** Randomized trials comparing programd intermittent epidural boluses with continuous epidural infusion after surgery on pain scores, anesthetic use, and adverse events.
+**SUMMARY:** Randomized trials comparing programmed intermittent epidural boluses with continuous epidural infusion after surgery on pain scores, anesthetic use, and adverse events.
 
 **NOTE:** Adverse events are pooled as risk ratios.
 

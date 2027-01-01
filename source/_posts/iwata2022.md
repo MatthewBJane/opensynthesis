@@ -1,6 +1,6 @@
 ---
 title: 'Iwata et al. (2022)'
-subtitle: 'Diagnostic accuracy of pelvic examination in pelvic inflammatory disease: a meta-analysis'
+subtitle: 'Diagnostic accuracy of pelvic examination in pelvic inflammatory disease: A meta-analysis'
 date: 2022/01/01
 authors:
 - 'Iwata, H'
@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `PID_meta_data_complete_set_1015_2020_.docx`.'
 ---
 
 **SUMMARY:** Diagnostic studies of women at risk of pelvic inflammatory disease, measuring how accurately tenderness on pelvic examination identifies the disease.

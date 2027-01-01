@@ -18,6 +18,15 @@ tags:
 - 'Behavioral Economics'
 - 'Decision Making'
 - 'Psychology'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Data loss aversion.csv`.'
+  files:
+  - name: 'Data loss aversion.csv'
+    about: 'Coded estimates from the included studies'
+  - name: 'List of coded variables.pdf'
+    about: 'Explains the variables in the data'
 ---
 
 **SUMMARY:** Studies from economics, psychology and neuroscience that estimated how much more weight people give to losses than to equal gains.

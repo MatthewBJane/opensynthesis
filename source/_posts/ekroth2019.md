@@ -1,6 +1,6 @@
 ---
 title: 'Ekroth et al. (2019)'
-subtitle: 'Host genetic diversity limits parasite success beyond agricultural systems: a meta-analysis'
+subtitle: 'Host genetic diversity limits parasite success beyond agricultural systems: A meta-analysis'
 date: 2019/01/01
 authors:
 - 'Ekroth, A K E'

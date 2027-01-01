@@ -21,6 +21,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metamisc")
+    data("Zhang", package = "metamisc")
+    View(Zhang)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Zhang, "Zhang.csv")`.'
 ---
 
 **SUMMARY:** Studies of survival in endometrial cancer patients with higher versus lower levels of the HER2 receptor.

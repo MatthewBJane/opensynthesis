@@ -15,6 +15,16 @@ tags:
 - Education
 - Intelligence
 - Experimental
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.raudenbush1985", package = "metadat")
+    View(dat.raudenbush1985)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.raudenbush1985, "dat.raudenbush1985.csv")`.'
 ---
 
 **SUMMARY:** Experiments on whether teachers' expectations change their pupils' IQ scores, with the weeks of prior contact.

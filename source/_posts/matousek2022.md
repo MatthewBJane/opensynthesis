@@ -1,6 +1,7 @@
 ---
-title: 'Matousek, Havranek, and Irsova (2022)'
-subtitle: 'Individual Discount Rates: A Meta-Analysis of Experimental Evidence'
+title: 'Matousek et al. (2022)'
+subtitle: 'Individual discount rates: A meta-analysis of experimental evidence'
+permalink: matousek-havranek-and-irsova-2022/
 date: 2022/01/01
 authors:
 - 'Matousek, J'
@@ -17,6 +18,10 @@ tags:
 - Behavioral Economics
 - Decision Making
 - Experimental
+download:
+  steps:
+  - 'On the page, click "Data" to download `discrate.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("discrate.dta")`.'
 ---
 
 **SUMMARY:** Estimates from experiments of how strongly people prefer money now over money later, collected from 56 studies.

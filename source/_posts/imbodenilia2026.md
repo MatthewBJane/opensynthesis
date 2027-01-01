@@ -1,6 +1,6 @@
 ---
 title: 'Imboden-Ilia et al. (2026)'
-subtitle: 'Incidental findings from panoramic radiographs: a systematic review with meta-analysis'
+subtitle: 'Incidental findings from panoramic radiographs: A systematic review with meta-analysis'
 date: 2026/01/01
 authors:
 - 'Imboden-Ilia, A'
@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `natsr outcome list 2026 05 12.xlsx`.'
+  - 'Open the `mas` sheet.'
 ---
 
 **SUMMARY:** Clinical studies of dental patients reporting how often panoramic radiographs show incidental findings, such as airway, tooth, soft-tissue or jaw joint changes.

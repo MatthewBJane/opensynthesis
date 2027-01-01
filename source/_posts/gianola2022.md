@@ -1,6 +1,6 @@
 ---
 title: 'Gianola et al. (2022)'
-subtitle: 'Effectiveness of treatments for acute and subacute mechanical non-specific low back pain: a systematic review with network meta-analysis'
+subtitle: 'Effectiveness of treatments for acute and subacute mechanical non-specific low back pain: A systematic review with network meta-analysis'
 date: 2022/01/01
 authors:
 - 'Gianola, S'
@@ -21,6 +21,15 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, open the `pain and disability outcome data` folder and click `DB overall.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: '`DB overall.xlsx`'
+    about: 'Overall database of pain and disability'
+  - name: '`dataset pain and disability_row data.docx`'
+    about: 'Raw pain and disability data in Word'
 ---
 
 **SUMMARY:** Randomized trials of drug and non-drug treatments for acute and subacute low back pain in adults, measuring pain intensity and disability.

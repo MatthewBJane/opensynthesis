@@ -1,6 +1,6 @@
 ---
 title: 'Jackson et al. (2010)'
-subtitle: 'Tricyclic antidepressants and headaches: systematic review and meta-analysis'
+subtitle: 'Tricyclic antidepressants and headaches: Systematic review and meta-analysis'
 date: 2010/01/01
 authors:
 - 'Jackson, J L'
@@ -21,6 +21,16 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Pain'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("mmeta")
+    data("withdrawal", package = "mmeta")
+    View(withdrawal)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(withdrawal, "withdrawal.csv")`.'
 ---
 
 **SUMMARY:** Placebo-controlled randomized trials of tricyclic antidepressants for headache in adults, with withdrawals due to adverse events.

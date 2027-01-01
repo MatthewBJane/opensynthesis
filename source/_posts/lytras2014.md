@@ -16,10 +16,27 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("miniMeta")
+    data("example_miniMeta_rct", package = "miniMeta")
+    data("example_miniMeta_obs", package = "miniMeta")
+    str(example_miniMeta_rct)
+    str(example_miniMeta_obs)
+  after:
+  - '`example_miniMeta_rct` is a list with several parts. Type `example_miniMeta_rct$` and pick one to open it.'
+  files:
+  - name: 'example_miniMeta_rct'
+    about: 'Meta-analysis of the randomized trials'
+  - name: 'example_miniMeta_obs'
+    about: 'Meta-analysis of the observational studies'
 ---
 
 **SUMMARY:** Randomized trials, cohort studies and case-control studies of statin use, measuring risk of colorectal cancer.
 
 **NOTE:** The data are two R objects of class miniMeta, one for randomized trials and one for observational studies.
 
-**DATA:** `example_analyses` in the R package [miniMeta](https://rdrr.io/cran/miniMeta/man/example_analyses.html) (GPL).
+**DATA:** `example_miniMeta_rct` and `example_miniMeta_obs` in the R package [miniMeta](https://rdrr.io/cran/miniMeta/man/example_analyses.html) (GPL).

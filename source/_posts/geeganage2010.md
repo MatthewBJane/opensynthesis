@@ -15,6 +15,16 @@ tags:
 - 'Medicine'
 - 'Neurology'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metavcov")
+    data("Geeganage2010", package = "metavcov")
+    View(Geeganage2010)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Geeganage2010, "Geeganage2010.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of drugs expected to change blood pressure soon after stroke, recording blood pressure, death, and death or disability.

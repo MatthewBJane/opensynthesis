@@ -18,6 +18,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("bayesmeta")
+    data("GoralczykEtAl2011", package = "bayesmeta")
+    View(GoralczykEtAl2011)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(GoralczykEtAl2011, "GoralczykEtAl2011.csv")`.'
 ---
 
 **SUMMARY:** Controlled studies of adult liver transplant recipients with or without interleukin-2 receptor antagonists, measuring rejection, graft loss, death and side effects.

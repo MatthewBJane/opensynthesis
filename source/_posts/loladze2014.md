@@ -15,6 +15,17 @@ tags:
 - 'Plants'
 - 'Climate Change'
 - 'Agriculture'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'co2df.csv'
+    about: 'Element concentration data, ready for analysis'
+  - name: 'CO2 Dataset.xlsx'
+    about: 'Same data, color coded for viewing'
+  - name: 'Table S1.xlsx'
+    about: 'Statistical results for subsets of data'
 ---
 
 **SUMMARY:** Experiments growing crops and wild plants under ambient and elevated carbon dioxide, measuring mineral and other element concentrations in leaves and edible parts.

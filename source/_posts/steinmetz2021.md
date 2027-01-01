@@ -16,6 +16,9 @@ tags:
 - 'Psychology'
 - 'Industrial/Organizational'
 - 'Motivation'
+download:
+  steps:
+  - 'Under Files, click the data file to download it.'
 ---
 
 **SUMMARY:** Studies relating gender to business start-up intention and other theory of planned behavior variables.

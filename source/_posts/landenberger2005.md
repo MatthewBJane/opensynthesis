@@ -15,6 +15,16 @@ tags:
 - Criminology
 - Cognitive Behavioral Therapy
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.landenberger2005", package = "metadat")
+    View(dat.landenberger2005)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.landenberger2005, "dat.landenberger2005.csv")`.'
 ---
 
 **SUMMARY:** Effects of cognitive-behavioral therapy on reoffending among adults and young people, with program and study characteristics.

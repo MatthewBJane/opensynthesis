@@ -1,6 +1,6 @@
 ---
 title: 'Senior et al. (2016)'
-subtitle: 'Meta-analysis of variance: an illustration comparing the effects of two dietary interventions on variability in weight'
+subtitle: 'Meta-analysis of variance: An illustration comparing the effects of two dietary interventions on variability in weight'
 date: 2016/01/01
 authors:
 - 'Senior, A M'

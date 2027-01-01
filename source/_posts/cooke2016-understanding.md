@@ -1,6 +1,6 @@
 ---
 title: 'Cooke et al. (2016)'
-subtitle: 'Understanding the spatial scale of genetic connectivity at sea: unique insights from a land fish and a meta-analysis'
+subtitle: 'Understanding the spatial scale of genetic connectivity at sea: Unique insights from a land fish and a meta-analysis'
 permalink: cooke2016-understanding/
 date: 2016/01/01
 authors:

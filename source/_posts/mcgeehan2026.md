@@ -24,10 +24,27 @@ tags:
 - 'Personality'
 - 'Longitudinal'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Under Files, open the `Data` folder.'
+  - 'Click the file you need, then click Download.'
+  files:
+  - name: 'ndat.xlsx'
+    about: 'Data for neuroticism and mortality'
+  - name: 'edat.xlsx'
+    about: 'Data for extraversion and mortality'
+  - name: 'odat.xlsx'
+    about: 'Data for openness and mortality'
+  - name: 'adat.xlsx'
+    about: 'Data for agreeableness and mortality'
+  - name: 'cdat.xlsx'
+    about: 'Data for conscientiousness and mortality'
+  - name: 'multivariate.dat.longform.xlsx'
+    about: 'All traits combined for multivariate analysis'
+  - name: 'R Dataset Codebook.docx'
+    about: 'Codebook, in the `Research Materials` folder'
 ---
 
 **SUMMARY:** Longitudinal studies relating the Big Five personality traits to the risk of death during follow-up.
-
-**NOTE:** There is one data file per personality trait.
 
 **DATA:** Data on OSF.

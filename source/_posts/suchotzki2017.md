@@ -18,6 +18,10 @@ tags:
 - 'Psychology'
 - 'Cognitive'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click `List of all studies, effect sizes and coded moderator levels RT meta-analysis FINAL.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Computerized experiments comparing reaction times when people lie and when they tell the truth.

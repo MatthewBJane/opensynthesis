@@ -16,6 +16,10 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Genetics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies measuring MGMT promoter methylation in cervical cancer, precancerous cervical lesions, and control tissue.

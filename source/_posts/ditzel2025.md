@@ -1,6 +1,6 @@
 ---
 title: 'Ditzel et al. (2025)'
-subtitle: 'Risk conditions for invasive pneumococcal disease in adults: a systematic review and meta-analysis'
+subtitle: 'Risk conditions for invasive pneumococcal disease in adults: A systematic review and meta-analysis'
 date: 2025/01/01
 authors:
 - 'Ditzel, K'
@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Observational studies comparing how often adults with specific health conditions and adults in the general population develop invasive pneumococcal disease.

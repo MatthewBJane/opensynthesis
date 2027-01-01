@@ -19,6 +19,16 @@ tags:
 - 'Agriculture'
 - 'Network Meta-Analysis'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("OssaNMA")
+    data("BRDdat", package = "OssaNMA")
+    View(BRDdat)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(BRDdat, "BRDdat.csv")`.'
 ---
 
 **SUMMARY:** Trials comparing antibiotics for bovine respiratory disease in feedlot cattle, recording whether animals needed retreatment.

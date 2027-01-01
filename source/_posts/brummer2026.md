@@ -1,6 +1,6 @@
 ---
 title: 'Brümmer et al. (2026)'
-subtitle: 'Population health and implementation outcomes of self-testing for SARS-CoV-2 using antigen detecting diagnostics: a systematic review and meta-analysis'
+subtitle: 'Population health and implementation outcomes of self-testing for SARS-CoV-2 using antigen detecting diagnostics: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Brümmer, L E'
@@ -33,6 +33,10 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Testing'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies of COVID-19 antigen self-testing, measuring cases detected, test positivity, uptake, adherence, and reporting of results.

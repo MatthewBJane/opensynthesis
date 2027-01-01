@@ -17,10 +17,17 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'Abundance_20250630.csv'
+    about: 'Pollinator abundance data from each study'
+  - name: 'Richness_20250627.csv'
+    about: 'Pollinator species richness from each study'
 ---
 
 **SUMMARY:** Studies relating habitat fragmentation to the abundance and species richness of wild bees, butterflies and wasps.
-
-**NOTE:** Abundance and species richness are in separate files.
 
 **DATA:** Data on Dryad (CC0).

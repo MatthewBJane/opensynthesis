@@ -16,10 +16,14 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Biodiversity'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'The data are in a table in this PDF.'
 ---
 
 **SUMMARY:** Pollination experiments on native plants in the Brazilian Atlantic Forest comparing fruit set after hand cross-pollination and natural pollination.
 
-**NOTE:** The data table is a PDF. Six outlier species were left out of the main analysis.
+**NOTE:** Six outlier species were left out of the main analysis.
 
 **DATA:** Data in the journal's supporting files (CC BY).

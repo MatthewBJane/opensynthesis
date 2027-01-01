@@ -1,6 +1,6 @@
 ---
 title: 'Li et al. (2025)'
-subtitle: 'Crop rotation differentially increases soil bacterial and fungal diversities in global croplands: a meta-analysis'
+subtitle: 'Crop rotation differentially increases soil bacterial and fungal diversities in global croplands: A meta-analysis'
 permalink: li2025-rotation/
 date: 2025/01/01
 authors:
@@ -21,10 +21,19 @@ tags:
 - 'Agriculture'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `aijingjing1314/Crop_rotation_global_meta_analysis-v1.0.0.zip`.'
+  - 'Unzip it and open the CSV file for the measure you want.'
+  files:
+  - name: 'Files starting with `Bacterial`'
+    about: 'One file per bacterial diversity measure'
+  - name: 'Files starting with `Fungal`'
+    about: 'One file per fungal diversity measure'
+  - name: 'Map.csv'
+    about: 'Locations of the included study sites'
 ---
 
 **SUMMARY:** Field studies comparing crop rotation with continuous cropping, measuring soil bacterial and fungal diversity by high-throughput sequencing.
-
-**NOTE:** Each diversity measure is in its own CSV file.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

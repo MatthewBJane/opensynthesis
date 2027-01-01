@@ -17,10 +17,18 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Prejudice'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("robumeta")
+    data("oswald2013", package = "robumeta")
+    View(oswald2013)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(oswald2013, "oswald2013.csv")`.'
 ---
 
 **SUMMARY:** Studies relating Implicit Association Test scores to measures of racial and ethnic discrimination.
-
-**NOTE:** The study count is from the data documentation.
 
 **DATA:** `oswald2013` in the R package [robumeta](https://rdrr.io/cran/robumeta/man/oswald2013.html) (GPL).

@@ -23,6 +23,10 @@ tags:
 - 'Medicine'
 - 'Intensive Care'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of mechanically ventilated intensive care patients in Ethiopian hospitals measuring the share who died and associated factors.

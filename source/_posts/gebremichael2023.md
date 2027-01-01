@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Obstetrics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Studies of women of reproductive age in Ethiopia measuring the prevalence of folate deficiency and mean blood folate.

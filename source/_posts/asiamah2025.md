@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Population studies in African countries measuring the share of people with glaucoma and its subtypes.

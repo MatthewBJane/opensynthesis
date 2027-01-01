@@ -26,6 +26,16 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("surrosurv")
+    data("gastadj", package = "surrosurv")
+    View(gastadj)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(gastadj, "gastadj.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of adjuvant chemotherapy versus surgery alone for resectable gastric cancer, measuring overall and disease-free survival.

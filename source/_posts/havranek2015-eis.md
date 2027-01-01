@@ -1,6 +1,6 @@
 ---
 title: 'Havranek (2015)'
-subtitle: 'Measuring Intertemporal Substitution: The Importance of Method Choices and Selective Reporting'
+subtitle: 'Measuring intertemporal substitution: The importance of method choices and selective reporting'
 date: 2015/01/01
 authors:
 - 'Havranek, T'
@@ -14,6 +14,11 @@ tags:
 - Economics
 - Consumer Spending
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data and Code" to download `eis.zip`.'
+  - 'Unzip it to get `eis.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("eis.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how willing people are to shift spending over time when interest rates change, collected from 169 studies.

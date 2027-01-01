@@ -1,6 +1,7 @@
 ---
-title: 'Tanner-Smith, Tipton, and Polanin (2016)'
+title: 'Tanner-Smith et al. (2016)'
 subtitle: 'Handling complex meta-analytic data structures using robust variance estimates: A tutorial in R'
+permalink: tanner-smith-tipton-and-polanin-2016/
 date: 2016/01/01
 authors:
 - 'Tanner-Smith, E E'
@@ -16,6 +17,16 @@ tags:
 - Criminology
 - Education
 - Longitudinal
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.tannersmith2016", package = "metadat")
+    View(dat.tannersmith2016)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.tannersmith2016, "dat.tannersmith2016.csv")`.'
 ---
 
 **SUMMARY:** Relationship between school motivation and later delinquent or criminal behavior.

@@ -1,6 +1,6 @@
 ---
 title: 'Miguel et al. (2023)'
-subtitle: 'Psychotherapy for comorbid depression and somatic disorders: a systematic review and meta-analysis'
+subtitle: 'Psychotherapy for comorbid depression and somatic disorders: A systematic review and meta-analysis'
 date: 2023/01/01
 authors:
 - 'Miguel, C'
@@ -19,10 +19,29 @@ tags:
 - 'Medicine'
 - 'Depression'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the outcome file you need.'
+  files:
+  - name: 'Depression_post.xlsx'
+    about: 'Depression results right after treatment'
+  - name: 'Depression_FU.xlsx'
+    about: 'Depression results at follow-up'
+  - name: 'qol_post_overall.xlsx'
+    about: 'Quality of life after treatment'
+  - name: 'qol_overall_FU.xlsx'
+    about: 'Quality of life at follow-up'
+  - name: 'Mortality.xlsx'
+    about: 'Data on deaths during the trials'
+  - name: 'Dropout.xlsx'
+    about: 'Data on participants who dropped out'
+  - name: 'Glycemic.xlsx'
+    about: 'Data on blood sugar control outcomes'
+  - name: 'Pain.xlsx'
+    about: 'Data on pain outcomes by trial'
 ---
 
 **SUMMARY:** Randomized trials of psychotherapy for depression in adults with somatic disorders, measuring depression, quality of life, health outcomes, and mortality.
-
-**NOTE:** Data are split into one file per outcome.
 
 **DATA:** Data on OSF.

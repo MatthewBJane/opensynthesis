@@ -1,6 +1,6 @@
 ---
 title: 'Estrada-Villegas et al. (2022)'
-subtitle: 'Lianas significantly reduce tree performance and biomass accumulation across tropical forests: a global meta-analysis'
+subtitle: 'Lianas significantly reduce tree performance and biomass accumulation across tropical forests: A global meta-analysis'
 date: 2022/01/01
 authors:
 - 'Estrada-Villegas, S'
@@ -16,6 +16,9 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Plants'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Liana removal experiments in tropical forests, measuring tree growth, biomass, reproduction, mortality, and water relations.

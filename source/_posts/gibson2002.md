@@ -22,6 +22,16 @@ tags:
 - Medicine
 - Primary Care
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.gibson2002", package = "metadat")
+    View(dat.gibson2002)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.gibson2002, "dat.gibson2002.csv")`.'
 ---
 
 **SUMMARY:** Trials of self-management education with regular review for adults with asthma, covering days off work or school.

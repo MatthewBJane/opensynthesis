@@ -1,6 +1,6 @@
 ---
 title: 'Rubinstein et al. (2019)'
-subtitle: 'Benefits and harms of spinal manipulative therapy for the treatment of chronic low back pain: systematic review and meta-analysis of randomised controlled trials'
+subtitle: 'Benefits and harms of spinal manipulative therapy for the treatment of chronic low back pain: Systematic review and meta-analysis of randomised controlled trials'
 date: 2019/01/01
 authors:
 - 'Rubinstein, S M'
@@ -19,6 +19,16 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("boutliers")
+    data("SMT", package = "boutliers")
+    View(SMT)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(SMT, "SMT.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing spinal manipulative therapy with control treatments in adults with chronic low back pain.

@@ -15,6 +15,16 @@ tags:
 - Mental Health
 - Reliability Generalization
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.bonett2010", package = "metadat")
+    View(dat.bonett2010)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bonett2010, "dat.bonett2010.csv")`.'
 ---
 
 **SUMMARY:** Reliability of the CES-D depression scale when given to adult children who care for an elderly parent.

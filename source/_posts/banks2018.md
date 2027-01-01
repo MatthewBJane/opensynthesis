@@ -1,6 +1,6 @@
 ---
 title: 'Banks et al. (2018)'
-subtitle: 'Australian native mammals recognize and respond to alien predators: a meta-analysis'
+subtitle: 'Australian native mammals recognize and respond to alien predators: A meta-analysis'
 date: 2018/01/01
 authors:
 - 'Banks, P B'

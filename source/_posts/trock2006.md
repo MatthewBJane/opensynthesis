@@ -16,6 +16,16 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("EValue")
+    data("soyMeta", package = "EValue")
+    View(soyMeta)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(soyMeta, "soyMeta.csv")`.'
 ---
 
 **SUMMARY:** Case-control and cohort studies comparing breast cancer risk in women with higher and lower soy intake.

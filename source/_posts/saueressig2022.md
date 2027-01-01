@@ -1,6 +1,6 @@
 ---
 title: 'Saueressig et al. (2022)'
-subtitle: 'Primary surgery versus primary rehabilitation for treating anterior cruciate ligament injuries: a living systematic review and meta-analysis'
+subtitle: 'Primary surgery versus primary rehabilitation for treating anterior cruciate ligament injuries: A living systematic review and meta-analysis'
 date: 2022/01/01
 authors:
 - 'Saueressig, T'
@@ -22,6 +22,23 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, open the `Data` folder.'
+  - 'Click the file you need, then click Download.'
+  files:
+  - name: '`Continous outcomes_SMD.xlsx`'
+    about: 'Data for the continuous outcomes'
+  - name: '`Dichotomous outcomes_OR.xlsx`'
+    about: 'Data for the yes or no outcomes'
+  - name: '`Dichotomous outcomes_OR_LN.xlsx`'
+    about: 'Yes or no outcomes on log scale'
+  - name: '`Extraction Table_ACL_Overall.xlsx`'
+    about: 'Overall table of extracted study data'
+  - name: '`NMA_ACL_overall.xlsx`'
+    about: 'Overall data file for network meta-analysis'
+  - name: '`Median_Frobell_Tsoukas.xlsx`'
+    about: 'Medians for the Frobell and Tsoukas trials'
 ---
 
 **SUMMARY:** Randomized trials comparing early surgical reconstruction with rehabilitation for anterior cruciate ligament rupture, measuring knee function, osteoarthritis and meniscal damage.

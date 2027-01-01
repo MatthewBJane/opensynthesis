@@ -1,6 +1,6 @@
 ---
 title: 'Hoppen et al. (2021)'
-subtitle: 'Low intensity technology-delivered cognitive behavioral therapy for obsessive-compulsive disorder: a meta-analysis'
+subtitle: 'Low intensity technology-delivered cognitive behavioral therapy for obsessive-compulsive disorder: A meta-analysis'
 date: 2021/01/01
 authors:
 - 'Hoppen, L M'
@@ -20,6 +20,10 @@ tags:
 - 'Cognitive Behavioral Therapy'
 - 'Psychiatry'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `Data_submission.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials of technology-delivered cognitive behavioral therapy with little clinician contact, measuring obsessive-compulsive symptoms.

@@ -1,6 +1,6 @@
 ---
 title: 'Zvereva and Kozlov (2022)'
-subtitle: 'Meta-analysis of elevational changes in the intensity of trophic interactions: similarities and dissimilarities with latitudinal patterns'
+subtitle: 'Meta-analysis of elevational changes in the intensity of trophic interactions: Similarities and dissimilarities with latitudinal patterns'
 date: 2022/01/01
 authors:
 - 'Zvereva, E L'
@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Zvereva-Kozlov-TableSM1-030622.xlsx`.'
 ---
 
 **SUMMARY:** Studies relating elevation to the intensity of herbivory, carnivory and parasitism on land.

@@ -20,10 +20,27 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Reliability Generalization'
+download:
+  steps:
+  - 'Under Files, open the `Data and Codes` folder.'
+  - 'Click the file you need, then click Download.'
+  files:
+  - name: '`Data_md_meta.csv`'
+    about: 'Data for the mean difference analysis'
+  - name: '`Data_te_meta.csv`'
+    about: 'Data for the typical error analysis'
+  - name: '`Data_icc_meta.csv`'
+    about: 'Data for the intraclass correlation analysis'
+  - name: '`Data_val_meta.csv`'
+    about: 'Data for the validity correlation analysis'
+  - name: '`Data_Overall_Validity.csv` and `Data_Overall_Reliability.csv`'
+    about: 'Overall validity and reliability data'
+  - name: '`Data_List_R_Meta.RData`'
+    about: 'Data lists saved for use in R'
 ---
 
 **SUMMARY:** Studies of team sport athletes measuring the test-retest reliability of exercise heart rate in submaximal fitness tests and its relation to endurance performance.
 
-**NOTE:** Typical error, intraclass correlation, and (for validity) Pearson correlation were also pooled, each with its own file.
+**NOTE:** Typical error, intraclass correlation, and (for validity) Pearson correlation were also pooled.
 
 **DATA:** Data on OSF.

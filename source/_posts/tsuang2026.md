@@ -1,6 +1,6 @@
 ---
 title: 'Tsuang et al. (2026)'
-subtitle: 'The influence of immunohistochemistry-based subtypes on overall survival in breast cancer spine metastases: a systematic review and meta-analysis'
+subtitle: 'The influence of immunohistochemistry-based subtypes on overall survival in breast cancer spine metastases: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Tsuang, F Y'
@@ -17,6 +17,15 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Under Files, click `data.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'data.csv'
+    about: 'Survival data used in the analysis'
+  - name: 'abbrev.csv'
+    about: 'Explains abbreviations used in the data'
 ---
 
 **SUMMARY:** Cohort studies of patients with breast cancer spinal metastases, measuring overall survival by tumor subtype.

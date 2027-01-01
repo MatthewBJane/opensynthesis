@@ -25,10 +25,18 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  - 'Open them in a text editor or WinBUGS.'
+  files:
+  - name: 'DataStrokeSEBMJOpen.txt'
+    about: 'Trial data on stroke or systemic embolism'
+  - name: 'DataMajorBleedBMJOpen.txt'
+    about: 'Trial data on major bleeding events'
 ---
 
 **SUMMARY:** Randomized trials of antithrombotic drugs in people with nonvalvular atrial fibrillation, recording stroke or systemic embolism and major bleeding.
-
-**NOTE:** Data are two small text files in WinBUGS format.
 
 **DATA:** Data on Dryad (CC0).

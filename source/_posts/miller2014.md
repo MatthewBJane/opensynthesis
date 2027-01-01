@@ -1,6 +1,6 @@
 ---
 title: 'Miller and Coltman (2014)'
-subtitle: 'Assessment of identity disequilibrium and its relation to empirical heterozygosity fitness correlations: a meta-analysis'
+subtitle: 'Assessment of identity disequilibrium and its relation to empirical heterozygosity fitness correlations: A meta-analysis'
 date: 2014/01/01
 authors:
 - 'Miller, J M'
@@ -15,6 +15,10 @@ tags:
 - 'Evolution'
 - 'Genetics'
 - 'Ecology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Miller & Coltman HFC Study Database.txt`.'
 ---
 
 **SUMMARY:** Published studies of natural populations that correlated individual heterozygosity with fitness, with identity disequilibrium estimated for each population.

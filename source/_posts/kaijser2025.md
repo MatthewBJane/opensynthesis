@@ -40,6 +40,14 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Kaijser_et_al._2025_Supplementary_Information_2.xlsx`.'
+  files:
+  - name: 'Kaijser_et_al._2025_Supplementary_Information_2.xlsx'
+    about: 'Extracted estimates from the included studies'
+  - name: 'Kaijser_et_al._2025_Supplementary_Information_3.xlsx'
+    about: 'Model results for each stressor and group'
 ---
 
 **SUMMARY:** Field studies relating salinity, oxygen, sediment, nutrients, temperature and other stressors to richness and evenness of river organisms.

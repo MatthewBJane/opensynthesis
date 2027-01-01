@@ -22,6 +22,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Dataset 050425.xlsx`.'
 ---
 
 **SUMMARY:** Phase II cancer drug trials from 2010 to 2021, with response, progression-free survival, and overall survival rates for genomics-based personalized and other treatment arms.

@@ -20,10 +20,20 @@ tags:
 - Human Factors
 - Engineering
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.bakdash2021", package = "metadat")
+    View(dat.bakdash2021)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.bakdash2021, "dat.bakdash2021.csv")`.'
 ---
 
 **SUMMARY:** Associations between situation awareness and task performance, for example in simulated driving and air traffic control. The effects come from 77 papers.
 
-**NOTE:** A preprint abstract of the paper mentions 241 effects as originally reported, so the count here is the one in the dataset.
+**NOTE:** A preprint abstract of the paper mentions 241 effects; the count here is the one in the dataset.
 
 **DATA:** `dat.bakdash2021` in the R package [metadat](https://wviechtb.github.io/metadat/).

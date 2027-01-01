@@ -16,6 +16,10 @@ tags:
 - 'Psychology'
 - 'COVID-19'
 - 'Misinformation'
+download:
+  steps:
+  - 'Under Files, open the `Datafiles` folder and click `Bierwiaczonek et al_Data S1 and S2.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating belief in COVID-19 conspiracy theories to prevention behavior, vaccination and support for alternative treatments.

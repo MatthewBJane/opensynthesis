@@ -19,10 +19,12 @@ tags:
 - 'Music'
 - 'Infants'
 - 'Dose-Response'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Unzip the RAR archive (for example with 7-Zip) and look for the data files.'
 ---
 
 **SUMMARY:** Randomized trials of music therapy for preterm infants, measuring vital signs, oxygen saturation, sleep, pain, and behavior by minutes of music.
-
-**NOTE:** The data are in a RAR archive.
 
 **DATA:** Data in the journal's supporting files (CC BY).

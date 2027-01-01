@@ -19,6 +19,16 @@ tags:
 - 'Mental Health'
 - 'Child-Parent Relationships'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.barlow", package = "altmeta")
+    View(dat.barlow)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.barlow, "dat.barlow.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing group-based parenting programs with control, with parental psychosocial health within four weeks after the program.

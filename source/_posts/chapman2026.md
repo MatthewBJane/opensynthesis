@@ -18,6 +18,15 @@ tags:
 - 'Psychology'
 - 'Prosocial Behavior'
 - 'Persuasion'
+download:
+  steps:
+  - 'Under Files, click `norms meta_data.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'norms meta_data.csv'
+    about: 'Coded data for the meta-analysis'
+  - name: 'norms meta_code book.xlsx'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Studies from 22 countries relating descriptive and injunctive social norms to donating money to charity.

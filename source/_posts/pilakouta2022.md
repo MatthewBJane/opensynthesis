@@ -15,10 +15,19 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Climate Change'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'Choosiness.csv'
+    about: 'Data on how choosy animals were'
+  - name: 'Latency.csv'
+    about: 'Data on time taken to mate'
+  - name: 'Mating_success.csv'
+    about: 'Data on success at getting mates'
 ---
 
 **SUMMARY:** Experiments and observations of animals at different temperatures measuring mating latency, choosiness, and mating success.
-
-**NOTE:** Data are split into three files, one per outcome.
 
 **DATA:** Data on Dryad (CC0).

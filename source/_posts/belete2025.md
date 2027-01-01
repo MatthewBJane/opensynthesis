@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Infants'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S3 File'
+    about: 'Full datasets analyzed in the study'
+  - name: 'S2 Table'
+    about: 'All data extracted from each study'
 ---
 
 **SUMMARY:** Observational studies in sub-Saharan Africa comparing the odds of low birth weight between women with and without anemia during pregnancy.

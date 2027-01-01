@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies comparing nucleic acid amplification tests with microscopy and other reference methods for detecting intestinal nematode infections in people.

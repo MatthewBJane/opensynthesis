@@ -19,10 +19,18 @@ tags:
 - 'Behavior'
 - 'Intervention'
 - 'Social Policy'
+download:
+  steps:
+  - 'Under Files, open the `data` folder and click `sv_meta_data.rds`.'
+  - 'Click Download.'
+  - 'Open it in R with `readRDS("sv_meta_data.rds")`.'
+  files:
+  - name: 'sv_meta_data.rds'
+    about: 'Full meta-analysis dataset in R format'
+  - name: 'sv-meta-codebook.csv'
+    about: 'Codebook, in the `documentation` folder'
 ---
 
 **SUMMARY:** Evaluations of primary prevention programs against sexual violence, measuring attitudes, knowledge, bystander behavior, perpetration and victimization.
-
-**NOTE:** The data file is in R format (.rds).
 
 **DATA:** Data on OSF.

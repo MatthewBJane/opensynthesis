@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies testing how well circulating cell-free microRNAs measured by qRT-PCR distinguish breast cancer cases from controls.

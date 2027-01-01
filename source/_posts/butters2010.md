@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.butters", package = "altmeta")
+    View(dat.butters)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.butters, "dat.butters.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials adding one or more drugs to a chemotherapy regimen in women with metastatic breast cancer, with overall tumor response.

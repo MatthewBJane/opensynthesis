@@ -14,10 +14,12 @@ count_type: studies
 tags:
 - 'Economics'
 - 'Industrial/Organizational'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'The data are in a table in this PDF.'
 ---
 
 **SUMMARY:** Studies of organizations correlating information technology capability with organizational agility and organizational performance.
-
-**NOTE:** The data table is a PDF.
 
 **DATA:** Data in the journal's supporting files (CC BY).

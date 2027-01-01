@@ -16,6 +16,16 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metarep")
+    data("CD006823_CMP001", package = "metarep")
+    View(CD006823_CMP001)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(CD006823_CMP001, "CD006823_CMP001.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing wound drainage with no drainage after axillary dissection for breast cancer, measuring seroma formation.

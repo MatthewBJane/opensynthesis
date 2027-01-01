@@ -19,10 +19,19 @@ tags:
 - 'Psychology'
 - 'Well-Being'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the CSV file you need.'
+  files:
+  - name: 'PosAff.csv'
+    about: 'Data for the positive affect outcome'
+  - name: 'NegAff.csv'
+    about: 'Data for the negative affect outcome'
+  - name: 'LifeSat.csv'
+    about: 'Data for the life satisfaction outcome'
 ---
 
 **SUMMARY:** Studies of people who temporarily stopped using social media, measuring positive affect, negative affect and life satisfaction.
-
-**NOTE:** Each outcome has its own file.
 
 **DATA:** Data on OSF.

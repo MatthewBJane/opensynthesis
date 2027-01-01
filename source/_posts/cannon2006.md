@@ -18,6 +18,16 @@ tags:
 - Medicine
 - Cardiology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.cannon2006", package = "metadat")
+    View(dat.cannon2006)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.cannon2006, "dat.cannon2006.csv")`.'
 ---
 
 **SUMMARY:** Large trials of intensive versus moderate statin therapy, with coronary, stroke and death outcomes.

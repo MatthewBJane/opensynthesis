@@ -1,6 +1,6 @@
 ---
 title: 'Whitlock (2014)'
-subtitle: 'Relationships between adaptive and neutral genetic diversity and ecological structure and functioning: a meta-analysis'
+subtitle: 'Relationships between adaptive and neutral genetic diversity and ecological structure and functioning: A meta-analysis'
 date: 2014/01/01
 authors:
 - 'Whitlock, R'
@@ -14,6 +14,10 @@ tags:
 - 'Ecology'
 - 'Genetics'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Whitlock_2014_JEcol_Effect_Size_Data.xlsx`.'
 ---
 
 **SUMMARY:** Studies that related genetic diversity within plant populations to the structure and functioning of the associated ecological communities.

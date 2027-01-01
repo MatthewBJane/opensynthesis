@@ -16,6 +16,10 @@ tags:
 - 'Psychology'
 - 'Music'
 - 'Emotional Cognition'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Experiments comparing video game play with and without sound or music, measuring enjoyment, fun or positive affect.

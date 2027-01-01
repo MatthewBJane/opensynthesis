@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Surgery'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metamisc")
+    data("EuroSCORE", package = "metamisc")
+    View(EuroSCORE)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(EuroSCORE, "EuroSCORE.csv")`.'
 ---
 
 **SUMMARY:** Validation studies of the EuroSCORE II risk model, measuring how well it predicts death after cardiac surgery.

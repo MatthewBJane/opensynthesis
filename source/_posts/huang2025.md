@@ -18,6 +18,15 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Rheumatology'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Dataset of the needed studies.xlsx`.'
+  files:
+  - name: 'Dataset of the needed studies.xlsx'
+    about: 'Data extracted from the included studies'
+  - name: 'GC withdrawal versus GC maintenance for SLE flare.rm5'
+    about: 'RevMan analysis file for disease flare'
 ---
 
 **SUMMARY:** Randomized trials and cohort studies comparing glucocorticoid withdrawal with continued use in patients with systemic lupus erythematosus, measuring disease relapse.

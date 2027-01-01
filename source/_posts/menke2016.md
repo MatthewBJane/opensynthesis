@@ -15,6 +15,16 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("CopulaREMADA")
+    data("MK2016", package = "CopulaREMADA")
+    View(MK2016)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(MK2016, "MK2016.csv")`.'
 ---
 
 **SUMMARY:** Prospective studies comparing coronary CT angiography with catheter angiography for detecting coronary artery disease, including unevaluable scans.

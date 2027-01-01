@@ -1,6 +1,6 @@
 ---
 title: 'Barton and Koricheva (2010)'
-subtitle: 'The ontogeny of plant defense and herbivory: characterizing general patterns using meta-analysis'
+subtitle: 'The ontogeny of plant defense and herbivory: Characterizing general patterns using meta-analysis'
 date: 2010/01/01
 authors:
 - 'Barton, K E'

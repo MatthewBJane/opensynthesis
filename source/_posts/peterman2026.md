@@ -1,6 +1,6 @@
 ---
 title: 'Peterman et al. (2026)'
-subtitle: 'Social safety nets, women’s economic achievements and agency in 45 countries: a systematic review and meta-analysis'
+subtitle: 'Social safety nets, women’s economic achievements and agency in 45 countries: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Peterman, A'
@@ -17,10 +17,13 @@ tags:
 - 'Economics'
 - 'Social Policy'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `Analysis_v6_R_rep.dta`.'
+  - 'Click Download.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
 ---
 
 **SUMMARY:** Randomized trials of social safety net programs in low- and middle-income countries, measuring women's economic achievements and agency.
-
-**NOTE:** The data file is in Stata format.
 
 **DATA:** Data on OSF.

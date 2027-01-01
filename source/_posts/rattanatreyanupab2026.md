@@ -24,6 +24,10 @@ tags:
 - 'Geriatrics'
 - 'Cognitive'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials of combined physical and cognitive training outside clinics for older adults with cognitive decline, measuring gait, mobility, cognition, and daily activities.

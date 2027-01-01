@@ -1,6 +1,6 @@
 ---
 title: 'Damtew et al. (2024)'
-subtitle: 'The impact of temperature on non-typhoidal Salmonella and Campylobacter infections: an updated systematic review and meta-analysis of epidemiological evidence'
+subtitle: 'The impact of temperature on non-typhoidal Salmonella and Campylobacter infections: An updated systematic review and meta-analysis of epidemiological evidence'
 date: 2024/01/01
 authors:
 - 'Damtew, Y T'
@@ -24,10 +24,13 @@ tags:
 - 'Infectious Disease'
 - 'Climate Change'
 - 'Environmental Health'
+download:
+  steps:
+  - 'Click Download all.'
 ---
 
 **SUMMARY:** Time-series, case-crossover and case-series studies of the association between ambient temperature and Salmonella or Campylobacter infections in the general population.
 
-**NOTE:** The count is the Salmonella analysis. The link is a figshare share link, not a DOI.
+**NOTE:** The count is the Salmonella analysis.
 
 **DATA:** Data on Figshare.

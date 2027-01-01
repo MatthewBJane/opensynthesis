@@ -1,6 +1,6 @@
 ---
 title: 'Brandenburg et al. (2020)'
-subtitle: 'Effects of nutrient limitation on the synthesis of N-rich phytoplankton toxins: a meta-analysis'
+subtitle: 'Effects of nutrient limitation on the synthesis of N-rich phytoplankton toxins: A meta-analysis'
 date: 2020/01/01
 authors:
 - 'Brandenburg, K'

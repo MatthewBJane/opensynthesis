@@ -1,6 +1,6 @@
 ---
 title: 'Khambholja et al. (2024)'
-subtitle: 'Prognostic value of tumour-associated regulatory T-cells as a biomarker in non-small cell lung cancer: a systematic review and meta-analysis'
+subtitle: 'Prognostic value of tumour-associated regulatory T-cells as a biomarker in non-small cell lung cancer: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Khambholja, K'
@@ -16,6 +16,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Under Files, click the download icon next to `Revised Screening, Risk-of-bias Assessment, and Data Extraction File.xlsx` and choose a format.'
 ---
 
 **SUMMARY:** Studies of patients with non-small cell lung cancer relating the number of regulatory T cells to overall, disease-free and progression-free survival.

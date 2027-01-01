@@ -16,12 +16,22 @@ count: 2442
 count_type: studies
 tags:
 - 'Psychology'
-- 'Intelligence/Cognitive Ability'
 - 'Intelligence'
+download:
+  steps:
+  - 'Under Files, click `200210DATA_MA_INTELL_TOTAL_CLEANED_CONVERTED.txt`.'
+  - 'Click Download.'
+  files:
+  - name: '200210DATA_MA_INTELL_TOTAL_CLEANED_CONVERTED.txt'
+    about: 'Final combined data with converted effects'
+  - name: 'Codebook_FinalData.docx'
+    about: 'Explains the columns in final data'
+  - name: 'RawDataFiles'
+    about: 'Folder of raw data by meta-analysis'
 ---
 
 **SUMMARY:** Primary studies from 131 meta-analyses on intelligence, published 1984 to 2014, covering correlations, group differences, experiments, toxicology and behavior genetics.
 
-**NOTE:** Data are in the 'Data' component of project osf.io/z8emy, whose license is shown. All effects are converted to Fisher's z. Also in the R package psymetadata (nuijten2020, 2,443 rows).
+**NOTE:** All effects are converted to Fisher's z. Also in the R package psymetadata (nuijten2020, 2,443 rows).
 
 **DATA:** Data on OSF (CC BY 4.0).

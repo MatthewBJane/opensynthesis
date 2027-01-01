@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Under Files, open the `Revisions (updated files) - 21st June 2022` folder and click `Dataset - longitudinal studies.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Longitudinal resistance training studies using different velocity loss thresholds, measuring changes in strength, muscle size, endurance, jumping, and sprinting.

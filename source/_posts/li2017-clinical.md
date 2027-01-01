@@ -19,10 +19,14 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Diabetes'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Observational studies comparing patients with and without diabetes after liver resection, measuring postoperative complications and survival.
 
-**NOTE:** The data are in a Word document. Hazard ratios are used for survival.
+**NOTE:** Hazard ratios are used for survival.
 
 **DATA:** Data in the journal's supporting files (CC BY).

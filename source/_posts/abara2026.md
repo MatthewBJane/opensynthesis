@@ -17,6 +17,9 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Gastroenterology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Predictors of surgery in acute ischaemic_colitis_R_ready_LOCKED final data extraction and meta analysis workbook.xlsx`.'
 ---
 
 **SUMMARY:** Cohort studies of adults with acute ischemic colitis, relating features such as hypotension, fever, and right-sided disease to emergency surgery.

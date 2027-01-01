@@ -15,6 +15,10 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Climate Change'
+download:
+  steps:
+  - 'Complete the human check if one appears.'
+  - 'Under Resources, download the L2 data file.'
 ---
 
 **SUMMARY:** Field experiments using open-top chambers to warm plots, measuring 13 plant traits and community properties.

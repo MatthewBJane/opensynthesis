@@ -28,6 +28,10 @@ tags:
 - 'Plants'
 - 'Invasive Species'
 - 'Climate Change'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Appendix S1 - Data case studies.xlsx`.'
 ---
 
 **SUMMARY:** Studies comparing co-occurring forests of native and non-native trees on carbon stocks and carbon fluxes.

@@ -1,6 +1,6 @@
 ---
 title: 'Dala-Corte et al. (2026)'
-subtitle: 'Assessing the effectiveness of riparian buffers in protecting biodiversity: a meta-analysis'
+subtitle: 'Assessing the effectiveness of riparian buffers in protecting biodiversity: A meta-analysis'
 date: 2026/01/01
 authors:
 - 'Dala-Corte, R B'
@@ -16,6 +16,21 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `R Codes and Data.zip`.'
+  - 'Unzip it and open `R Codes and Data/EffectSizes.csv`.'
+  files:
+  - name: 'EffectSizes.csv'
+    about: 'Diversity values and effect sizes per dataset'
+  - name: 'EffectSizesREF.csv'
+    about: 'Comparisons of sites with reference forests'
+  - name: 'DivMetrics.csv'
+    about: 'Diversity values for buffered and converted sites'
+  - name: 'DissEffects.csv'
+    about: 'Community dissimilarity values for each dataset'
+  - name: 'BufferSize'
+    about: 'Folder of data on buffer widths'
 ---
 
 **SUMMARY:** Studies sampling animal communities in forested riparian buffers and in converted riparian zones, measuring species richness and composition.

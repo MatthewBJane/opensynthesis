@@ -16,6 +16,9 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Under Files, click the data file to download it.'
 ---
 
 **SUMMARY:** Experimental studies comparing answers to sensitive survey questions between repeat and first-time panel participants.

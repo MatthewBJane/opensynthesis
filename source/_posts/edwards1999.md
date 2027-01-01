@@ -20,6 +20,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Pain'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("MetaAnalyser")
+    data("aspirin", package = "MetaAnalyser")
+    View(aspirin)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(aspirin, "aspirin.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing a single oral dose of aspirin with placebo for acute pain, recording at least 50% pain relief.

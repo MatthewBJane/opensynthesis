@@ -17,6 +17,15 @@ tags:
 - 'Ecology'
 - 'Evolution'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Exp_stud_NOTdup_Dryad.xls`.'
+  files:
+  - name: 'Exp_stud_NOTdup_Dryad.xls'
+    about: 'Unique selection estimates with standard errors'
+  - name: 'Exp_stud_dup_Dryad.xlsx'
+    about: 'Selection estimates, with some records repeated'
 ---
 
 **SUMMARY:** Field experiments that manipulated pollinators or other environmental factors and estimated directional selection on floral traits.

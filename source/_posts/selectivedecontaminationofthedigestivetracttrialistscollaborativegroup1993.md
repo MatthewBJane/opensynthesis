@@ -14,6 +14,19 @@ tags:
 - 'Medicine'
 - 'Intensive Care'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    url <- "https://cran.r-project.org/src/contrib/Archive/bspmma/bspmma_0.1-2.tar.gz"
+    download.file(url, "bspmma.tar.gz", mode = "wb")
+    untar("bspmma.tar.gz")
+    load("bspmma/data/ddtm.s.rda")
+    View(ddtm.s)
+  after:
+  - 'CRAN no longer offers `bspmma`, so this takes the data from its archive.'
+  - 'To save it as a spreadsheet, run `write.csv(ddtm.s, "ddtm.s.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of antibiotics to prevent infection in intensive care patients, recording deaths in treatment and control groups.

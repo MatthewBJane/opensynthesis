@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Industrial/Organizational'
+download:
+  steps:
+  - 'Under Files, open the `Data` folder and click `Data_Meta-Analysis Prototypicality_OSF.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating how strongly leaders are seen to embody a shared group identity to evaluations and behavioral outcomes.

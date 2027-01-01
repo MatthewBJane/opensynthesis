@@ -1,6 +1,6 @@
 ---
 title: 'Yang et al. (2022)'
-subtitle: 'Dispersal increases spatial synchrony of populations but has weak effects on population variability: a meta-analysis'
+subtitle: 'Dispersal increases spatial synchrony of populations but has weak effects on population variability: A meta-analysis'
 permalink: yang2022-dispersal/
 date: 2022/01/01
 authors:

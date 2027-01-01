@@ -15,6 +15,10 @@ tags:
 - 'Psychology'
 - 'Oncology'
 - 'Well-Being'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of women with breast cancer relating types of coping to psychological well-being and physical health.

@@ -19,6 +19,10 @@ tags:
 - 'COVID-19'
 - 'Mental Health'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Under Files, click `covid_mh_for_OSF.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Longitudinal cohort studies measuring mental health symptoms in the same people before and during the COVID-19 pandemic in 2020.

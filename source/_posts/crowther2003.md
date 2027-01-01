@@ -16,6 +16,16 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Infants'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metasens")
+    data("Crowther2003", package = "metasens")
+    View(Crowther2003)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Crowther2003, "Crowther2003.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of phenobarbital given to women before very preterm birth, measuring periventricular hemorrhage in their infants.

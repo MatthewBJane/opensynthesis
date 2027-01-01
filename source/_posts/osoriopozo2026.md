@@ -18,10 +18,23 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `S1_Data_StudyLevel.xlsx`.'
+  - 'Open the `S1Data` sheet.'
+  files:
+  - name: 'S1_Data_StudyLevel.xlsx'
+    about: 'Prevalence data by study and organism'
+  - name: 'S2_Table_Studies.xlsx'
+    about: 'Full data extraction table per study'
+  - name: 'S4_Table_Subgroups.xlsx'
+    about: 'Subgroup assigned to each study'
+  - name: 'S5_Table_Covariate.xlsx'
+    about: 'Risk factors reported by each study'
+  - name: 'S6_Table_Comparisons.xlsx'
+    about: 'Comparison counts and odds ratios'
 ---
 
 **SUMMARY:** Studies of women in South America reporting the prevalence of chlamydia, gonorrhea, trichomoniasis, Gardnerella vaginalis, and Candida.
-
-**NOTE:** The data are in S1_Data_StudyLevel.xlsx and S2_Table_Studies.xlsx.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

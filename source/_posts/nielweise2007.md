@@ -1,6 +1,7 @@
 ---
-title: 'Niel-Weise, Stijnen, and van den Broek (2007)'
+title: 'Niel-Weise et al. (2007)'
 subtitle: 'Anti-infective-treated central venous catheters: A systematic review of randomized controlled trials'
+permalink: niel-weise-stijnen-and-van-den-broek-2007/
 date: 2007/01/01
 authors:
 - 'Niel-Weise, B S'
@@ -16,6 +17,16 @@ tags:
 - Medicine
 - Infectious Disease
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.nielweise2007", package = "metadat")
+    View(dat.nielweise2007)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.nielweise2007, "dat.nielweise2007.csv")`.'
 ---
 
 **SUMMARY:** Trials of anti-infective versus standard central venous catheters in acute care, with bloodstream infections.

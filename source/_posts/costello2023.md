@@ -18,6 +18,10 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Sociology'
+download:
+  steps:
+  - 'Under Files, click `RRM.data.Jun22.22.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating measures of cognitive, motivational and ideological rigidity to political conservatism.

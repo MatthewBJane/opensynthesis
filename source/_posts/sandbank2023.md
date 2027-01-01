@@ -1,6 +1,6 @@
 ---
 title: 'Sandbank et al. (2023)'
-subtitle: 'Autism intervention meta-analysis of early childhood studies (Project AIM): updated systematic review and secondary analysis'
+subtitle: 'Autism intervention meta-analysis of early childhood studies (Project AIM): Updated systematic review and secondary analysis'
 date: 2023/01/01
 authors:
 - 'Sandbank, M'
@@ -23,6 +23,10 @@ tags:
 - 'Psychology'
 - 'Children'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click `ProjectAIMdata10.4.23.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Controlled group studies of non-drug interventions for autistic children under 8 years, measuring developmental outcomes.

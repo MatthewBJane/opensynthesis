@@ -26,6 +26,16 @@ tags:
 - 'Depression'
 - 'Psychiatry'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Download, click the `.zip` link for version 26.1.0.'
+  - 'On Zenodo, click Download next to `metapsy-project/data-depression-psiloctr-26.1.0.zip`.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Study information and effect size data'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Randomized trials comparing psilocybin treatment with control conditions, measuring symptoms of depression after treatment and at follow-up.

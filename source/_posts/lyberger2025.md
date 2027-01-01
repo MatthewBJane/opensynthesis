@@ -1,6 +1,6 @@
 ---
 title: 'Lyberger et al. (2025)'
-subtitle: 'Intraspecific diversity poorly predicts invasibility and invasiveness in communities: a meta-analysis of experimental invasions'
+subtitle: 'Intraspecific diversity poorly predicts invasibility and invasiveness in communities: A meta-analysis of experimental invasions'
 date: 2025/01/01
 authors:
 - 'Lyberger, K'
@@ -26,7 +26,7 @@ download:
   - name: 'Invasion_review_table_11_2024.csv'
     about: 'Study data for each effect size'
   - name: 'README.md'
-    about: 'Explains each column'
+    about: 'Explains what each column means'
 ---
 
 **SUMMARY:** Experiments varying genetic or trait diversity within a resident or invading species, measuring how successfully the invader established or grew.

@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Gastroenterology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials comparing probiotics with placebo or no therapy for treating or preventing eight gastrointestinal diseases, measuring disease events.

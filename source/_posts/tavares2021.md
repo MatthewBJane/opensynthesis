@@ -1,6 +1,6 @@
 ---
 title: 'Tavares et al. (2021)'
-subtitle: 'Effect of different root canal irrigant solutions on the release of dentin-growth factors: a systematic review and meta-analysis'
+subtitle: 'Effect of different root canal irrigant solutions on the release of dentin-growth factors: A systematic review and meta-analysis'
 date: 2021/01/01
 authors:
 - 'Tavares, S'
@@ -20,10 +20,12 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Dentistry'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `SysRevGF - Supplementary files - Tables S1, S2, S3 and S4..pdf` and find Table S2.'
 ---
 
 **SUMMARY:** Laboratory studies on human teeth comparing root canal irrigants, measuring growth factor release from dentin.
-
-**NOTE:** The study data are in Table S2 of the deposit.
 
 **DATA:** Data on Mendeley Data (CC BY 4.0).

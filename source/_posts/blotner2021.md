@@ -16,6 +16,10 @@ tags:
 - 'Psychology'
 - 'Dark Triad'
 - 'Personality'
+download:
+  steps:
+  - 'Under Files, open the `Dataset and analysis script` folder and click `CodingKonsens_long.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies correlating Machiavellianism with self-reported cognitive empathy, cognitive empathy test performance and affective empathy.

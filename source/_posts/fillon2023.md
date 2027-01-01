@@ -17,6 +17,15 @@ tags:
 - 'Psychology'
 - 'Persuasion'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, open the `Data and Code` folder and click `table_meta_analysis byaf.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'Data and Code/table_meta_analysis byaf.xlsx'
+    about: 'Main table of data for meta-analysis'
+  - name: '`raw data` folder'
+    about: 'Original spreadsheets and reports for studies'
 ---
 
 **SUMMARY:** Experiments testing whether telling people they are free to refuse a request increases compliance.

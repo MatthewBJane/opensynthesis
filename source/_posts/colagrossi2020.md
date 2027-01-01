@@ -16,6 +16,17 @@ tags:
 - 'Economics'
 - 'Economic Growth'
 - 'Political Science'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Unzip `data.zip` and open `code.democracy.xlsx`.'
+  files:
+  - name: 'code.democracy.xlsx'
+    about: 'Coded regression estimates on democracy and growth'
+  - name: 'code.human.xlsx'
+    about: 'Coded estimates with human capital detail'
+  - name: 'journal_code.xlsx'
+    about: 'Rankings and details for each journal'
 ---
 
 **SUMMARY:** Studies reporting regression estimates of the relationship between democracy and economic growth.

@@ -17,6 +17,10 @@ tags:
 - 'Education'
 - 'Motivation'
 - 'Psychology'
+download:
+  steps:
+  - 'Under Files, click `Pathways to motivation - Data.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating autonomy support from parents and teachers and students' psychological needs to autonomous and controlled motivation.

@@ -15,6 +15,16 @@ tags:
 - Medicine
 - Cardiology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.anand1999", package = "metadat")
+    View(dat.anand1999)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.anand1999, "dat.anand1999.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of oral anticoagulants in people with coronary artery disease, with deaths in the treated and control groups.

@@ -19,6 +19,15 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `ae1.csv` and `ae2.csv`.'
+  files:
+  - name: 'ae1.csv'
+    about: 'Kidney adverse events of any grade'
+  - name: 'ae2.csv'
+    about: 'Kidney adverse events, grade 3 or higher'
 ---
 
 **SUMMARY:** Randomized trials of cyclin-dependent kinase 4/6 inhibitors in patients with breast cancer, measuring kidney-related adverse events of any grade and of grade 3 or higher.

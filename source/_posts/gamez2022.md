@@ -1,6 +1,6 @@
 ---
 title: 'Gámez et al. (2022)'
-subtitle: 'Downtown diet: a global meta-analysis of increased urbanization on the diets of vertebrate predators'
+subtitle: 'Downtown diet: A global meta-analysis of increased urbanization on the diets of vertebrate predators'
 date: 2022/01/01
 authors:
 - 'Gámez, S'

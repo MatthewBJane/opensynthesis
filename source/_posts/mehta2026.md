@@ -1,6 +1,6 @@
 ---
 title: 'Mehta et al. (2026)'
-subtitle: 'Dance as complementary therapy for Parkinson''s disease: systematic review and meta-analysis'
+subtitle: 'Dance as complementary therapy for Parkinson''s disease: Systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Mehta, A'
@@ -20,10 +20,19 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Neurology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `RCT Data.rar` and `PilotRCTData.rar`.'
+  - 'Unzip both files and open the `.xlsx` files.'
+  files:
+  - name: 'RCT Data.rar'
+    about: 'Full trial data, one file per outcome'
+  - name: 'PilotRCTData.rar'
+    about: 'Pilot trial data, one file per outcome'
 ---
 
 **SUMMARY:** Randomized and pilot trials of dance for people with Parkinson's disease, measuring balance, walking, motor symptoms, mood, and quality of life.
 
-**NOTE:** The data are in two .rar files, one for full trials and one for pilot trials. Not every trial gave data for pooling.
+**NOTE:** Not every trial gave data for pooling.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

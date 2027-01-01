@@ -1,6 +1,6 @@
 ---
 title: 'Neylan et al. (2025)'
-subtitle: 'Context matters: a meta-analysis of the variable impact of transgenerational and developmental plasticity on responses to stress'
+subtitle: 'Context matters: A meta-analysis of the variable impact of transgenerational and developmental plasticity on responses to stress'
 date: 2025/01/01
 authors:
 - 'Neylan, I P'

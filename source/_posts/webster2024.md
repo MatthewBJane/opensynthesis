@@ -18,6 +18,15 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Attraction'
+download:
+  steps:
+  - 'Under Files, open the `Data, Codebook, and Outputs` folder and click `Feingold 1988 Correlations.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'Feingold 1988 Correlations.csv'
+    about: 'Correlations among partners'' attractiveness ratings'
+  - name: 'Codebook.rtf'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Samples of mixed-sex couples with correlations among partners' self-rated and observer-rated physical attractiveness.

@@ -1,6 +1,6 @@
 ---
 title: 'Chamberlain et al. (2025)'
-subtitle: 'Research waste in randomised trials of exercise treatments for chronic low back pain: trial sequential and cumulative meta-analyses by publication date and size'
+subtitle: 'Research waste in randomised trials of exercise treatments for chronic low back pain: Trial sequential and cumulative meta-analyses by publication date and size'
 date: 2025/01/01
 authors:
 - 'Chamberlain, F'
@@ -17,6 +17,9 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Cumulative Meta-Analysis'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized trials comparing exercise with usual care or no treatment for chronic low back pain, measuring pain and function.

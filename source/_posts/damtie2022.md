@@ -29,6 +29,10 @@ tags:
 - 'HIV'
 - 'Behavior'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Cross-sectional studies in Ethiopia measuring the share of people living with HIV who report HIV risk behavior, and associated factors.

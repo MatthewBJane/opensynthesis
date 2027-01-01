@@ -17,6 +17,16 @@ tags:
 - 'Psychology'
 - 'Executive Functions'
 - 'Geriatrics'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("psymetadata")
+    data("maldonado2020", package = "psymetadata")
+    View(maldonado2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(maldonado2020, "maldonado2020.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing younger and older adults on tasks of inhibition, set shifting, updating, and overall executive functioning.

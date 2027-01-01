@@ -18,6 +18,10 @@ tags:
 - 'Psychiatry'
 - 'Mental Health'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Under Files, click `allData.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies reporting the share of men with a mental illness who experienced sexual abuse in adulthood or in the past year.

@@ -15,6 +15,10 @@ tags:
 - 'Psychology'
 - 'Cognitive'
 - 'Industrial/Organizational'
+download:
+  steps:
+  - 'Under Files, click `supplementary info - raw data for MA and close reps.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Published meta-analyses in cognitive, organizational and social psychology, plus multiple close replications, reanalyzed to measure how much effects vary between studies.

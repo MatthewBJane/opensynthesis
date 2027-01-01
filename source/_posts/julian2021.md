@@ -15,6 +15,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of professional male soccer players comparing matches played close together with matches played further apart, measuring total distance covered.

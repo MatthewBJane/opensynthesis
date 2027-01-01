@@ -1,6 +1,7 @@
 ---
-title: 'Curtin, Altman, and Elbourne (2002)'
+title: 'Curtin et al. (2002)'
 subtitle: 'Meta-analysis combining parallel and cross-over clinical trials. I: Continuous outcomes'
+permalink: curtin-altman-and-elbourne-2002/
 date: 2002/01/01
 authors:
 - 'Curtin, F'
@@ -16,6 +17,16 @@ tags:
 - Medicine
 - Cardiology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.curtin2002", package = "metadat")
+    View(dat.curtin2002)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.curtin2002, "dat.curtin2002.csv")`.'
 ---
 
 **SUMMARY:** Cross-over trials of potassium supplements for lowering diastolic blood pressure.

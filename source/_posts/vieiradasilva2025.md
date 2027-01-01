@@ -1,6 +1,6 @@
 ---
 title: 'Vieira da Silva et al. (2025)'
-subtitle: 'Ants on flowers: protective ants impose a low but variable cost to pollination, moderated by location of extrafloral nectaries and type of flower visitor'
+subtitle: 'Ants on flowers: Protective ants impose a low but variable cost to pollination, moderated by location of extrafloral nectaries and type of flower visitor'
 date: 2025/01/01
 authors:
 - 'Vieira da Silva, A'

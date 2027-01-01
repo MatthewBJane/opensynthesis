@@ -18,6 +18,21 @@ tags:
 - 'Psychology'
 - 'Industrial/Organizational'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the files in Comprehensive Meta-Analysis.'
+  files:
+  - name: '`social_WA_meta1_Korrel_nooutlier_240221.cma`'
+    about: 'Data on family relationships, outlier removed'
+  - name: '`social_WA_meta2_WLbalance_240221.cma`'
+    about: 'Data on work-life balance'
+  - name: '`social_WA_meta3_general social life_240221.cma`'
+    about: 'Data on general social life'
+  - name: '`social_WA_meta4_intimate_240221.cma`'
+    about: 'Data on intimate relationships'
+  - name: '`social_WA_meta5_community friends_no outlier_240221.cma`'
+    about: 'Community and friends data, outlier removed'
 ---
 
 **SUMMARY:** Studies correlating work addiction with work-life balance, general social functioning, and family, intimate and community relationships.

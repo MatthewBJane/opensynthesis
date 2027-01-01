@@ -1,6 +1,6 @@
 ---
 title: 'Havranek and Rusnak (2013)'
-subtitle: 'Transmission Lags of Monetary Policy: A Meta-Analysis'
+subtitle: 'Transmission lags of monetary policy: A meta-analysis'
 date: 2013/01/01
 authors:
 - 'Havranek, T'
@@ -15,6 +15,10 @@ tags:
 - Economics
 - Monetary Policy
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `lags.zip`.'
+  - 'Unzip it and open `lags.xls`.'
 ---
 
 **SUMMARY:** Studies of how long it takes for a rise in interest rates to have its full effect on prices.

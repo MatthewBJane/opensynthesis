@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Surgery'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of women having obstetric fistula repair in low- and middle-income countries measuring the share of successful repairs and related factors.

@@ -18,10 +18,19 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Sociology'
+download:
+  steps:
+  - 'Under Files, open the `Systematic review` folder and click `SysRev_PersEng_Codes.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: '`SysRev_PersEng_Codes.xlsx`'
+    about: 'Coded studies and their effect sizes'
+  - name: '`SysRev_PersEng_Codebook.pdf`'
+    about: 'Explains the codes in the data'
 ---
 
 **SUMMARY:** Studies relating Big Five personality traits to voting intentions and voting behavior.
 
-**NOTE:** The data sheet is SysRev_PersEng_Codes.xlsx and covers several civic behaviors. The mega-analysis data are not shared.
+**NOTE:** The data sheet covers several civic behaviors. The mega-analysis data are not shared.
 
 **DATA:** Data on OSF (CC BY 4.0).

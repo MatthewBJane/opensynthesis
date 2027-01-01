@@ -22,6 +22,17 @@ tags:
 - 'Neurology'
 - 'Epidemiology'
 - 'Geriatrics'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open the `Data` folder inside `SRsexDiff`.'
+  files:
+  - name: 'PrevalenceWorkingData.xlsx'
+    about: 'Study prevalence data by sex and age'
+  - name: 'IncidenceWorkingData.xlsx'
+    about: 'Study incidence data by sex and age'
+  - name: 'countrySpecificCovariates.xlsx'
+    about: 'Country factors such as GDP, life expectancy'
 ---
 
 **SUMMARY:** Population-based studies reporting the prevalence and incidence of dementia, Alzheimer's disease, and vascular dementia separately for women and men by age group.

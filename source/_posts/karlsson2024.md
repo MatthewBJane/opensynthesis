@@ -1,6 +1,6 @@
 ---
 title: 'Karlsson et al. (2024)'
-subtitle: 'Comparative effects of drug interventions for the acute management of migraine episodes in adults: systematic review and network meta-analysis'
+subtitle: 'Comparative effects of drug interventions for the acute management of migraine episodes in adults: Systematic review and network meta-analysis'
 date: 2024/01/01
 authors:
 - 'Karlsson, W K'
@@ -27,6 +27,10 @@ tags:
 - 'Neurology'
 - 'Pain'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Double-blind randomized trials of oral drugs for acute migraine attacks in adults, measuring freedom from pain at two hours and up to 24 hours.

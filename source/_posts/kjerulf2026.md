@@ -18,10 +18,18 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S14 File'
+    about: 'Raw data for the meta-analysis'
+  - name: 'S15 File'
+    about: 'Raw data for the descriptive analyses'
 ---
 
 **SUMMARY:** Intervention studies comparing massage with usual care or attention control in people with cancer, measuring adverse events.
-
-**NOTE:** Data for the descriptive analyses of the wider review are in a separate file, S15 File.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -1,6 +1,6 @@
 ---
 title: 'Pittelkow et al. (2021)'
-subtitle: 'Comparing the evidential strength for psychotropic drugs: a Bayesian meta-analysis'
+subtitle: 'Comparing the evidential strength for psychotropic drugs: A Bayesian meta-analysis'
 date: 2021/01/01
 authors:
 - 'Pittelkow, M M'
@@ -18,10 +18,25 @@ tags:
 - 'Medicine'
 - 'Psychiatry'
 - 'Mental Health'
+download:
+  steps:
+  - 'Under Files, open the `Initial Data Files` folder.'
+  - 'Click the file you need, then click Download.'
+  files:
+  - name: '`Depression.txt`'
+    about: 'Data on antidepressant trials'
+  - name: '`Anxiety_FDA.csv`'
+    about: 'Data on anxiety drug trials'
+  - name: '`ADHD_FDA.csv`'
+    about: 'Data on ADHD drug trials'
+  - name: '`Schizo_Turner.csv` and `Schizo_new.csv`'
+    about: 'Data on schizophrenia drug trials'
+  - name: 'Other files in the folder'
+    about: 'Extra details and checks for drugs'
 ---
 
 **SUMMARY:** Placebo-controlled trials from US drug approval reviews of antipsychotics, antidepressants and ADHD drugs, measuring symptom change.
 
-**NOTE:** The count is the sum of four disorder groups; data are in separate files per group.
+**NOTE:** The count is the sum of four disorder groups.
 
 **DATA:** Data on OSF.

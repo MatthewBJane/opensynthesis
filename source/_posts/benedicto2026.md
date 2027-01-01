@@ -23,6 +23,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Urology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Data_and_code.zip`.'
+  - 'Unzip it and open `Data_and_code/data.csv`.'
 ---
 
 **SUMMARY:** Randomized trials of pumpkin seed against placebo or alpha-blockers in men with benign prostatic hyperplasia, measuring urinary symptom scores and urine flow.

@@ -20,6 +20,11 @@ tags:
 - 'Psychology'
 - 'Personality'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, open the `data and code` folder and click `merged file.sav`.'
+  - 'Click Download.'
+  - 'Open it in SPSS, or in R with `haven::read_sav()`.'
 ---
 
 **SUMMARY:** Studies from several countries relating grandiose and vulnerable narcissism to well-being.

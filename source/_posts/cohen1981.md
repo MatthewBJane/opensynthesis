@@ -14,6 +14,16 @@ tags:
 - Education
 - Teaching
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.cohen1981", package = "metadat")
+    View(dat.cohen1981)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.cohen1981, "dat.cohen1981.csv")`.'
 ---
 
 **SUMMARY:** Correlations between students' ratings of their instructor and how much students achieved, in courses with several sections.

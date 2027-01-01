@@ -7,7 +7,7 @@ authors:
 - 'Klassen, T P'
 - 'Moffatt, M'
 - 'Harvey, K'
-journal: 'The Cochrane Database of Systematic Reviews'
+journal: 'Cochrane Database of Systematic Reviews'
 paper_url: 'https://doi.org/10.1002/14651858.cd001095'
 data_url: 'https://rdrr.io/cran/ra4bayesmeta/man/aom.html'
 effect_size: 'Odds ratio'
@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Children'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("ra4bayesmeta")
+    data("aom", package = "ra4bayesmeta")
+    View(aom)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(aom, "aom.csv")`.'
 ---
 
 **SUMMARY:** Trials comparing short and long antibiotic courses for acute middle ear infection in children, measuring treatment failure at 8 to 19 days.

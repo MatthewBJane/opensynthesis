@@ -1,6 +1,7 @@
 ---
-title: 'Atwood, Gannett, and Wood (2024)'
-subtitle: 'AgEvidence: a dataset to explore agro-ecological effects of conservation agriculture'
+title: 'Atwood et al. (2024)'
+subtitle: 'AgEvidence: A dataset to explore agro-ecological effects of conservation agriculture'
+permalink: atwood-gannett-and-wood-2024/
 date: 2024/01/01
 authors:
 - 'Atwood, L'
@@ -16,6 +17,24 @@ tags:
 - Agriculture
 - Environment
 - Experimental
+download:
+  steps:
+  - 'Click Download All.'
+  - 'Unzip it, then unzip the topic folder you want.'
+  - 'Open `Results.csv` for the measured outcomes.'
+  files:
+  - name: 'CoverCrops_AgE_US.zip'
+    about: 'Data tables for cover crop studies'
+  - name: 'Tillage_AgE_US.zip'
+    about: 'Data tables for tillage studies'
+  - name: 'NutrientMgmt_AgE_US.zip'
+    about: 'Data tables for nutrient management studies'
+  - name: 'PestMgmt_AgE_US.zip'
+    about: 'Data tables for pest management studies'
+  - name: 'CropRotation_AgE_US.zip'
+    about: 'Data tables for crop rotation studies'
+  - name: 'groups_norm_USonly.csv'
+    about: 'How outcomes are grouped and interpreted'
 ---
 
 **SUMMARY:** Field comparisons of conservation farming practices, such as cover crops and reduced tillage, with conventional ones in the Midwestern United States.

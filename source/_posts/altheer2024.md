@@ -17,6 +17,9 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `clair data.xlsx`.'
 ---
 
 **SUMMARY:** Cross-sectional studies using three-dimensional imaging to measure upper airway volume in healthy patients with different sagittal or vertical craniofacial patterns.

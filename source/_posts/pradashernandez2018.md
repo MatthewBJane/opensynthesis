@@ -19,9 +19,13 @@ tags:
 - 'Medicine'
 - 'Psychology'
 - 'Mental Health'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
-**SUMMARY:** Studies of pediatric nurses reporting the prevalence of high emotional exhaustion, high depersonalisation and low personal accomplishment.
+**SUMMARY:** Studies of pediatric nurses reporting the prevalence of high emotional exhaustion, high depersonalization and low personal accomplishment.
 
 **NOTE:** The review covers 34 studies; the 12 with prevalence figures were pooled.
 

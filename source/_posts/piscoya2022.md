@@ -22,6 +22,10 @@ tags:
 - 'Medicine'
 - 'COVID-19'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Randomized trials and weighted cohort studies of tocilizumab in hospitalized COVID-19 patients, measuring mortality, mechanical ventilation and adverse events.

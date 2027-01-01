@@ -1,6 +1,6 @@
 ---
 title: 'Hargreaves et al. (2020)'
-subtitle: 'Local adaptation to biotic interactions: a meta-analysis across latitudes'
+subtitle: 'Local adaptation to biotic interactions: A meta-analysis across latitudes'
 date: 2020/01/01
 authors:
 - 'Hargreaves, A L'

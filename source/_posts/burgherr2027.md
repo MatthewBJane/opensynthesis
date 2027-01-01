@@ -1,6 +1,6 @@
 ---
 title: 'Burgherr et al. (2027)'
-subtitle: 'QTc prolongation and the sympathoadrenal response to hypoglycaemia in diabetes: a systematic review and meta-analysis'
+subtitle: 'QTc prolongation and the sympathoadrenal response to hypoglycaemia in diabetes: A systematic review and meta-analysis'
 date: 2027/01/01
 authors:
 - 'Burgherr, A'
@@ -20,10 +20,19 @@ tags:
 - 'Medicine'
 - 'Diabetes'
 - 'Cardiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `QTc_pipeline_zenodo.zip`.'
+  - 'Unzip it and open `data/Master_extraction.xlsx`.'
+  files:
+  - name: 'data/Master_extraction.xlsx'
+    about: 'Full data extracted from all studies'
+  - name: 'output/tables/analysis_dataset_qtc.csv'
+    about: 'Analysis-ready data for QTc interval'
+  - name: 'output/tables/analysis_dataset_secondary.csv'
+    about: 'Analysis-ready data for secondary outcomes'
 ---
 
 **SUMMARY:** Studies of people with type 1 or type 2 diabetes, measuring QTc interval, heart rate, blood pressure, and stress hormones during low and normal blood sugar.
-
-**NOTE:** The extraction workbook is inside a zip file.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

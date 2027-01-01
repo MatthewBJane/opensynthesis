@@ -17,6 +17,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metarep")
+    data("CD002943_CMP001", package = "metarep")
+    View(CD002943_CMP001)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(CD002943_CMP001, "CD002943_CMP001.csv")`.'
 ---
 
 **SUMMARY:** Controlled trials of invitation letters for community breast cancer screening, with attendance in each group.

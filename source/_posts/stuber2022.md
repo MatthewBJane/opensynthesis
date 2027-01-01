@@ -15,6 +15,10 @@ count_type: effect sizes
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Stuber_etal_BE_2021_MA_data.csv`.'
 ---
 
 **SUMMARY:** Studies estimating how repeatable individual animals are in home range size, movement and habitat use.

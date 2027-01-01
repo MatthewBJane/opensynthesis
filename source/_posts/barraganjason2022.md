@@ -18,6 +18,15 @@ tags:
 - 'Environment'
 - 'Psychology'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Main data used in the analysis'
+  - name: 'Citations.csv'
+    about: 'List of the papers included'
 ---
 
 **SUMMARY:** Correlational and experimental studies of how connected people feel to nature, related to pronature behavior, health, nature contact and mindfulness.

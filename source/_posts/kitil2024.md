@@ -17,10 +17,20 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 File'
+    about: 'Data on hepatitis B prevention practices'
+  - name: 'S2 File'
+    about: 'Data on factors linked to practices'
 ---
 
 **SUMMARY:** Studies in Ethiopia reporting the share of health science students who follow hepatitis B prevention practices, and factors associated with these practices.
 
-**NOTE:** Data on associated factors (odds ratios) are at https://doi.org/10.1371/journal.pone.0306965.s005.
+**NOTE:** Associated factors were pooled as odds ratios.
 
 **DATA:** Data in the journal's supporting files (CC BY).

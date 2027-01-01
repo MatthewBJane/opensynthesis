@@ -1,6 +1,6 @@
 ---
 title: 'Elminejad et al. (2023)'
-subtitle: 'Intertemporal Substitution in Labor Supply: A Meta-Analysis'
+subtitle: 'Intertemporal substitution in labor supply: A meta-analysis'
 date: 2023/01/01
 authors:
 - 'Elminejad, A'
@@ -17,6 +17,15 @@ tags:
 - Economics
 - Labor
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `frisch_data.zip`.'
+  - 'Unzip it to get both Excel files.'
+  files:
+  - name: 'data_extensive.xlsx'
+    about: 'Estimates of extensive margin labor supply'
+  - name: 'data_intensive.xlsx'
+    about: 'Estimates of intensive margin labor supply'
 ---
 
 **SUMMARY:** Estimates of how much people change when they work as wages change over time.

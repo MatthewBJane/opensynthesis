@@ -23,6 +23,16 @@ tags:
 - 'Diagnostic Accuracy'
 - 'Cardiology'
 - 'Surgery'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metamisc")
+    data("Kertai", package = "metamisc")
+    View(Kertai)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Kertai, "Kertai.csv")`.'
 ---
 
 **SUMMARY:** Studies of how well exercise electrocardiography before major vascular surgery predicts cardiac events around the operation.

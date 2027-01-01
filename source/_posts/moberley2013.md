@@ -17,6 +17,16 @@ tags:
 - 'Medicine'
 - 'Vaccines'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("jarbes")
+    data("ppvcap", package = "jarbes")
+    View(ppvcap)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(ppvcap, "ppvcap.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of pneumococcal polysaccharide vaccine in adults, with cases of community-acquired pneumonia per group.

@@ -1,6 +1,6 @@
 ---
 title: 'Vaccaro et al. (2024)'
-subtitle: 'When combinations of humans and AI are useful: a systematic review and meta-analysis'
+subtitle: 'When combinations of humans and AI are useful: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Vaccaro, M'
@@ -16,6 +16,10 @@ tags:
 - 'Human Factors'
 - 'Decision Making'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click `Data_Extraction.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Experiments comparing task performance of humans alone, AI alone, and human-AI combinations.

@@ -20,10 +20,14 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'The data are in a table in this PDF.'
 ---
 
 **SUMMARY:** Trials and before-after studies of isosorbide or nifedipine in adults with Chagas megaesophagus, measuring esophageal sphincter pressure and emptying.
 
-**NOTE:** The data are in a PDF. Each main pooled analysis uses three of the eight studies.
+**NOTE:** Each main pooled analysis uses three of the eight studies.
 
 **DATA:** Data in the journal's supporting files (CC BY).

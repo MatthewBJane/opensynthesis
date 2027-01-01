@@ -14,6 +14,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `dengue_fever.xlsx`.'
 ---
 
 **SUMMARY:** Studies of dengue patients reporting how many had prolonged clotting times (APTT or PT) or a low platelet count.

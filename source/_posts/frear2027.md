@@ -16,6 +16,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Frozen Sections in the Rapid Diagnosis of SCARs Contingency Table.xlsx`.'
 ---
 
 **SUMMARY:** Diagnostic accuracy studies comparing frozen sections with paraffin-embedded sections for identifying Stevens-Johnson syndrome and toxic epidermal necrolysis.

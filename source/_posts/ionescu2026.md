@@ -21,10 +21,18 @@ tags:
 - 'Mental Health'
 - 'Depression'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Table'
+    about: 'Data extracted for the meta-analysis'
+  - name: 'S1 Data'
+    about: 'Extraction data for the full review'
 ---
 
 **SUMMARY:** Studies of social interventions in low- and middle-income countries, measuring depressive symptoms in intervention and control groups.
 
-**NOTE:** Extraction data for the full review of 83 studies are at https://doi.org/10.1371/journal.pmen.0000625.s002.
-
-**DATA:** Data in the journal's supporting files (CC BY).
+**NOTE:** The full review covers 83 studies.**DATA:** Data in the journal's supporting files (CC BY).

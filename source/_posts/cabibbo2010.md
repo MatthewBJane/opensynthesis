@@ -19,6 +19,16 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Gastroenterology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaSurvival")
+    data("exampleData", package = "metaSurvival")
+    View(exampleData)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(exampleData, "exampleData.csv")`.'
 ---
 
 **SUMMARY:** Placebo or no-treatment arms of randomized trials in hepatocellular carcinoma, with survival rates over time.

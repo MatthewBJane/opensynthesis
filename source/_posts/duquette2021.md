@@ -16,6 +16,10 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Communication'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `soundbaser2.csv`.'
 ---
 
 **SUMMARY:** Field studies measuring the rate, duration, amplitude and frequency of wildlife calls under human-made noise and quieter conditions.

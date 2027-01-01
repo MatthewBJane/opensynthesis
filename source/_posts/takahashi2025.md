@@ -23,10 +23,14 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Studies comparing total thyroidectomy with and without near-infrared autofluorescence imaging of the parathyroid glands, measuring low calcium and parathyroid hormone afterwards.
 
-**NOTE:** The data are in a Word document. Mean differences are also pooled for some outcomes.
+**NOTE:** Mean differences are also pooled for some outcomes.
 
 **DATA:** Data in the journal's supporting files (CC BY).

@@ -1,6 +1,6 @@
 ---
 title: 'Tomamichel et al. (2025)'
-subtitle: 'Warmer is deadlier: a meta-analysis reveals increasing temperatures accentuate disease effects on fisheries hosts'
+subtitle: 'Warmer is deadlier: A meta-analysis reveals increasing temperatures accentuate disease effects on fisheries hosts'
 date: 2025/01/01
 authors:
 - 'Tomamichel, M M'
@@ -21,6 +21,10 @@ tags:
 - 'Ecology'
 - 'Infectious Disease'
 - 'Climate Change'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `OA5.csv`.'
 ---
 
 **SUMMARY:** Experiments on harvested fish and invertebrates comparing deaths of parasitized and unparasitized hosts at different temperatures.

@@ -16,6 +16,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Industrial/Organizational'
+download:
+  steps:
+  - 'Click Download on `raw data.xlsx`.'
 ---
 
 **SUMMARY:** Studies of healthcare workers comparing those with good and poor safety performance on factors such as age, gender, profession, training and experience.

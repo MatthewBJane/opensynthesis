@@ -21,6 +21,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Population-based studies measuring the share of people with diarrhea who sought care from hospitals, clinics, pharmacies, or other sources.

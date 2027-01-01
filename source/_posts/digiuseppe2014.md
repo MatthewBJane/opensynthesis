@@ -1,6 +1,6 @@
 ---
 title: 'Di Giuseppe et al. (2014)'
-subtitle: 'Fish consumption and risk of rheumatoid arthritis: a dose-response meta-analysis'
+subtitle: 'Fish consumption and risk of rheumatoid arthritis: A dose-response meta-analysis'
 date: 2014/01/01
 authors:
 - 'Di Giuseppe, D'
@@ -18,6 +18,16 @@ tags:
 - 'Epidemiology'
 - 'Dose-Response'
 - 'Rheumatology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dosresmeta")
+    data("fish_ra", package = "dosresmeta")
+    View(fish_ra)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(fish_ra, "fish_ra.csv")`.'
 ---
 
 **SUMMARY:** Case-control and cohort studies reporting the risk of rheumatoid arthritis at different levels of fish consumption.

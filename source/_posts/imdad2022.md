@@ -19,6 +19,19 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Children'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    url <- "https://cran.r-project.org/src/contrib/Archive/baggr/baggr_0.8.2.tar.gz"
+    download.file(url, "baggr.tar.gz", mode = "wb")
+    untar("baggr.tar.gz")
+    load("baggr/data/vitamin_a.rda")
+    View(vitamin_a)
+  after:
+  - 'CRAN no longer offers `baggr`, so this takes the data from its archive.'
+  - 'To save it as a spreadsheet, run `write.csv(vitamin_a, "vitamin_a.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of vitamin A supplements in children aged six months to five years, recording deaths from any cause.

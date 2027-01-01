@@ -21,6 +21,17 @@ tags:
 - 'Personality'
 - 'Dark Triad'
 - 'Child-Parent Relationships'
+download:
+  steps:
+  - 'Under Files, open the `Data` folder and click `data_main-analyses.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'data_main-analyses.xlsx'
+    about: 'Data for the main analyses'
+  - name: 'data_facets-and-factors.xlsx'
+    about: 'Data on psychopathy facets and factors'
+  - name: 'description_data-sets_childhood-maltreatment.pdf'
+    about: 'Describes what the data sets contain'
 ---
 
 **SUMMARY:** Studies correlating childhood physical abuse, emotional abuse, sexual abuse and neglect with psychopathic traits.

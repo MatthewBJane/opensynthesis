@@ -25,6 +25,10 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Social Policy'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Observational studies comparing periods or regions with and without mandatory motorcycle helmet laws on helmet use, crash deaths and traumatic brain injury.

@@ -1,6 +1,6 @@
 ---
 title: 'Muller Ferreira and Ayres Muller (2026)'
-subtitle: 'Glucagon-like peptide-1 receptor agonists across the heart failure spectrum: a systematic review and meta-analysis'
+subtitle: 'Glucagon-like peptide-1 receptor agonists across the heart failure spectrum: A systematic review and meta-analysis'
 permalink: mullerferreira2026-glucagon/
 date: 2026/01/01
 authors:
@@ -15,10 +15,17 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Cardiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `zenodo.zip`.'
+  - 'Unzip it and open `zenodo/data/phase4_extraction/meta_analysis_input.csv`.'
+  files:
+  - name: 'meta_analysis_input.csv'
+    about: 'Trial results used in the meta-analysis'
+  - name: 'table1_study_characteristics.csv'
+    about: 'Characteristics of each included trial'
 ---
 
 **SUMMARY:** Randomized trials and trial subgroups comparing GLP-1 receptor agonists with placebo in adults with heart failure, measuring cardiovascular death, hospitalization, quality of life and walking distance.
-
-**NOTE:** The data are inside a zip file, in data/phase4_extraction/meta_analysis_input.csv.
 
 **DATA:** Data on Zenodo (CC BY 4.0).

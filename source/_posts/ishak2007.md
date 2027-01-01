@@ -18,6 +18,16 @@ tags:
 - Medicine
 - Neurology
 - Longitudinal
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.ishak2007", package = "metadat")
+    View(dat.ishak2007)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.ishak2007, "dat.ishak2007.csv")`.'
 ---
 
 **SUMMARY:** Changes in motor symptoms after deep-brain stimulation for Parkinson's disease, at up to four time points.

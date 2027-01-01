@@ -1,6 +1,7 @@
 ---
-title: 'Kroupova, Havranek, and Irsova (2024)'
-subtitle: 'Student Employment and Education: A Meta-Analysis'
+title: 'Kroupova et al. (2024)'
+subtitle: 'Student employment and education: A meta-analysis'
+permalink: kroupova-havranek-and-irsova-2024/
 date: 2024/01/01
 authors:
 - 'Kroupova, K'
@@ -17,10 +18,13 @@ tags:
 - Education
 - Labor
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `students.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of how working while studying affects educational outcomes, collected from 69 studies.
 
-**NOTE:** The converted data file has 892 rows, more than the 861 estimates the paper reports.
+**NOTE:** The CSV copy of the data on meta-analysis.cz has 892 rows, more than the 861 estimates the paper reports.
 
 **DATA:** Data, codebook and paper on [meta-analysis.cz](https://meta-analysis.cz/datasets/) (CC BY 4.0).

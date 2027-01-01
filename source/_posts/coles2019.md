@@ -16,6 +16,15 @@ tags:
 - 'Psychology'
 - 'Emotional Cognition'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click `ffh.meta_data_processed.csv`.'
+  - 'Click Download.'
+  files:
+  - name: 'ffh.meta_data_processed.csv'
+    about: 'Processed data ready for analysis'
+  - name: 'ffh.meta_data_raw.xlsx'
+    about: 'Raw coded data before processing'
 ---
 
 **SUMMARY:** Experiments that manipulated facial expressions and measured self-reported emotional experience or affective judgments.

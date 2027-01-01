@@ -1,6 +1,6 @@
 ---
 title: 'Pijls et al. (2022)'
-subtitle: 'Temporal trends of sex differences for COVID-19 infection, hospitalisation, severe disease, intensive care unit (ICU) admission and death: a meta-analysis of 229 studies covering over 10M patients'
+subtitle: 'Temporal trends of sex differences for COVID-19 infection, hospitalisation, severe disease, intensive care unit (ICU) admission and death: A meta-analysis of 229 studies covering over 10M patients'
 date: 2022/01/01
 authors:
 - 'Pijls, B G'
@@ -23,6 +23,9 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'COVID-19'
+download:
+  steps:
+  - 'Under Files, click the download icon next to `data.tab` and choose the original format (xlsx).'
 ---
 
 **SUMMARY:** Studies reporting COVID-19 infection, hospitalization, severe disease, intensive care admission, or death separately for men and women.

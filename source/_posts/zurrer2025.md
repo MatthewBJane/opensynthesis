@@ -1,6 +1,6 @@
 ---
 title: 'Zürrer et al. (2025)'
-subtitle: 'The translational potential of salvinorin A: systematic review and meta-analysis of preclinical studies'
+subtitle: 'The translational potential of salvinorin A: Systematic review and meta-analysis of preclinical studies'
 date: 2025/01/01
 authors:
 - 'Zürrer, W E'
@@ -19,6 +19,10 @@ tags:
 - 'Experimental'
 - 'Pain'
 - 'Neurology'
+download:
+  steps:
+  - 'Under Files, click `Meta_analysis.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Animal experiments testing salvinorin A, measuring pain threshold, depressive behavior and brain water content.

@@ -16,10 +16,18 @@ count_type: studies
 tags:
 - 'Epidemiology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Click Download all.'
+  files:
+  - name: 'disease.data.csv'
+    about: 'Log odds ratios for tick-borne disease'
+  - name: 'bite.data.csv'
+    about: 'Log odds ratios for tick bites'
 ---
 
 **SUMMARY:** Studies from eastern North America relating features of yards, neighborhoods and other places to tick-borne disease and tick bites.
 
-**NOTE:** The abstract says nineteen studies; one more was added from reviewer suggestions. Disease and tick bite estimates are in separate files.
+**NOTE:** The abstract says nineteen studies; one more was added from reviewer suggestions.
 
 **DATA:** Data on Figshare (CC BY 4.0).

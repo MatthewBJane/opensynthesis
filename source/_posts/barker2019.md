@@ -1,6 +1,6 @@
 ---
 title: 'Barker et al. (2019)'
-subtitle: 'Independent and interactive effects of plant genotype and environment on plant traits and insect herbivore performance: a meta-analysis with Salicaceae'
+subtitle: 'Independent and interactive effects of plant genotype and environment on plant traits and insect herbivore performance: A meta-analysis with Salicaceae'
 date: 2019/01/01
 authors:
 - 'Barker, H L'

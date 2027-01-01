@@ -19,6 +19,10 @@ tags:
 - 'Ecology'
 - 'Biodiversity'
 - 'Environment'
+download:
+  steps:
+  - 'Under Files, click `variation_data.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of land restoration projects comparing the mean and variability of biodiversity at restored, unrestored and reference sites.

@@ -21,6 +21,10 @@ tags:
 - 'Pain'
 - 'Neurology'
 - 'Intervention'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
 ---
 
 **SUMMARY:** Controlled and quasi-experimental studies of neural mobilization in adults with peripheral neuropathic pain, measuring nerve size and nerve conduction.

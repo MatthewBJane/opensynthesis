@@ -1,6 +1,7 @@
 ---
-title: 'Havranek, Horvath, and Zeynalov (2016)'
-subtitle: 'Natural Resources and Economic Growth: A Meta-Analysis'
+title: 'Havranek et al. (2016)'
+subtitle: 'Natural resources and economic growth: A meta-analysis'
+permalink: havranek-horvath-and-zeynalov-2016/
 date: 2016/01/01
 authors:
 - 'Havranek, T'
@@ -16,6 +17,10 @@ tags:
 - Economics
 - Economic Growth
 - Observational
+download:
+  steps:
+  - 'On the page, click "Download the data" to download `resource_curse.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("resource_curse.dta")`.'
 ---
 
 **SUMMARY:** Estimates of whether countries rich in natural resources grow more slowly, collected from 43 studies.

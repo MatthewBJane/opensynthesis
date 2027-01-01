@@ -22,6 +22,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies comparing image-guided percutaneous with direct visualization placement of peritoneal dialysis catheters, measuring infections, mechanical complications, catheter survival, and removal.

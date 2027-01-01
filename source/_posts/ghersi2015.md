@@ -18,6 +18,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metarep")
+    data("CD003366_CMP005", package = "metarep")
+    View(CD003366_CMP005)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(CD003366_CMP005, "CD003366_CMP005.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing chemotherapy with and without taxanes for metastatic breast cancer, with leukopaenia cases in each group.

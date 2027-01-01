@@ -17,10 +17,23 @@ tags:
 - 'Medicine'
 - 'Geriatrics'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'Point_prevalence.csv'
+    about: 'Antibiotic use on a single day'
+  - name: '12-month_period_prev.csv'
+    about: 'Antibiotic use over twelve months'
+  - name: 'Appropriateness.csv'
+    about: 'Share of antibiotic prescriptions judged appropriate'
+  - name: 'Files ending in `.docx`'
+    about: 'Word documents named after the three datasets'
 ---
 
 **SUMMARY:** Studies that measured the share of residents in long-term aged care facilities using antibiotics and the share of appropriate prescriptions.
 
-**NOTE:** Point prevalence, 12-month prevalence, and appropriateness are in separate files. The count covers the whole review.
+**NOTE:** The count covers the whole review.
 
 **DATA:** Data on Dryad (CC0).

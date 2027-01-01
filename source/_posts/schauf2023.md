@@ -16,6 +16,15 @@ count_type: studies
 tags:
 - 'Psychology'
 - 'Personality'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Final_Data.csv`.'
+  files:
+  - name: 'Final_Data.csv'
+    about: 'Main data used in the analysis'
+  - name: 'codebook.docx'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies of interpersonal perception reporting correlations between how people see others and how others see them, across agentic and communal attributes.

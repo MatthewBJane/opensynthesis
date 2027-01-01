@@ -15,6 +15,16 @@ tags:
 - Smoking
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.hasselblad1998", package = "metadat")
+    View(dat.hasselblad1998)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.hasselblad1998, "dat.hasselblad1998.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing self-help, individual counseling, group counseling and no contact for quitting smoking.

@@ -20,6 +20,19 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Animal Behavior'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `dat_19_07_2023_spp.csv`.'
+  files:
+  - name: '`dat_19_07_2023_spp.csv`'
+    about: 'Main data file for the analysis'
+  - name: '`Meta-data.csv`'
+    about: 'Metadata file describing the main data'
+  - name: '`Species list.xlsx`'
+    about: 'List of the bird species'
+  - name: '`StudyCountries.xlsx`'
+    about: 'Countries where the studies took place'
 ---
 
 **SUMMARY:** Experiments that manipulated perceived predation risk in birds using sight, sound or smell cues, alone or combined, and measured their responses.

@@ -18,6 +18,10 @@ tags:
 - 'Ecology'
 - 'Environment'
 - 'Biology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Sanders_et_al_datafile.csv`.'
 ---
 
 **SUMMARY:** Field and laboratory studies comparing the physiology, activity, life history, and communities of organisms exposed to artificial night light with unexposed controls.

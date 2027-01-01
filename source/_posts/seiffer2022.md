@@ -1,6 +1,6 @@
 ---
 title: 'Seiffer et al. (2022)'
-subtitle: 'The efficacy of physical activity for children with attention deficit hyperactivity disorder: a meta-analysis of randomized controlled trials'
+subtitle: 'The efficacy of physical activity for children with attention deficit hyperactivity disorder: A meta-analysis of randomized controlled trials'
 date: 2022/01/01
 authors:
 - 'Seiffer, B'
@@ -18,6 +18,9 @@ tags:
 - 'Children'
 - 'Mental Health'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click the data file to download it.'
 ---
 
 **SUMMARY:** Randomized trials of regular moderate to vigorous physical activity in children and adolescents with ADHD, with core symptoms rated after the intervention.

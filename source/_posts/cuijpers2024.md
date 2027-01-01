@@ -1,6 +1,6 @@
 ---
 title: 'Cuijpers et al. (2024)'
-subtitle: 'Absolute and relative outcomes of psychotherapies for eight mental disorders: a systematic review and meta-analysis'
+subtitle: 'Absolute and relative outcomes of psychotherapies for eight mental disorders: A systematic review and meta-analysis'
 date: 2024/01/01
 authors:
 - 'Cuijpers, P'
@@ -38,6 +38,15 @@ tags:
 - 'Psychiatry'
 - 'Mental Health'
 - 'Intervention'
+download:
+  steps:
+  - 'Click Download, then the `.zip` for the latest version.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Response data for the included studies'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Randomized trials comparing psychotherapies with control groups for eight mental disorders, with treatment response rates measured after treatment.

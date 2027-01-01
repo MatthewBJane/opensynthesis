@@ -13,6 +13,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Surgery'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of hip core decompression alone or with biological or structural augmentation in early femoral head osteonecrosis, measuring hip function, pain, progression and hip replacement.

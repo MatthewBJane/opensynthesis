@@ -26,6 +26,10 @@ tags:
 - 'Infants'
 - 'Obstetrics'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Trials and observational studies of milk feeding and other diet in pregnancy, breastfeeding, or the first year, measuring later allergic or autoimmune disease in children.

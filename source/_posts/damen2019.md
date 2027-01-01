@@ -1,6 +1,6 @@
 ---
 title: 'Damen et al. (2019)'
-subtitle: 'Performance of the Framingham risk models and pooled cohort equations for predicting 10-year risk of cardiovascular disease: a systematic review and meta-analysis'
+subtitle: 'Performance of the Framingham risk models and pooled cohort equations for predicting 10-year risk of cardiovascular disease: A systematic review and meta-analysis'
 date: 2019/01/01
 authors:
 - 'Damen, J A'
@@ -21,6 +21,16 @@ tags:
 - 'Medicine'
 - 'Cardiology'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metamisc")
+    data("Framingham", package = "metamisc")
+    View(Framingham)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Framingham, "Framingham.csv")`.'
 ---
 
 **SUMMARY:** Validation studies of cardiovascular risk models in general populations, measuring discrimination and calibration of predicted 10-year risk.

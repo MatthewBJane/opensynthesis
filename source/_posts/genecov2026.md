@@ -16,6 +16,10 @@ tags:
 - 'Well-Being'
 - 'Epidemiology'
 - 'Longitudinal'
+download:
+  steps:
+  - 'Under Files, click `Meta-Analysis_Final.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Prospective cohort studies relating measures of psychological well-being to later death from any cause, with and without adjustment for depression and other ill-being.

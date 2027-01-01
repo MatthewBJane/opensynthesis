@@ -20,10 +20,20 @@ tags:
 - 'Medicine'
 - 'Social Policy'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Stata, or in R with `haven::read_dta()`.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S5 File'
+    about: 'Data for the pooled enrollment prevalence'
+  - name: 'S4 File'
+    about: 'Variables considered for pooled odds ratios'
 ---
 
 **SUMMARY:** Studies in Ethiopia measuring the share of households or respondents enrolled in community-based health insurance and factors linked to enrollment.
 
-**NOTE:** Odds ratios are used for associated factors. The file covers the pooled enrollment data; S4 File lists variables for the odds ratios.
+**NOTE:** Odds ratios are used for associated factors.
 
 **DATA:** Data in the journal's supporting files (CC BY).

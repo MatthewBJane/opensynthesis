@@ -18,6 +18,9 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Population studies comparing the risk of dying from alcohol-attributable causes across levels of education, income and occupation.

@@ -17,6 +17,16 @@ tags:
 - 'Network Meta-Analysis'
 - 'Cardiology'
 - 'Neurology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("nmaINLA")
+    data("Strokedat", package = "nmaINLA")
+    View(Strokedat)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(Strokedat, "Strokedat.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of anticoagulant and antiplatelet treatments in people with atrial fibrillation, recording ischemic strokes and study-level covariates.

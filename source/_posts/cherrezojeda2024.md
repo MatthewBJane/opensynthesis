@@ -21,6 +21,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Dermatology'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Supplementary files.docx` and find Supplementary Table 4.'
 ---
 
 **SUMMARY:** Clinical trials of mobile health apps and telemonitoring for people with atopic dermatitis, measuring eczema symptoms, quality of life, and disease severity.

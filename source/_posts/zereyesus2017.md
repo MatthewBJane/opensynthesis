@@ -15,6 +15,10 @@ tags:
 - 'Economics'
 - 'Agriculture'
 - 'Research Funding'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Economic evaluations of public investment in sorghum and millet research, reporting the internal rate of return per year.

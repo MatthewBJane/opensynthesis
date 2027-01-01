@@ -1,6 +1,6 @@
 ---
 title: 'Komolafe et al. (2021)'
-subtitle: 'Nutritional supplementation for nonalcohol-related fatty liver disease: a network meta-analysis'
+subtitle: 'Nutritional supplementation for nonalcohol-related fatty liver disease: A network meta-analysis'
 date: 2021/01/01
 authors:
 - 'Komolafe, O'
@@ -30,6 +30,9 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Appendix 3 Data.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials comparing nutritional supplements in people with nonalcohol-related fatty liver disease, with adverse events and liver-related clinical outcomes measured.

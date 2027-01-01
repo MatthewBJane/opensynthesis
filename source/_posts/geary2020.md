@@ -18,6 +18,15 @@ tags:
 - 'Ecology'
 - 'Fire'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'metaanalysisdata_Geary_etal_JournalofAnimalEcology.csv'
+    about: 'Main data used in the meta-analysis'
+  - name: 'firedetailsdata_Geary_etal_JournalofAnimalEcology.csv'
+    about: 'Details about the fires in studies'
 ---
 
 **SUMMARY:** Studies comparing the abundance, occupancy or habitat selection of land vertebrate predators in burned and unburned areas or before and after fire.

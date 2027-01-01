@@ -18,6 +18,16 @@ tags:
 - 'Psychology'
 - 'Intelligence'
 - 'Neurology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaviz")
+    data("brainvol", package = "metaviz")
+    View(brainvol)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(brainvol, "brainvol.csv")`.'
 ---
 
 **SUMMARY:** Studies correlating brain volume with full-scale IQ in healthy participants.

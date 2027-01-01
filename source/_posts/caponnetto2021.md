@@ -19,10 +19,14 @@ count_type: studies
 tags:
 - 'Education'
 - 'Medicine'
+download:
+  steps:
+  - 'Scroll to the supplementary material and download the zip file.'
+  - 'Unzip it and open Supplementary file 2 in Excel.'
 ---
 
 **SUMMARY:** Observational studies of undergraduate nursing students, measuring academic success or failure and the factors associated with it.
 
-**NOTE:** Cohen's d is used for continuous factors. The extracted data are in Supplementary file 2 (Excel).
+**NOTE:** Cohen's d is used for continuous factors.
 
 **DATA:** Data at the linked page.

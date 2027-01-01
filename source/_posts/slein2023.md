@@ -1,6 +1,6 @@
 ---
 title: 'Slein et al. (2023)'
-subtitle: 'Effects of thermal fluctuations on biological processes: a meta-analysis of experiments manipulating thermal variability'
+subtitle: 'Effects of thermal fluctuations on biological processes: A meta-analysis of experiments manipulating thermal variability'
 date: 2023/01/01
 authors:
 - 'Slein, M A'

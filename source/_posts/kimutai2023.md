@@ -19,6 +19,10 @@ tags:
 - 'Medicine'
 - 'Mental Health'
 - 'Environmental Health'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies relating water insecurity or inadequate sanitation to symptoms of common mental disorders such as depression and anxiety.

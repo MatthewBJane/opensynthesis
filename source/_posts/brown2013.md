@@ -17,6 +17,15 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'ABx_CDI_1.csv'
+    about: 'First data table for the analysis'
+  - name: 'ABx_CDI_2.csv'
+    about: 'Second data table for the analysis'
 ---
 
 **SUMMARY:** Observational studies compared Clostridium difficile infection risk in people outside the hospital by the class of antibiotic they had taken.

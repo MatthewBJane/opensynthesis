@@ -16,6 +16,10 @@ tags:
 - 'Agriculture'
 - 'Vaccines'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Experimental studies of epitope, peptide and other vaccines against pathogenic E. coli in poultry, measuring prevention of illness and death.

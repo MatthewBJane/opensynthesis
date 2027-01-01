@@ -16,6 +16,9 @@ tags:
 - 'Sport'
 - 'Motivation'
 - 'Personality'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `SI DATA.xlsx`.'
 ---
 
 **SUMMARY:** Studies of athletes relating psychological factors such as motivation, self-efficacy, anxiety and personality traits to sports performance.

@@ -1,6 +1,7 @@
 ---
-title: 'Valickova, Havranek, and Horvath (2015)'
-subtitle: 'Financial Development and Economic Growth: A Meta-Analysis'
+title: 'Valickova et al. (2015)'
+subtitle: 'Financial development and economic growth: A meta-analysis'
+permalink: valickova-havranek-and-horvath-2015/
 date: 2015/01/01
 authors:
 - 'Valickova, P'
@@ -17,6 +18,10 @@ tags:
 - Economic Growth
 - Finance
 - Observational
+download:
+  steps:
+  - 'On the page, click "Download the dataset" to download `finance_growth.zip`.'
+  - 'Unzip it and open `finance_growth.xlsm` in Excel.'
 ---
 
 **SUMMARY:** Estimates of the link between financial development and economic growth, collected from 67 studies.

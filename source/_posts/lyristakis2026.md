@@ -1,6 +1,6 @@
 ---
 title: 'Lyristakis et al. (2026)'
-subtitle: 'The influence of individual resistance training variables on muscle strength: a systematic review and meta-analysis'
+subtitle: 'The influence of individual resistance training variables on muscle strength: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Lyristakis, P'
@@ -19,10 +19,11 @@ tags:
 - 'Sport'
 - 'Performance Adaptation'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Randomized controlled trials of resistance training, coded for sets, load, frequency and duration, with dynamic muscle strength as the outcome.
-
-**NOTE:** The link is a figshare sharing link printed in the paper, not a DOI.
 
 **DATA:** Data on Figshare.

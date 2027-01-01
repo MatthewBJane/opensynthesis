@@ -17,6 +17,19 @@ tags:
 - 'Medicine'
 - 'Diagnostic Accuracy'
 - 'Cardiology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    url <- "https://cran.r-project.org/src/contrib/Archive/CAMAN/CAMAN_0.78.tar.gz"
+    download.file(url, "CAMAN.tar.gz", mode = "wb")
+    untar("CAMAN.tar.gz")
+    load("CAMAN/data/CT.RData")
+    View(CT)
+  after:
+  - 'CRAN no longer offers `CAMAN`, so this takes the data from its archive.'
+  - 'To save it as a spreadsheet, run `write.csv(CT, "CT.csv")`.'
 ---
 
 **SUMMARY:** Studies comparing CT coronary angiography with conventional angiography for detecting coronary artery disease.

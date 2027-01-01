@@ -20,10 +20,25 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click the file you need.'
+  files:
+  - name: 'anisakid_data.csv'
+    about: 'Raw parasite abundance data from studies'
+  - name: 'processed_data_anisakis.csv'
+    about: 'Analysis-ready data for Anisakis worms'
+  - name: 'processed_data_pseudoterranova.csv'
+    about: 'Analysis-ready data for Pseudoterranova worms'
+  - name: 'anisakid_fao.csv'
+    about: 'Fishing area of each collection site'
+  - name: 'host_data.csv'
+    about: 'Correct Latin names of host species'
+  - name: 'metadata.csv'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies that reported the average number of Anisakis and Pseudoterranova worms per host in marine fishes and invertebrates.
-
-**NOTE:** Raw data and the processed files used in the analysis are both included.
 
 **DATA:** Data on Dryad (CC0).

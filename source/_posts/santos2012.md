@@ -1,6 +1,6 @@
 ---
 title: 'Santos and Nakagawa (2012)'
-subtitle: 'The costs of parental care: a meta-analysis of the trade-off between parental effort and survival in birds'
+subtitle: 'The costs of parental care: A meta-analysis of the trade-off between parental effort and survival in birds'
 date: 2012/01/01
 authors:
 - 'Santos, E S A'

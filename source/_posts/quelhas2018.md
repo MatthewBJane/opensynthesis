@@ -1,6 +1,6 @@
 ---
 title: 'Quelhas et al. (2018)'
-subtitle: 'The association between active tobacco use during pregnancy and growth outcomes of children under five years of age: a systematic review and meta-analysis'
+subtitle: 'The association between active tobacco use during pregnancy and growth outcomes of children under five years of age: A systematic review and meta-analysis'
 date: 2018/01/01
 authors:
 - 'Quelhas, D'
@@ -25,10 +25,20 @@ tags:
 - 'Smoking'
 - 'Obstetrics'
 - 'Infants'
+download:
+  steps:
+  - 'Click Download all.'
+  files:
+  - name: 'Quelhas SGA.csv'
+    about: 'Log odds ratios for small-for-gestational-age birth'
+  - name: 'Quelhas Length and HC.csv'
+    about: 'Means for birth length, head circumference'
+  - name: 'Quelhas Data Extraction.xlsx'
+    about: 'Extraction sheet for the reviewed studies'
 ---
 
 **SUMMARY:** Studies of active tobacco use in pregnancy and small-for-gestational-age birth, birth length, and head circumference.
 
-**NOTE:** Odds ratios are for small for gestational age (71 studies); length and head circumference use weighted mean differences and are in a separate file.
+**NOTE:** Odds ratios are for small for gestational age (71 studies); length and head circumference use weighted mean differences.
 
 **DATA:** Data on Figshare.

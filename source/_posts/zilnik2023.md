@@ -20,10 +20,14 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Ecology'
+download:
+  steps:
+  - 'Scroll to Supplementary Materials and click the link ending in `/s1`.'
+  - 'Unzip it and open the database file.'
 ---
 
 **SUMMARY:** Laboratory tests of herbicides on predatory and parasitic arthropods, measuring mortality, longevity, reproduction, and predation.
 
-**NOTE:** The data are in supplementary Database S1. Log odds ratios for binary outcomes were converted to Hedges' d.
+**NOTE:** Log odds ratios for binary outcomes were converted to Hedges' d.
 
 **DATA:** Data at the linked page.

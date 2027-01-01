@@ -18,10 +18,25 @@ tags:
 - 'Ecology'
 - 'Animal Behavior'
 - 'Environment'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open the `Meta-analysis Datasets` folder.'
+  files:
+  - name: 'FirePower_FisherZ_se_12.17.24.csv'
+    about: 'Fisher z values and standard errors'
+  - name: 'ModeratorData_12.17.24.csv'
+    about: 'Moderator data, dated December 2024'
+  - name: 'ModeratorData_09.21.25.csv'
+    about: 'Moderator data, dated September 2025'
+  - name: 'ProvisionalModel_12.17.24.csv'
+    about: 'Data for the provisional model'
+  - name: 'Appendix2_PaperInformationDetails_12.18.24.xlsx'
+    about: 'Details on each included study'
+  - name: 'Files in `Extracted Data from Included Studies`'
+    about: 'Numbers extracted from individual studies'
 ---
 
 **SUMMARY:** Studies at and near airports correlating local bird abundance with the frequency of bird strikes on aircraft.
-
-**NOTE:** Analysis files are in the "Meta-analysis Datasets" folder; the same database is S2 Appendix of the article (CC BY).
 
 **DATA:** Data on OSF.

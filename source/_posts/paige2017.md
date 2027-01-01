@@ -23,6 +23,16 @@ tags:
 - 'Medicine'
 - 'Pain'
 - 'Alternative Medicine'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.paige", package = "altmeta")
+    View(dat.paige)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.paige, "dat.paige.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing spinal manipulation with treatments other than sham in adults with acute low back pain.

@@ -15,6 +15,19 @@ tags:
 - 'Psychology'
 - 'Emotional Intelligence'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, open `2. EI R Files`, then `1. databases`.'
+  - 'Click `emotionalintelligence2025.csv`, then click Download.'
+  files:
+  - name: '`emotionalintelligence2025.csv`'
+    about: 'Database of results from earlier meta-analyses'
+  - name: '`ei_main_clean.csv`'
+    about: 'Cleaned data for the main analysis'
+  - name: 'Other `.csv` files in `1. databases`'
+    about: 'Subsets and outputs for specific analyses'
+  - name: '`IV, DV, and Moderator Codebook 03.18.26.docx`'
+    about: 'Explains the variables and moderators coded'
 ---
 
 **SUMMARY:** Published meta-analyses relating emotional intelligence to mental health, psychological adjustment, cognitive ability and work outcomes.

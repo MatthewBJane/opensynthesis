@@ -1,6 +1,6 @@
 ---
 title: 'Hampl and Havranek (2020)'
-subtitle: 'Central Bank Equity as an Instrument of Monetary Policy'
+subtitle: 'Central bank equity as an instrument of monetary policy'
 date: 2020/01/01
 authors:
 - 'Hampl, M'
@@ -15,6 +15,9 @@ tags:
 - Economics
 - Monetary Policy
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `CBFS.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of the link between a central bank's financial strength and inflation. The meta-analysis is one part of a paper on monetary policy tools.

@@ -21,6 +21,16 @@ tags:
 - Medicine
 - COVID-19
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.hannum2020", package = "metadat")
+    View(dat.hannum2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.hannum2020, "dat.hannum2020.csv")`.'
 ---
 
 **SUMMARY:** How many people with COVID-19 lose their sense of smell, measured by direct testing or by self-report.

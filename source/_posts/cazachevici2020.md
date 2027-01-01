@@ -1,6 +1,7 @@
 ---
-title: 'Cazachevici, Havranek, and Horvath (2020)'
-subtitle: 'Remittances and Economic Growth: A Meta-Analysis'
+title: 'Cazachevici et al. (2020)'
+subtitle: 'Remittances and economic growth: A meta-analysis'
+permalink: cazachevici-havranek-and-horvath-2020/
 date: 2020/01/01
 authors:
 - 'Cazachevici, A'
@@ -17,6 +18,9 @@ tags:
 - Economic Growth
 - Migration
 - Observational
+download:
+  steps:
+  - 'On the page, click "Download the data" to download `remittances.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of the link between money sent home by migrants and economic growth, collected from 95 studies.

@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Smoking'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of people treated for tuberculosis comparing the frequency of poor treatment outcomes in smokers and non-smokers.

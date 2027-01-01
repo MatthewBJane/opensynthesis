@@ -1,6 +1,6 @@
 ---
 title: 'Bagayang et al. (2026)'
-subtitle: 'Prevalence of HIV and hepatitis B co-infection in Nigeria: a systematic review and meta-analysis'
+subtitle: 'Prevalence of HIV and hepatitis B co-infection in Nigeria: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Bagayang, J Y'
@@ -19,6 +19,9 @@ tags:
 - 'HIV'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `nua1.xlsx`.'
 ---
 
 **SUMMARY:** Studies of adults and children living with HIV in Nigeria, measuring the prevalence of hepatitis B co-infection.

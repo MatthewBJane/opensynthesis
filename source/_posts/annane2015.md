@@ -19,6 +19,16 @@ tags:
 - 'Medicine'
 - 'Intensive Care'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("altmeta")
+    data("dat.annane", package = "altmeta")
+    View(dat.annane)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.annane, "dat.annane.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing corticosteroids with control in patients with sepsis, with length of stay in the intensive care unit.

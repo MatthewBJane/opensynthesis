@@ -1,6 +1,6 @@
 ---
 title: 'Ryalls et al. (2024)'
-subtitle: 'Air pollution disproportionately impairs beneficial invertebrates: a meta-analysis'
+subtitle: 'Air pollution disproportionately impairs beneficial invertebrates: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Ryalls, J M W'
@@ -19,10 +19,12 @@ tags:
 - 'Ecology'
 - 'Environment'
 - 'Agriculture'
+download:
+  steps:
+  - 'Scroll to Supplementary information and click `Supplementary Data 1`.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Experiments comparing the performance of pest and beneficial invertebrates in air with elevated pollutants, such as ozone and nitrogen oxides, and in control air.
-
-**NOTE:** The data are in Supplementary Data 1 (xlsx) on the article page.
 
 **DATA:** Data at the linked page.

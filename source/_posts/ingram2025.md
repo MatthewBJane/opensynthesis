@@ -19,6 +19,15 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Sport'
+download:
+  steps:
+  - 'Under Files, click `OSF Primary analysis data.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'OSF Primary analysis data.xlsx'
+    about: 'Data for the primary meta-analysis'
+  - name: 'OSF Exploratory Regression analysis data.xlsx'
+    about: 'Data for the exploratory regression analyses'
 ---
 
 **SUMMARY:** Controlled trials of single or repeated static stretching in adults, measuring muscle-tendon stiffness, fascicle length, and stretch tolerance.

@@ -18,6 +18,16 @@ tags:
 - Biology
 - Ecology
 - Experimental
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.besson2016", package = "metadat")
+    View(dat.besson2016)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.besson2016, "dat.besson2016.csv")`.'
 ---
 
 **SUMMARY:** Rodent experiments on how a mother's diet around pregnancy affects the activity, exploration and anxiety of her offspring.

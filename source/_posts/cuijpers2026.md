@@ -1,6 +1,6 @@
 ---
 title: 'Cuijpers et al. (2026)'
-subtitle: 'Delivery formats of cognitive behavior therapy in adults with eating disorders: a network meta-analysis'
+subtitle: 'Delivery formats of cognitive behavior therapy in adults with eating disorders: A network meta-analysis'
 date: 2026/01/01
 authors:
 - 'Cuijpers, P'
@@ -21,6 +21,15 @@ tags:
 - 'Mental Health'
 - 'Cognitive Behavioral Therapy'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click Download, then the `.zip` for the latest version.'
+  - 'Unzip it and open `data.csv`.'
+  files:
+  - name: 'data.csv'
+    about: 'Effect size data for included studies'
+  - name: 'metadata/variable_description.json'
+    about: 'Explains every column in the data'
 ---
 
 **SUMMARY:** Randomized trials of individual, group, guided and unguided self-help cognitive behavior therapy in adults with eating disorders, with outcomes measured after treatment.

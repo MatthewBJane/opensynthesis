@@ -20,6 +20,10 @@ tags:
 - 'Smoking'
 - 'Social Policy'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies of tobacco policies such as taxes, smoking bans, campaigns and health warnings, measuring smoking prevalence, quitting, cigarette consumption and sales.

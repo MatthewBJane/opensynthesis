@@ -16,6 +16,10 @@ tags:
 - 'Evolution'
 - 'Biology'
 - 'Experimental'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and open `data/meta_analysis_dataset.csv`.'
 ---
 
 **SUMMARY:** Experimental evolution studies that raised or lowered sexual selection in animal populations and measured fitness-related traits.

@@ -14,6 +14,16 @@ tags:
 - Ecology
 - Evolution
 - Observational
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.white2020", package = "metadat")
+    View(dat.white2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.white2020, "dat.white2020.csv")`.'
 ---
 
 **SUMMARY:** How structural colors used in sexual signaling relate to individual quality, with 186 effect sizes from 28 species.

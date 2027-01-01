@@ -1,6 +1,6 @@
 ---
 title: 'Goering et al. (2024)'
-subtitle: 'Moral identity in relation to emotional well-being: a meta-analysis'
+subtitle: 'Moral identity in relation to emotional well-being: A meta-analysis'
 date: 2024/01/01
 authors:
 - 'Goering, M'
@@ -19,6 +19,10 @@ tags:
 - 'Psychology'
 - 'Well-Being'
 - 'Personality'
+download:
+  steps:
+  - 'Under Files, click `Meta_data_MI_EWB_OSF.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies relating how central morality is to a person's identity to happiness, purpose in life, life satisfaction and self-esteem.

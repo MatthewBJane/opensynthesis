@@ -20,6 +20,16 @@ tags:
 - 'Diagnostic Accuracy'
 - 'Geriatrics'
 - 'Neurology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dtametaTMB")
+    data("dementia", package = "dtametaTMB")
+    View(dementia)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dementia, "dementia.csv")`.'
 ---
 
 **SUMMARY:** Studies of how accurately a questionnaire completed by a relative or other informant detects dementia in hospital and specialist care.

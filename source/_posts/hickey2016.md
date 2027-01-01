@@ -16,6 +16,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metarep")
+    data("CD007077_CMP001", package = "metarep")
+    View(CD007077_CMP001)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(CD007077_CMP001, "CD007077_CMP001.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of partial versus whole breast radiotherapy for early breast cancer, with cosmetic outcome in each group.

@@ -1,6 +1,6 @@
 ---
 title: 'Havranek and Irsova (2017)'
-subtitle: 'Do Borders Really Slash Trade? A Meta-Analysis'
+subtitle: 'Do borders really slash trade? A meta-analysis'
 date: 2017/01/01
 authors:
 - 'Havranek, T'
@@ -15,6 +15,10 @@ tags:
 - Economics
 - International Trade
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `border.dta`.'
+  - 'Open it in Stata, or in R with `haven::read_dta("border.dta")`.'
 ---
 
 **SUMMARY:** Estimates of how much national borders reduce trade, collected from 61 studies.

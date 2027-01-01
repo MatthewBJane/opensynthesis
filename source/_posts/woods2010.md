@@ -1,6 +1,7 @@
 ---
-title: 'Woods, Hawkins, and Scott (2010)'
+title: 'Woods et al. (2010)'
 subtitle: 'Network meta-analysis on the log-hazard scale, combining count and hazard ratio statistics accounting for multi-arm trials: A tutorial'
+permalink: woods-hawkins-and-scott-2010/
 date: 2010/01/01
 authors:
 - 'Woods, B S'
@@ -17,6 +18,16 @@ tags:
 - Pulmonology
 - Network Meta-Analysis
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.woods2010", package = "metadat")
+    View(dat.woods2010)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.woods2010, "dat.woods2010.csv")`.'
 ---
 
 **SUMMARY:** Deaths in trials of treatments for chronic obstructive pulmonary disease.

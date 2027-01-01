@@ -1,6 +1,6 @@
 ---
 title: 'Cohen et al. (2019)'
-subtitle: 'The global prevalence of latent tuberculosis: a systematic review and meta-analysis'
+subtitle: 'The global prevalence of latent tuberculosis: A systematic review and meta-analysis'
 date: 2019/01/01
 authors:
 - 'Cohen, A'
@@ -17,6 +17,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `LTBI global prevalence database.xlsx`.'
 ---
 
 **SUMMARY:** Surveys from 36 countries measuring the share of people with latent tuberculosis infection using blood or skin tests.

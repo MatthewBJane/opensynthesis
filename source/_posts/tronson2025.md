@@ -15,6 +15,17 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Agriculture'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click each file you need.'
+  files:
+  - name: 'hedge-d-simple-ContinMod_R.csv'
+    about: 'Effect size data for the meta-analysis'
+  - name: 'all-papers-summary.csv'
+    about: 'Variables collected from each reviewed study'
+  - name: 'tolerance_lit_review_table_working1august.csv'
+    about: 'Table from the wider literature review'
 ---
 
 **SUMMARY:** Experiments that compared the biomass of plants under insect herbivory with and without added root microbes.

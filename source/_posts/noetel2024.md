@@ -1,6 +1,6 @@
 ---
 title: 'Noetel et al. (2024)'
-subtitle: 'Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials'
+subtitle: 'Effect of exercise for depression: Systematic review and network meta-analysis of randomised controlled trials'
 date: 2024/01/01
 authors:
 - 'Noetel, M'
@@ -32,10 +32,15 @@ tags:
 - 'Depression'
 - 'Sport'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, open the `data` folder and click `cleaned_deprex.RDS`.'
+  - 'Click Download.'
+  - 'Open it in R with `readRDS("cleaned_deprex.RDS")`.'
 ---
 
 **SUMMARY:** Randomized trials of exercise, psychotherapy, antidepressants and control conditions for major depression, measuring depressive symptoms.
 
-**NOTE:** The main data file is in R format (RDS). The article has a published correction (10.1136/bmj.q1024).
+**NOTE:** The article has a published correction (10.1136/bmj.q1024).
 
 **DATA:** Data on OSF (CC BY 4.0).

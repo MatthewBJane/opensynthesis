@@ -18,6 +18,15 @@ tags:
 - 'Medicine'
 - 'Dentistry'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Zenodo_Deposition_ProjectE.zip`.'
+  - 'Unzip it and open `Table_S1_study_level_data.csv` in the `supplementary_as_published` folder.'
+  files:
+  - name: 'Table_S1_study_level_data.csv'
+    about: 'Published study data by mouth site'
+  - name: 'pipeline/data/master_oral_hp_v3.csv'
+    about: 'All screened records, with exclusion reasons'
 ---
 
 **SUMMARY:** Studies testing for Helicobacter pylori in the mouth, recording prevalence by sampling site such as dental plaque and saliva.

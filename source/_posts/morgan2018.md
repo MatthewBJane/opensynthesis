@@ -1,6 +1,6 @@
 ---
 title: 'Morgan et al. (2018)'
-subtitle: 'Systematic review and meta-analysis of Mental Health First Aid training: effects on knowledge, stigma, and helping behaviour'
+subtitle: 'Systematic review and meta-analysis of Mental Health First Aid training: Effects on knowledge, stigma, and helping behaviour'
 date: 2018/01/01
 authors:
 - 'Morgan, A J'
@@ -17,6 +17,9 @@ tags:
 - 'Mental Health'
 - 'Education'
 - 'Intervention'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Controlled trials of Mental Health First Aid training in adults, measuring mental health knowledge, stigma, confidence, intentions to help and help provided.

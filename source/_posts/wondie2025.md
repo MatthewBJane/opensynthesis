@@ -23,6 +23,10 @@ tags:
 - 'HIV'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Observational studies of patients with both HIV and tuberculosis in Ethiopia, measuring mortality and its predictors.

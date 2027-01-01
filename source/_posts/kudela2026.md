@@ -18,6 +18,15 @@ tags:
 - 'Economics'
 - 'Energy'
 - 'Consumer Spending'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `replication_package.zip`.'
+  - 'Unzip it and open `electricity.xlsx`.'
+  files:
+  - name: 'electricity.xlsx'
+    about: 'All elasticity estimates from primary studies'
+  - name: 'studies.xlsx'
+    about: 'List of the primary studies included'
 ---
 
 **SUMMARY:** Studies estimating how electricity consumption responds to its own price, with data from 1934 to 2024.

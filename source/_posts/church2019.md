@@ -1,6 +1,6 @@
 ---
 title: 'Church et al. (2019)'
-subtitle: 'Interventions to improve oral vaccine performance: a systematic review and meta-analysis'
+subtitle: 'Interventions to improve oral vaccine performance: A systematic review and meta-analysis'
 date: 2019/01/01
 authors:
 - 'Church, J A'
@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Vaccines'
 - 'Infectious Disease'
+download:
+  steps:
+  - 'Under Files, click `180701 OV Interventions whole dataset v2 CLEAN.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Trials of interventions to improve oral polio, rotavirus, cholera and typhoid vaccines, measuring seroconversion.

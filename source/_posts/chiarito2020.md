@@ -26,6 +26,16 @@ tags:
 - Medicine
 - Cardiology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.chiarito2020", package = "metadat")
+    View(dat.chiarito2020)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.chiarito2020, "dat.chiarito2020.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing P2Y12 inhibitors with aspirin for preventing further events in people with atherosclerosis. Risk-of-bias ratings are included.

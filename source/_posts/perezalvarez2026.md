@@ -19,6 +19,17 @@ tags:
 - Ecology
 - Agriculture
 - Biodiversity
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `DataS2_ExtractedBiodiversityData_MetaAnalysis.csv`.'
+  files:
+  - name: 'DataS1_OverviewStudiesMeta-analysis.xlsx'
+    about: 'Overview of screened and selected studies'
+  - name: 'DataS2_ExtractedBiodiversityData_MetaAnalysis.csv'
+    about: 'Extracted biodiversity data for effect sizes'
+  - name: 'DataS3_ObservedVsRarefiedRichness_MetaAnalysis.csv'
+    about: 'Richness data used in sensitivity checks'
 ---
 
 **SUMMARY:** Comparisons of biodiversity on cattle pastures with trees, treeless pastures and natural forests, from 15 countries.

@@ -1,6 +1,6 @@
 ---
 title: 'Habig and Archie (2015)'
-subtitle: 'Social status, immune response and parasitism in males: a meta-analysis'
+subtitle: 'Social status, immune response and parasitism in males: A meta-analysis'
 date: 2015/01/01
 authors:
 - 'Habig, B'

@@ -23,6 +23,14 @@ tags:
 - 'Medicine'
 - 'Dermatology'
 - 'Children'
+download:
+  steps:
+  - 'Click Download on `Data untuk forest plot.xlsx`.'
+  files:
+  - name: 'Data untuk forest plot.xlsx'
+    about: 'Means, SDs and counts per study'
+  - name: 'Mean Difference and Risk Ratio post  Vitamin D supplementation.rm5'
+    about: 'RevMan file of the meta-analysis'
 ---
 
 **SUMMARY:** Trials of vitamin D supplements against placebo in children with atopic dermatitis, measuring disease severity scores.

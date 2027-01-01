@@ -15,6 +15,16 @@ tags:
 - 'Medicine'
 - 'Depression'
 - 'Sport'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metaplus")
+    data("exercise", package = "metaplus")
+    View(exercise)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(exercise, "exercise.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of exercise as a treatment for depression, measuring depressive symptoms.

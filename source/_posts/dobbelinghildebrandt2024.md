@@ -28,6 +28,10 @@ tags:
 - 'Economics'
 - 'Climate Change'
 - 'Energy'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Causal evaluations of carbon taxes and emissions trading schemes measuring changes in greenhouse gas emissions.

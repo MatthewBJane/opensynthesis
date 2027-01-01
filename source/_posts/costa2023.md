@@ -17,6 +17,10 @@ count_type: studies
 tags:
 - 'Ecology'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Costa_etal_dataset.xlsx`.'
 ---
 
 **SUMMARY:** Studies that related species richness of plants, invertebrates, and vertebrates to elevation on mountains worldwide.

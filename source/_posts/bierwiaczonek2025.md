@@ -22,10 +22,13 @@ tags:
 - 'Psychology'
 - 'Migration'
 - 'Well-Being'
+download:
+  steps:
+  - 'Under Files, open the `Social and Contextual Correlates of Migrant Adaptation` folder.'
+  - 'Open `Data and code` and click `NC_data_cleaned_0905.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Studies of first-generation migrants, students, expatriates and refugees, relating stressors, social resources, exposure and cultural distance to their adaptation.
-
-**NOTE:** The OSF project also holds data for a second paper; use the folder named after this one.
 
 **DATA:** Data on OSF (CC BY 4.0).

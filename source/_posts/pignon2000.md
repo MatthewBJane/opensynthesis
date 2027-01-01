@@ -17,6 +17,16 @@ tags:
 - Medicine
 - Oncology
 - Intervention
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.pignon2000", package = "metadat")
+    View(dat.pignon2000)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.pignon2000, "dat.pignon2000.csv")`.'
 ---
 
 **SUMMARY:** Trials of adding chemotherapy to local treatment for head and neck cancer, with deaths.

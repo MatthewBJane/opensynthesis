@@ -21,6 +21,16 @@ tags:
 - 'Medicine'
 - 'Gastroenterology'
 - 'Intervention'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("pimeta")
+    data("nfld", package = "pimeta")
+    View(nfld)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(nfld, "nfld.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing more-intensive with no or lower-intensity weight loss interventions in adults with nonalcoholic fatty liver disease, with change in body weight.

@@ -1,6 +1,6 @@
 ---
 title: 'Robinson et al. (2022)'
-subtitle: 'Calorie reformulation: a systematic review and meta-analysis examining the effect of manipulating food energy density on daily energy intake'
+subtitle: 'Calorie reformulation: A systematic review and meta-analysis examining the effect of manipulating food energy density on daily energy intake'
 date: 2022/01/01
 authors:
 - 'Robinson, E'
@@ -18,6 +18,15 @@ tags:
 - 'Medicine'
 - 'Behavior'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click `Energy_density_Analysis_book.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'Energy_density_Analysis_book.xlsx'
+    about: 'Study data used in the analysis'
+  - name: 'Final_Codebook_ER_120521.xlsx'
+    about: 'Explains the variables in the data'
 ---
 
 **SUMMARY:** Experiments in children and adults that changed the energy density of served food, measuring total daily energy intake.

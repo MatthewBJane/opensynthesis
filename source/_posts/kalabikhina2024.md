@@ -16,6 +16,14 @@ tags:
 - 'Economics'
 - 'Labor'
 - 'Sociology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `Meta_regression_analysis_table.xlsx`.'
+  files:
+  - name: 'Meta_regression_analysis_table.xlsx'
+    about: 'Wage penalty estimates with study features'
+  - name: 'Meta_regression_analysis_papers.docx'
+    about: 'List of the papers used'
 ---
 
 **SUMMARY:** Studies in 38 countries that estimated the wage gap between mothers and women without children, taken from wage regressions.

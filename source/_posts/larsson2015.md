@@ -18,6 +18,16 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("dosresmeta")
+    data("milk_mort", package = "dosresmeta")
+    View(milk_mort)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(milk_mort, "milk_mort.csv")`.'
 ---
 
 **SUMMARY:** Prospective studies of milk intake and death from any cause.

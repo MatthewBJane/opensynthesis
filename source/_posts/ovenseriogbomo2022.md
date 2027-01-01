@@ -23,6 +23,10 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Children'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** School-based studies from African countries reporting the prevalence of myopia in children, by sex, age and refraction technique.

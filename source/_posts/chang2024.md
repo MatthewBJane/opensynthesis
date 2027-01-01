@@ -18,6 +18,10 @@ tags:
 - 'Psychology'
 - 'Mindfulness'
 - 'Prejudice'
+download:
+  steps:
+  - 'Under Files, click `Mindfulness and Bias datafile codebook 4_2023.xlsx`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Intervention and correlational studies relating mindfulness to bias toward other groups or one's own group.

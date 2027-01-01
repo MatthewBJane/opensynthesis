@@ -1,6 +1,6 @@
 ---
 title: 'Zigraiova and Havranek (2016)'
-subtitle: 'Bank Competition and Financial Stability: Much Ado About Nothing?'
+subtitle: 'Bank competition and financial stability: Much ado about nothing?'
 date: 2016/01/01
 authors:
 - 'Zigraiova, D'
@@ -15,6 +15,9 @@ tags:
 - Economics
 - Finance
 - Observational
+download:
+  steps:
+  - 'On the page, click "Data" to download `competition.xlsx`.'
 ---
 
 **SUMMARY:** Estimates of the link between competition among banks and financial stability, collected from 31 studies.

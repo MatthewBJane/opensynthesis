@@ -1,6 +1,6 @@
 ---
 title: 'Stotz et al. (2025)'
-subtitle: 'Phenotypic integration limits the variation in plant phenotypic plasticity among traits: a meta-analysis'
+subtitle: 'Phenotypic integration limits the variation in plant phenotypic plasticity among traits: A meta-analysis'
 date: 2025/01/01
 authors:
 - 'Stotz, G C'

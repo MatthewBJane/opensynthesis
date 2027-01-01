@@ -19,6 +19,16 @@ tags:
 - 'Medicine'
 - 'Obstetrics'
 - 'Dose-Response'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("bayesmeta")
+    data("RobergeEtAl2017", package = "bayesmeta")
+    View(RobergeEtAl2017)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(RobergeEtAl2017, "RobergeEtAl2017.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of daily aspirin versus placebo or no treatment in pregnancy, measuring preeclampsia and fetal growth restriction.

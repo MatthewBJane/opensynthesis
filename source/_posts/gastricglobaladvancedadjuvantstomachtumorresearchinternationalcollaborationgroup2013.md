@@ -32,6 +32,16 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Individual Participant Data'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("surrosurv")
+    data("gastadv", package = "surrosurv")
+    View(gastadv)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(gastadv, "gastadv.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials of chemotherapy for advanced or recurrent gastric cancer, measuring overall and progression-free survival.

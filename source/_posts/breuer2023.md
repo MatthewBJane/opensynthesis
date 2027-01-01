@@ -1,6 +1,6 @@
 ---
 title: 'Breuer et al. (2023)'
-subtitle: 'Effects of response format on achievement and aptitude assessment results: multi-level random effects meta-analyses'
+subtitle: 'Effects of response format on achievement and aptitude assessment results: Multi-level random effects meta-analyses'
 date: 2023/01/01
 authors:
 - 'Breuer, S'
@@ -16,10 +16,19 @@ tags:
 - 'Education'
 - 'Psychology'
 - 'Testing'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `MAResponseFormat_A_standardized_mean_differences_data.txt`.'
+  files:
+  - name: 'MAResponseFormat_A_standardized_mean_differences_data.txt'
+    about: 'Score differences between the two formats'
+  - name: 'MAResponseFormat_B_correlations_data.txt'
+    about: 'Correlations between scores from both formats'
+  - name: 'MA_ResponseFormat_C_moderation_analyses_data.txt'
+    about: 'Data for the moderator analyses'
 ---
 
 **SUMMARY:** Studies comparing test scores from open-ended and closed-ended response formats on achievement and aptitude tests.
-
-**NOTE:** A second data file holds correlations between scores from the two formats.
 
 **DATA:** Data on OSF.

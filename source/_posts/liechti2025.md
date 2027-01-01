@@ -1,6 +1,6 @@
 ---
 title: 'Liechti et al. (2025)'
-subtitle: 'Sex differences in bacterial meningitis and associations with socioeconomic indicators: a systematic review and meta-analysis with metaregression'
+subtitle: 'Sex differences in bacterial meningitis and associations with socioeconomic indicators: A systematic review and meta-analysis with metaregression'
 date: 2025/01/01
 authors:
 - 'Liechti, F D'
@@ -18,6 +18,10 @@ tags:
 - 'Medicine'
 - 'Infectious Disease'
 - 'Epidemiology'
+download:
+  steps:
+  - 'Click the green Code button, then Download ZIP.'
+  - 'Unzip it and look for the data files.'
 ---
 
 **SUMMARY:** Studies of community-acquired bacterial meningitis reporting the share of male patients and case fatality by sex, linked to national development and gender inequality indexes.

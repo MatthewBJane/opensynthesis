@@ -19,10 +19,14 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Biology'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Mouse studies of immunotherapy for metastatic breast cancer, measuring primary tumor volume or weight and metastatic outcomes.
 
-**NOTE:** Primary tumor outcomes use the normalized mean difference (percent); metastatic outcomes use the standardized mean difference. The OSF project named in the paper (jhfy9) was not public when checked.
+**NOTE:** Primary tumor outcomes use the normalized mean difference (percent); metastatic outcomes use the standardized mean difference.
 
 **DATA:** Data in the journal's supporting files (CC BY).

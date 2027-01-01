@@ -1,6 +1,7 @@
 ---
-title: 'Lehmann, Elliot, and Calin-Jageman (2018)'
+title: 'Lehmann et al. (2018)'
 subtitle: 'Meta-analysis of the effect of red on perceived attractiveness'
+permalink: lehmann-elliot-and-calin-jageman-2018/
 date: 2018/01/01
 authors:
 - 'Lehmann, G K'
@@ -16,10 +17,20 @@ tags:
 - Psychology
 - Attraction
 - Experimental
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("metadat")
+    data("dat.lehmann2018", package = "metadat")
+    View(dat.lehmann2018)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(dat.lehmann2018, "dat.lehmann2018.csv")`.'
 ---
 
 **SUMMARY:** Experiments on whether seeing the color red makes people rate others as more attractive.
 
-**NOTE:** The abstract's tests cover 45 effects for men rating women and 36 for women rating men.
+**NOTE:** The paper's abstract reports 45 effects for men rating women and 36 for women rating men.
 
 **DATA:** `dat.lehmann2018` in the R package [metadat](https://wviechtb.github.io/metadat/).

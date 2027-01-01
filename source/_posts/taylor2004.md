@@ -16,6 +16,16 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Depression'
+download:
+  steps:
+  - 'Open R or RStudio (both are free).'
+  - 'Copy these lines into the console and press Enter:'
+  code: |
+    install.packages("rnmamod")
+    data("pma.taylor2004", package = "rnmamod")
+    View(pma.taylor2004)
+  after:
+  - 'To save it as a spreadsheet, run `write.csv(pma.taylor2004, "pma.taylor2004.csv")`.'
 ---
 
 **SUMMARY:** Randomized trials comparing inositol with placebo in people with a depressive episode, with scores on the Hamilton Depression Rating Scale.

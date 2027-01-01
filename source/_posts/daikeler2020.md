@@ -16,6 +16,9 @@ tags:
 - 'Psychology'
 - 'Behavioral Science'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click the data file to download it.'
 ---
 
 **SUMMARY:** Experimental comparisons of response rates between web surveys and other survey modes.

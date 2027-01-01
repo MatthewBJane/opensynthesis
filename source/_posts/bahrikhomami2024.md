@@ -22,6 +22,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'Click Download All, then unzip it.'
+  - 'Open `Systematic review_Data.xlsx`.'
 ---
 
 **SUMMARY:** Observational studies comparing pregnant women with and without polycystic ovary syndrome on miscarriage, gestational diabetes, hypertension, pre-eclampsia, cesarean section, and weight gain.

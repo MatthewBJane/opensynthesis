@@ -17,6 +17,18 @@ tags:
 - Behavioral Science
 - Decision Making
 - Intervention
+download:
+  steps:
+  - 'Under Components, open "Data".'
+  - 'Under Files, click `mhhb_nma_data_corrected.csv`.'
+  - 'Click Download.'
+  files:
+  - name: '`mhhb_nma_data_corrected.csv`'
+    about: 'Corrected data for all effect sizes'
+  - name: '`mhhb_nma_codebook.rtf`'
+    about: 'Explains every column in the data'
+  - name: '`mhhb_nma_corrections.csv`'
+    about: 'Lists the corrections made to data'
 ---
 
 **SUMMARY:** Tests of nudges, which change how choices are presented to encourage a behavior, in areas such as food, health, finance and the environment.

@@ -24,6 +24,10 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Obstetrics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Excel.'
 ---
 
 **SUMMARY:** Studies of women with singleton pregnancies measuring cervical length by transvaginal ultrasound between 16 and 24 weeks.

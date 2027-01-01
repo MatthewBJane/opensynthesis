@@ -1,6 +1,6 @@
 ---
 title: 'Xiang et al. (2021)'
-subtitle: 'Comparative efficacy and acceptability of psychotherapies for post-traumatic stress disorder in children and adolescents: a systematic review and network meta-analysis'
+subtitle: 'Comparative efficacy and acceptability of psychotherapies for post-traumatic stress disorder in children and adolescents: A systematic review and network meta-analysis'
 date: 2021/01/01
 authors:
 - 'Xiang, Y'
@@ -32,6 +32,15 @@ tags:
 - 'PTSD'
 - 'Children'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Click Download All.'
+  - 'Unzip it and open `Individual study results-Mendeley Data.xlsx`.'
+  files:
+  - name: 'Individual study results-Mendeley Data.xlsx'
+    about: 'Results from each individual study'
+  - name: 'Study-level contribution for each comparison.zip'
+    about: 'How much each study contributes'
 ---
 
 **SUMMARY:** Randomized trials of psychotherapies for post-traumatic stress disorder in children and adolescents, measuring trauma, depressive, and anxiety symptoms and treatment acceptability.

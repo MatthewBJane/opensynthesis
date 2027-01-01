@@ -17,6 +17,15 @@ tags:
 - 'Psychology'
 - 'Reliability Generalization'
 - 'Mental Health'
+download:
+  steps:
+  - 'Under Files, click `GF_FOCI_dataset.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'GF_FOCI_dataset.xlsx'
+    about: 'Coded data from the included studies'
+  - name: 'Codebook.pdf'
+    about: 'Explains the columns in the data'
 ---
 
 **SUMMARY:** Studies reporting score reliability for the adult and children's versions of the Florida Obsessive-Compulsive Inventory.

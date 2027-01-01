@@ -1,6 +1,6 @@
 ---
 title: 'Bernes et al. (2018)'
-subtitle: 'Manipulating ungulate herbivory in temperate and boreal forests: effects on vegetation and invertebrates. A systematic review'
+subtitle: 'Manipulating ungulate herbivory in temperate and boreal forests: Effects on vegetation and invertebrates. A systematic review'
 date: 2018/01/01
 authors:
 - 'Bernes, C'
@@ -21,10 +21,17 @@ tags:
 - 'Ecology'
 - 'Plants'
 - 'Biodiversity'
+download:
+  steps:
+  - 'Scroll to Additional files.'
+  - 'Click Additional file 4 to download the extracted data.'
+  files:
+  - name: 'Additional file 4'
+    about: 'Extracted data records from the studies'
+  - name: 'Additional file 7'
+    about: 'Descriptions of all the included studies'
 ---
 
 **SUMMARY:** Studies of fenced, culled, or grazed temperate and boreal forests, measuring the abundance and diversity of plants and invertebrates.
-
-**NOTE:** The extracted data are in Additional file 4.
 
 **DATA:** Data at the linked page (CC BY 4.0).

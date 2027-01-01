@@ -1,6 +1,6 @@
 ---
 title: 'Yang et al. (2026)'
-subtitle: 'Acute effects of accentuated eccentric loading on mean concentric velocity during resistance training: a systematic review and meta-analysis'
+subtitle: 'Acute effects of accentuated eccentric loading on mean concentric velocity during resistance training: A systematic review and meta-analysis'
 permalink: yang2026-acute/
 date: 2026/01/01
 authors:
@@ -19,6 +19,19 @@ tags:
 - 'Medicine'
 - 'Sport'
 - 'Experimental'
+download:
+  steps:
+  - 'Under Files, click `Supplemental File 8. Data_Extraction_Sheet.xlsx`.'
+  - 'Click Download.'
+  files:
+  - name: 'Supplemental File 8. Data_Extraction_Sheet.xlsx'
+    about: 'Data extracted from the included studies'
+  - name: 'Supplemental File 5. AEL rep-Multilevel copy.xlsx'
+    about: 'Effect sizes for the loaded repetition'
+  - name: 'Supplemental File 6. 2nd rep-Multilevel copy.xlsx'
+    about: 'Effect sizes for the second repetition'
+  - name: 'Supplemental File 7. 3rd rep-Multilevel copy.xlsx'
+    about: 'Effect sizes for the third repetition'
 ---
 
 **SUMMARY:** Crossover trials comparing accentuated eccentric with traditional loading in strength-trained people, measuring mean concentric barbell velocity.

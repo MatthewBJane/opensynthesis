@@ -1,6 +1,6 @@
 ---
 title: 'Kostares et al. (2023)'
-subtitle: 'Prevalence of Frey syndrome following extraoral surgical treatment for mandibular fractures: a systematic review and meta-analysis'
+subtitle: 'Prevalence of Frey syndrome following extraoral surgical treatment for mandibular fractures: A systematic review and meta-analysis'
 date: 2023/01/01
 authors:
 - 'Kostares, E'
@@ -17,6 +17,9 @@ tags:
 - 'Medicine'
 - 'Surgery'
 - 'Dentistry'
+download:
+  steps:
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Observational studies of patients who had extraoral surgery for mandibular fractures, measuring how many developed Frey syndrome.

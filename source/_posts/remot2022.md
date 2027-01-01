@@ -1,6 +1,6 @@
 ---
 title: 'Remot et al. (2022)'
-subtitle: 'Decline in telomere length with increasing age across nonhuman vertebrates: a meta-analysis'
+subtitle: 'Decline in telomere length with increasing age across nonhuman vertebrates: A meta-analysis'
 date: 2022/01/01
 authors:
 - 'Remot, F'

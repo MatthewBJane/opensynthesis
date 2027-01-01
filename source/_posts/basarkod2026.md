@@ -32,6 +32,15 @@ tags:
 - 'Education'
 - 'Psychology'
 - 'Intervention'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `Data/CleanData.xlsx`.'
+  files:
+  - name: 'Data/CleanData.xlsx'
+    about: 'Cleaned data prepared for the analysis'
+  - name: 'Data/RawData.xlsx'
+    about: 'Raw data before preparation steps'
 ---
 
 **SUMMARY:** Randomized controlled trials of ethics or moral education in primary, secondary, and tertiary settings, measuring students' ethical and moral outcomes.

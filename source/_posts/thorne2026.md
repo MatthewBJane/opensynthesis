@@ -15,6 +15,11 @@ count_type: studies
 tags:
 - 'Agriculture'
 - 'Plants'
+download:
+  steps:
+  - 'Log in to Dryad (free, with an ORCID iD).'
+  - 'Under Data files, click `Meta_Analysis_Files.zip`.'
+  - 'Unzip it and open `Si_Pathogen_Data.csv`.'
 ---
 
 **SUMMARY:** Experiments on grasses infected with fungal pathogens, comparing disease and growth with and without silicon fertilizer.

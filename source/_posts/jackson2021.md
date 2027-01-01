@@ -17,6 +17,17 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Network Meta-Analysis'
+download:
+  steps:
+  - 'Under Files, click Download As Zip to get everything.'
+  - 'Unzip it and open `bisph_adverse_wide.csv`.'
+  files:
+  - name: '`bisph_adverse_wide.csv`'
+    about: 'Adverse event data in wide layout'
+  - name: '`bisph_adverse_tidy.csv`'
+    about: 'Adverse event data in tidy layout'
+  - name: '`Coding.xlsx`'
+    about: 'Coding spreadsheet for the meta-analysis'
 ---
 
 **SUMMARY:** Randomized trials of bisphosphonate drugs in breast cancer, measuring the frequency of adverse events.

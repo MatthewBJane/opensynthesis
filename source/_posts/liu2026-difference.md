@@ -19,6 +19,9 @@ count_type: studies
 tags:
 - 'Medicine'
 - 'Oncology'
+download:
+  steps:
+  - 'Scroll to Files and click Download next to `data_matrix.xlsx`.'
 ---
 
 **SUMMARY:** Randomized trials comparing immune checkpoint inhibitors with chemotherapy in advanced non-small cell lung cancer, measuring overall and progression-free survival by sex.

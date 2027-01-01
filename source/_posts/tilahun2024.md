@@ -18,10 +18,18 @@ tags:
 - 'Medicine'
 - 'Epidemiology'
 - 'Genetics'
+download:
+  steps:
+  - 'The file downloads when you press Data.'
+  - 'Open it in Word.'
+  - 'The other files are on the paper''s page, under Supporting information.'
+  files:
+  - name: 'S1 Table'
+    about: 'Data extraction sheet for the review'
+  - name: 'S1 Dataset'
+    about: 'Excel dataset, not described on page'
 ---
 
 **SUMMARY:** Cross-sectional studies in African countries measuring the share of people with color vision deficiency.
-
-**NOTE:** The extraction sheet is a Word document; an uncaptioned Excel dataset is at https://doi.org/10.1371/journal.pone.0313819.s005.
 
 **DATA:** Data in the journal's supporting files (CC BY).

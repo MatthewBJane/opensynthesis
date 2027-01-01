@@ -27,10 +27,19 @@ tags:
 - 'Ecology'
 - 'Climate Change'
 - 'Biology'
+download:
+  steps:
+  - 'Scroll to Files.'
+  - 'Click Download next to `DataFish.csv` and `DataInverts.csv`.'
+  files:
+  - name: 'DataFish.csv'
+    about: 'Fish experiment data from the studies'
+  - name: 'DataInverts.csv'
+    about: 'Invertebrate experiment data from the studies'
 ---
 
 **SUMMARY:** Experiments exposing marine fish and invertebrates to warming and acidification, measuring responses such as survival, metabolism, calcification, reproduction and behavior.
 
-**NOTE:** Fish and invertebrate data are in separate files. A published correction to the paper exists (10.1038/s41467-024-53492-y).
+**NOTE:** A published correction to the paper exists (10.1038/s41467-024-53492-y).
 
 **DATA:** Data on Zenodo (CC BY 4.0).

@@ -1,6 +1,6 @@
 ---
 title: 'Mendez-Lopez et al. (2026)'
-subtitle: 'Concordance and prognostic value of bone-marrow MRD and PET-CT in multiple myeloma: a systematic review and meta-analysis'
+subtitle: 'Concordance and prognostic value of bone-marrow MRD and PET-CT in multiple myeloma: A systematic review and meta-analysis'
 date: 2026/01/01
 authors:
 - 'Mendez-Lopez, M'
@@ -16,6 +16,10 @@ tags:
 - 'Medicine'
 - 'Oncology'
 - 'Diagnostic Accuracy'
+download:
+  steps:
+  - 'Under Files, open the `Archive of OSF Storage` folder and click `mrd_petct_data_v1.csv`.'
+  - 'Click Download.'
 ---
 
 **SUMMARY:** Cohorts of people with multiple myeloma tested with both bone marrow residual disease assays and PET-CT, measuring agreement and progression-free survival.
