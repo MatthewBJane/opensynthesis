@@ -18,7 +18,7 @@ The goal of this project is simply to make it easier for researchers to find and
 The scope of this project is to catalogue any and all open meta-analytic databases, from any field of research. The only firm requirement is that each database is a synthesis of multiple studies.
 
 <h2>Who maintains OpenSynthesis?</h2>
-This project is maintained by <a href="https://matthewbjane.github.io" target="_blank">Matthew B. Jané</a> with help from undergraduate lead, Deborah Kyerematen, and others in <a href="https://sharp.uconn.edu/" target="_blank">SHARP lab's</a> quantitative team.
+This project is maintained by <a href="https://matthewbjane.github.io" target="_blank">Matthew B. Jané, PhD</a>, with help from others in <a href="https://sharp.uconn.edu/" target="_blank">SHARP lab's</a> quantitative team.
 
 <h2>How can I report an issue?</h2>
 Please open an issue on our <a href="https://www.github.com/matthewbjane/opensynthesis/issues/new" target="_blank">Github</a> or directly <a href="mailto:matthew.jane@uconn.edu">contact</a> the maintainer.
