@@ -2,6 +2,7 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 .hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;display:grid;grid-template-columns:minmax(260px,30%) minmax(0,1fr)}
 a{color:var(--deep);text-decoration:none}
 a:hover{text-decoration:underline}
@@ -27,7 +28,10 @@ h1{font-size:28px;line-height:1.2;margin:0 0 8px}
 input,select{font:16px Inter,system-ui,sans-serif;height:48px;padding:0 14px;color:inherit;background:#fff;border:1px solid #7f95a5;border-radius:8px}
 input{flex:1 1 260px}
 select{max-width:100%}
+#filter input{flex-basis:100%}
+#filter select{flex:1 1 180px}
 input::placeholder{color:var(--mute);opacity:1}
+input:placeholder-shown{text-overflow:ellipsis}
 input:focus,select:focus{border-color:var(--blue);outline:3px solid #cfe6f6;outline-offset:0}
 #count{color:var(--mute);font-size:14px;margin:0}
 
@@ -40,7 +44,10 @@ input:focus,select:focus{border-color:var(--blue);outline:3px solid #cfe6f6;outl
 .facts span{background:var(--pale);border-radius:6px;padding:4px 10px;font-size:14px}
 .facts:has(+.keywords){margin-bottom:8px}
 .keywords{font-size:14px;color:var(--mute);margin:0 0 14px}
-.links{display:flex;flex-wrap:wrap;gap:10px}
+/* The buttons float, so that an opened summary fills the row below them while its own button stays beside them */
+.links{display:flow-root;margin-bottom:-10px}
+.links>a{float:left;margin:0 10px 10px 0}
+.links summary{margin-bottom:10px}
 .links>a,summary,#more{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--deep);display:inline-flex;align-items:center;cursor:pointer;background:#fff;color:var(--deep);text-decoration:none}
 .links>a:hover,#more:hover{background:var(--pale)}
 .links>a.primary{background:var(--deep);color:#fff}
@@ -48,9 +55,9 @@ input:focus,select:focus{border-color:var(--blue);outline:3px solid #cfe6f6;outl
 summary{border-color:transparent;padding-inline:8px;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary:hover{text-decoration:underline}
-details[open]{flex:1 0 100%}
-.abstract{font-size:15px;max-width:70ch}
+.abstract{clear:both;font-size:15px;max-width:70ch;overflow-wrap:break-word}
 .abstract p{margin:4px 0 0}
+.links .abstract{padding-bottom:10px}
 #more{margin-top:24px}
 
 /* Directions for getting the data */
@@ -73,15 +80,34 @@ details[open]{flex:1 0 100%}
 .text{max-width:70ch}
 .text h2{font-size:20px;line-height:1.3}
 .text iframe{max-width:100%}
-.tags{list-style:none;padding:0;columns:2;color:var(--mute)}
+.category{margin-top:32px}
+.category h2{font-size:20px;line-height:1.3;margin:0 0 6px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.category h2 span{font-size:14px;font-weight:400;color:var(--mute);margin-left:6px}
+.crumb{margin:0 0 4px;font-size:14px}
+.tags{list-style:none;padding:0;margin:0;columns:3 150px;color:var(--mute)}
 .tags li{padding:4px 0;overflow-wrap:break-word}
 
-@media(max-width:820px){
+/* Phones, upright or sideways, and small tablets */
+@media(max-width:820px),(max-height:500px){
   body{display:block}
-  aside{position:static;height:auto;border:0;padding:28px 20px 20px}
-  .home{font-size:28px}
-  .home img{width:104px;margin-bottom:14px}
-  aside small{display:none}
-  nav{justify-content:center;border-top:1px solid var(--line)}
-  main{margin:auto}
+  aside{position:static;height:auto;border:0;display:block;text-align:left;padding:14px 20px 6px}
+  .home{display:inline-flex;align-items:center;gap:12px;font-size:24px}
+  .home img{width:44px;margin:0}
+  aside p{font-size:15px;line-height:1.45;margin-top:8px;max-width:none}
+  aside small,aside.inner p{display:none}
+  nav{padding-block:0}
+  main{padding-top:20px;margin:auto}
+  #filter{margin-bottom:14px}
+  #filter select{flex-basis:140px}
+  .entry{padding-block:20px}
+  .journal{display:inline-block;line-height:1.4;margin-left:0}
+  .detail h1{font-size:24px}
+  /* Room for a fingertip around each keyword */
+  .keywords{line-height:32px;margin-bottom:10px}
+  .keywords a{display:inline-block}
+  .tags li{padding-block:7px}
+  .tags a{padding-block:6px}
+}
+@media(max-width:560px){
+  input,select{flex:1 1 100%;width:100%}
 }

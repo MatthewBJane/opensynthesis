@@ -16,3 +16,7 @@ If you'd like to preview OpenSynthesis locally:
 6. Visit `localhost:4000/opensynthesis` in your browser to preview the project
 
 If you do not already have Hexo installed, please see their [installation page](https://hexo.io/docs/#Installation).
+
+## Keywords and categories
+
+Each keyword sits under a larger category, listed in `source/_data/categories.yml`. When a dataset uses a new keyword, add it to that file. The build prints a warning for any keyword that is missing, and shows it under "Other" until it is added. The Keywords page, the menus on the Datasets page and the Map page all update from this file.
